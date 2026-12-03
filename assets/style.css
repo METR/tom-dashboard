@@ -127,3 +127,13 @@ table.data td:nth-child(2) { white-space: nowrap; }
 .title-link .arrow { color: var(--muted); font-family: var(--sans); font-size: 0.85em; }
 .title-link:hover .arrow { color: var(--accent); }
 .panel { scroll-margin-top: 16px; }
+
+/* Summary box at the top of a tab */
+.summary { border: 1px solid var(--rule); border-radius: 6px; padding: 14px 18px 6px; margin: 0 0 28px; }
+.summary h2 { font-family: var(--serif); font-weight: 500; font-size: 17px; margin: 0 0 6px; }
+.summary h3 { font-size: 12.5px; margin: 8px 0 2px; }
+.summary .legend { margin: 0 0 8px; font-size: 12px; }
+.summary .quotes { max-width: none; columns: 2; column-gap: 32px; }
+.summary .quotes > li { margin: 0 0 12px; break-inside: avoid; }
+.summary ul:not(.quotes) { font-size: 12.5px; margin: 0 0 8px; padding-left: 18px; }
+@media (max-width: 900px) { .summary .quotes { columns: 1; } }

@@ -55,6 +55,10 @@ def check_time(where, spec):
             bad(where, f"series '{name}' has no points")
         last = None
         for p in points:
+            if spec.get("kind") == "xy":
+                if not isinstance(p.get("x"), (int, float)) or not isinstance(p.get("y"), (int, float)):
+                    bad(where, f"series '{name}' has a point without numeric x and y")
+                continue
             try:
                 day = datetime.date.fromisoformat(p["t"])
             except (KeyError, ValueError):
@@ -131,7 +135,7 @@ def main():
             if q.get("url") and not q["url"].startswith("https://"):
                 bad(where, f"quote url is not https: {q['url']}")
         kind = spec.get("kind")
-        if kind == "time":
+        if kind in ("time", "xy"):
             check_time(where, spec)
         elif kind == "bars":
             check_bars(where, spec)

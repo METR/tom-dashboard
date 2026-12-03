@@ -1,0 +1,248 @@
+{
+  "title": "AECI and the two windows",
+  "rate": "+15 then +29 pts/yr",
+  "subtitle": "Anthropic's frontier capability index (AECI) as reported by METR, with the two periods Imas and Garicano compare shaded. Violet: figures Imas and Garicano report or construct. Blue: data they do not report.",
+  "kind": "time",
+  "alt": "Anthropic capability index rising from about 125 in February 2024 to about 178 in September 2026, with a trend of 15.4 points a year before 7 October 2025 and 29.3 points a year after.",
+  "x": {
+    "min": 2024,
+    "max": 2027
+  },
+  "y": {
+    "min": 120,
+    "max": 185
+  },
+  "bands": [
+    {
+      "from": "2024-02-29",
+      "to": "2025-10-07",
+      "label": "Window 1"
+    },
+    {
+      "from": "2025-10-08",
+      "to": "2026-09-25",
+      "label": "Window 2"
+    }
+  ],
+  "series": [
+    {
+      "name": "Imas & Garicano trend: 15.37 then 29.30 pts/yr",
+      "legendText": "Their two-slope trend (15.4 then 29.3 pts/yr)",
+      "color": "violet",
+      "marker": "none",
+      "width": 1.5,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2024-02-29",
+          "y": 125.0
+        },
+        {
+          "t": "2025-10-07",
+          "y": 149.7
+        },
+        {
+          "t": "2026-09-25",
+          "y": 178.0
+        }
+      ]
+    },
+    {
+      "name": "Frontier models (the 16 they use)",
+      "role": "primary",
+      "color": "violet",
+      "line": "none",
+      "size": 3,
+      "points": [
+        {
+          "t": "2024-02-29",
+          "y": 124.7,
+          "label": "Claude 3 Opus",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2024-06-16",
+          "y": 130.0,
+          "label": "Claude 3.5 Sonnet",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2024-10-10",
+          "y": 133.2,
+          "label": "Claude 3.5 Sonnet (new)",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2025-02-19",
+          "y": 141.7,
+          "label": "Claude 3.7 Sonnet",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2025-05-19",
+          "y": 144.8,
+          "label": "Claude Opus 4",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2025-09-22",
+          "y": 147.7,
+          "label": "Claude Sonnet 4.5",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2025-11-19",
+          "y": 152.3,
+          "label": "Claude Opus 4.5",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-01-24",
+          "y": 157.2,
+          "label": "Claude Opus 4.6",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-02-24",
+          "y": 162.3,
+          "label": "Mythos Preview (early snapshot)",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-04-01",
+          "y": 165.6,
+          "label": "Mythos Preview",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-06-01",
+          "y": 168.6,
+          "label": "Mythos 5",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-07-10",
+          "y": 171.7,
+          "label": "Model 2 (early snapshot)",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-08-07",
+          "y": 174.0,
+          "label": "Model 2",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-09-09",
+          "y": 176.4,
+          "label": "Model 3 (early snapshot)",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-09-22",
+          "y": 176.9,
+          "label": "Model 3",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-09-25",
+          "y": 178.6,
+          "label": "Model 4",
+          "est": true,
+          "note": "Read off METR's chart"
+        }
+      ]
+    },
+    {
+      "name": "Public models below the frontier (excluded)",
+      "color": "blue",
+      "line": "none",
+      "size": 2.6,
+      "points": [
+        {
+          "t": "2026-04-11",
+          "y": 160.3,
+          "label": "Claude Opus 4.7",
+          "est": true,
+          "note": "Read off METR's chart; not used by Imas and Garicano"
+        },
+        {
+          "t": "2026-05-19",
+          "y": 163.4,
+          "label": "Claude Opus 4.8",
+          "est": true,
+          "note": "Read off METR's chart; not used by Imas and Garicano"
+        },
+        {
+          "t": "2026-07-17",
+          "y": 169.3,
+          "label": "Claude Opus 5",
+          "est": true,
+          "note": "Read off METR's chart; not used by Imas and Garicano"
+        },
+        {
+          "t": "2026-08-07",
+          "y": 172.5,
+          "label": "Claude Mythos 5.1",
+          "est": true,
+          "note": "Read off METR's chart; not used by Imas and Garicano"
+        },
+        {
+          "t": "2026-09-09",
+          "y": 174.6,
+          "label": "Claude Opus 5.5",
+          "est": true,
+          "note": "Read off METR's chart; not used by Imas and Garicano"
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "point": "Their starting point is METR's finding that the index has risen about twice as fast since October 2025.",
+      "text": "based on the AECI index used to measure model capabilities, AI systems are improving at about twice the pace they were before October 2025",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "They use the sixteen frontier observations and leave out public models below the frontier.",
+      "text": "Capability against cumulative R&D on a doubling scale (a straight line means constant returns), showing the sixteen frontier observations",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    }
+  ],
+  "notes": [
+    "Growth rate in the title is Imas and Garicano's reconstruction of METR's trend: 15.37 points a year before 7 October 2025 and 29.30 after, meeting at 149.7 (online appendix A). The ratio is 1.91.",
+    "The windows are 29 February 2024 to 7 October 2025 and 8 October 2025 to 25 September 2026.",
+    "Point values are our readings from METR's chart, not numbers METR or the authors published, and models are dated by availability inside Anthropic."
+  ],
+  "sources": [
+    {
+      "label": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026), with online appendix",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "label": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2), Note 8 and quarterly results",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    }
+  ]
+}

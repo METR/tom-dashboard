@@ -3,7 +3,7 @@
   "subtitle": "Ratio of yearly rates between the two windows Imas and Garicano compare.",
   "kind": "hbars",
   "alt": "Horizontal bars of growth factors between the two windows: R&D spend 6.2 times, R&D compute 6.2, R&D non-compute 6.6, a steady four-times-a-year spending benchmark 5.4, technical staff 3.1 and capability pace 1.9.",
-  "legendNote": "Light gray bar: what steady 4x/yr spending growth alone would give",
+  "legendNote": "Violet: Imas and Garicano's figures. Blue: our additions (compute split; what steady 4x/yr growth alone would give)",
   "valueName": "Growth factor",
   "x": {
     "min": 0,
@@ -16,37 +16,37 @@
     {
       "name": "R&D spend",
       "value": 6.19,
-      "color": "blue",
+      "color": "violet",
       "note": "Imas and Garicano's figure; 6.3 when rebuilt from quarterly data"
     },
     {
       "name": "R&D compute",
       "value": 6.15,
-      "color": "orange",
+      "color": "blue",
       "note": "Upper-bound compute series, same windows"
     },
     {
       "name": "R&D non-compute",
       "value": 6.64,
-      "color": "aqua",
+      "color": "blue",
       "note": "Remainder series, same windows"
     },
     {
       "name": "Steady 4x/yr",
       "value": 5.4,
-      "color": "faint",
+      "color": "blue",
       "note": "Benchmark: ratio of window averages under constant 4x-a-year growth"
     },
     {
       "name": "Technical staff",
       "value": 3.1,
-      "color": "gray",
+      "color": "violet",
       "note": "Imas and Garicano, about 630 to about 1,960"
     },
     {
       "name": "AECI pace",
       "value": 1.91,
-      "color": "gray",
+      "color": "violet",
       "note": "Imas and Garicano's calculation from METR's AECI trend, +15 to +29 points a year"
     }
   ],

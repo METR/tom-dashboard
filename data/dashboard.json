@@ -104,9 +104,107 @@
         "rd-run-rate",
         "rd-composition",
         "personnel",
-        "ig-growth",
         "aeci",
         "uplift"
+      ]
+    },
+    {
+      "id": "imas-garicano",
+      "title": "Imas & Garicano",
+      "columns": 3,
+      "summary": {
+        "title": "Imas & Garicano: are we approaching an intelligence explosion? (as updated 2 December 2026)",
+        "key": [
+          {
+            "color": "violet",
+            "text": "Figures Imas and Garicano report or construct"
+          },
+          {
+            "color": "blue",
+            "text": "Relevant data they do not report"
+          },
+          {
+            "color": "ink",
+            "text": "Their window averages and 2027 test"
+          }
+        ],
+        "quotes": [
+          {
+            "point": "The question is returns to research inputs, not speed against the calendar.",
+            "text": "But identifying an intelligence explosion requires estimating the pace of output improvements relative to inputs.",
+            "source": "Imas & Garicano, 2 December 2026 update",
+            "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+          },
+          {
+            "point": "The accounting: capability rose 1.9x faster while spending rose 6.2x and technical staff 3.1x.",
+            "text": "Hence AI capabilities improved 1.91 times faster after October 2025, but R&D spending grew 6.19 times and the technical workforce 3.10 times. So measured capability gains per dollar fell by approximately 69%, and measured gains per technical employee-year decreased by 38%. These figures are accounting; nothing causal can be inferred.",
+            "source": "Imas & Garicano, 2 December 2026 update",
+            "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+          },
+          {
+            "point": "Claim 1, which they say is robust: ideas are getting harder to find.",
+            "text": "First, ideas are (currently) getting harder to find. Holding inputs fixed, progress would slow down.",
+            "source": "Imas & Garicano, 2 December 2026 update",
+            "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+          },
+          {
+            "point": "Claims 2 to 4 (inputs explain the speed-up; October 2025 was a one-time step; AI is not yet supplying its own research) now depend on an assumption.",
+            "text": "Our sensitivity analysis shows that the first claim holds regardless of the starting stock, while the other three depend on it.",
+            "source": "Imas & Garicano, 2 December 2026 update",
+            "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+          },
+          {
+            "point": "New in the update: the acceleration in inputs was all capital.",
+            "text": "Separately, disaggregating inputs shows that hiring played virtually no role in the post-October speedup, with essentially all of the input acceleration coming from computing expenditure.",
+            "source": "Imas & Garicano, 2 December 2026 update",
+            "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+          },
+          {
+            "point": "Why it matters: without an explosion the current pace needs R&D to quadruple every year.",
+            "text": "We do not believe this is sufficiently clear in the debate: to sustain the current pace of progress in AI without an intelligence explosion requires R&D spending to roughly quadruple every year.",
+            "source": "Imas & Garicano, 2 December 2026 update",
+            "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+          },
+          {
+            "point": "Their stated test: index points gained per doubling of cumulative R&D during 2027.",
+            "text": "The question is how many index points the models advance for each doubling of total R&D.",
+            "source": "Imas & Garicano, 2 December 2026 update",
+            "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+          },
+          {
+            "point": "Their bottom line is softer than in the original post.",
+            "text": "Finally, we want to note that our analysis does not rule out that we are approaching an intelligence explosion; it suggests that we are not in the middle of one.",
+            "source": "Imas & Garicano, 2 December 2026 update",
+            "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+          }
+        ],
+        "sources": [
+          {
+            "label": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+            "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+          },
+          {
+            "label": "Original version (13 November 2026)",
+            "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"
+          },
+          {
+            "label": "METR, Independent assessment of AI R&D acceleration at Anthropic",
+            "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+          }
+        ]
+      },
+      "panels": [
+        "ig-aeci-time",
+        "ig-rd",
+        "ig-labor",
+        "ig-growth",
+        "ig-input-growth",
+        {
+          "chart": "ig-cumrd",
+          "height": 230
+        },
+        "ig-stock",
+        "ig-required"
       ]
     },
     {

@@ -1,0 +1,288 @@
+{
+  "title": "Anthropic technical staff (their estimate)",
+  "rate": "3.1x between windows",
+  "subtitle": "Estimated technical employees, log scale: total employment at four anchor dates times an assumed technical share. Violet: figures Imas and Garicano report or construct. Blue: data they do not report.",
+  "kind": "time",
+  "alt": "Imas and Garicano's estimate of Anthropic technical staff rising from about 230 at the start of 2024 to about 3,000 in September 2026, with total employment anchors of 340, 940, 1,960 and 5,300 and window averages of about 630 and 1,960.",
+  "x": {
+    "min": 2024,
+    "max": 2027
+  },
+  "y": {
+    "scale": "log",
+    "min": 150,
+    "max": 7000,
+    "ticks": [
+      200,
+      500,
+      1000,
+      2000,
+      5000
+    ]
+  },
+  "bands": [
+    {
+      "from": "2024-02-29",
+      "to": "2025-10-07",
+      "label": "Window 1"
+    },
+    {
+      "from": "2025-10-08",
+      "to": "2026-09-25",
+      "label": "Window 2"
+    }
+  ],
+  "series": [
+    {
+      "name": "Technical employees (estimated)",
+      "role": "primary",
+      "color": "violet",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2024-01-01",
+          "y": 228
+        },
+        {
+          "t": "2024-02-01",
+          "y": 247
+        },
+        {
+          "t": "2024-03-01",
+          "y": 267
+        },
+        {
+          "t": "2024-04-01",
+          "y": 290
+        },
+        {
+          "t": "2024-05-01",
+          "y": 314
+        },
+        {
+          "t": "2024-06-01",
+          "y": 340
+        },
+        {
+          "t": "2024-07-01",
+          "y": 369
+        },
+        {
+          "t": "2024-08-01",
+          "y": 400
+        },
+        {
+          "t": "2024-09-01",
+          "y": 434
+        },
+        {
+          "t": "2024-10-01",
+          "y": 470
+        },
+        {
+          "t": "2024-11-01",
+          "y": 510
+        },
+        {
+          "t": "2024-12-01",
+          "y": 552
+        },
+        {
+          "t": "2025-01-01",
+          "y": 599
+        },
+        {
+          "t": "2025-02-01",
+          "y": 648
+        },
+        {
+          "t": "2025-03-01",
+          "y": 696
+        },
+        {
+          "t": "2025-04-01",
+          "y": 753
+        },
+        {
+          "t": "2025-05-01",
+          "y": 813
+        },
+        {
+          "t": "2025-06-01",
+          "y": 879
+        },
+        {
+          "t": "2025-07-01",
+          "y": 949
+        },
+        {
+          "t": "2025-08-01",
+          "y": 1027
+        },
+        {
+          "t": "2025-09-01",
+          "y": 1111
+        },
+        {
+          "t": "2025-10-01",
+          "y": 1199
+        },
+        {
+          "t": "2025-11-01",
+          "y": 1295
+        },
+        {
+          "t": "2025-12-01",
+          "y": 1396
+        },
+        {
+          "t": "2026-01-01",
+          "y": 1508
+        },
+        {
+          "t": "2026-02-01",
+          "y": 1630
+        },
+        {
+          "t": "2026-03-01",
+          "y": 1747
+        },
+        {
+          "t": "2026-04-01",
+          "y": 1888
+        },
+        {
+          "t": "2026-05-01",
+          "y": 2034
+        },
+        {
+          "t": "2026-06-01",
+          "y": 2197
+        },
+        {
+          "t": "2026-07-01",
+          "y": 2368
+        },
+        {
+          "t": "2026-08-01",
+          "y": 2557
+        },
+        {
+          "t": "2026-09-01",
+          "y": 2762
+        },
+        {
+          "t": "2026-09-30",
+          "y": 2968
+        }
+      ]
+    },
+    {
+      "name": "Total employment anchors",
+      "color": "violet",
+      "line": "none",
+      "marker": "diamond",
+      "size": 4,
+      "points": [
+        {
+          "t": "2024-01-01",
+          "y": 340,
+          "est": true,
+          "note": "The authors' assumption"
+        },
+        {
+          "t": "2024-12-31",
+          "y": 940
+        },
+        {
+          "t": "2025-09-30",
+          "y": 1960,
+          "est": true,
+          "note": "Inferred by the authors from later headcount and reported growth"
+        },
+        {
+          "t": "2026-09-30",
+          "y": 5300
+        }
+      ]
+    },
+    {
+      "name": "Window 1 average",
+      "legendText": "Window averages: about 630, 1,960",
+      "color": "ink",
+      "marker": "none",
+      "width": 3,
+      "points": [
+        {
+          "t": "2024-02-29",
+          "y": 630
+        },
+        {
+          "t": "2025-10-07",
+          "y": 630
+        }
+      ]
+    },
+    {
+      "name": "Window 2 average",
+      "legend": false,
+      "color": "ink",
+      "marker": "none",
+      "width": 3,
+      "points": [
+        {
+          "t": "2025-10-08",
+          "y": 1960
+        },
+        {
+          "t": "2026-09-25",
+          "y": 1960
+        }
+      ]
+    }
+  ],
+  "hollowMeans": "Assumed or inferred anchor",
+  "quotes": [
+    {
+      "point": "Technical staff tripled between the windows, on their estimate.",
+      "text": "To compare the rate of increase in labor we use employee-years. The number of technical employees increases from about 630 to 1,960.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "Hiring did not speed up: headcount grew about 2.5x a year in both periods.",
+      "text": "Technical headcount grew at roughly the same pace before and after October 2025, about 2.5 times a year in both periods",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "They note the estimate may overstate growth in frontier researchers.",
+      "text": "A caveat here is that we may be overestimating the growth of researchers, since “technical employees” includes a broader group than researchers working exclusively on frontier capabilities.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    }
+  ],
+  "notes": [
+    "The line is our rebuild of the construction in the authors' online appendix B: total employment of about 340 (1 January 2024, assumed), 940 (31 December 2024), 1,960 (30 September 2025, inferred) and 5,300 (30 September 2026), growing at a constant proportional rate between anchors, times a technical share falling linearly from 67% (assumed) to 61% (September 2025) and 56% (September 2026).",
+    "Our rebuild gives window averages of about 630 and 1950, against the authors' 630 and 1,960.",
+    "Only three figures here are reported by Anthropic (two headcounts and two technical shares come from its filing and employment study); the rest is interpolation and assumption. No independent headcount series is public."
+  ],
+  "sources": [
+    {
+      "label": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026), with online appendix",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "label": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2), Note 8 and quarterly results",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    {
+      "label": "Anthropic, How employment is changing at Anthropic (16 October 2026)",
+      "url": "https://www.anthropic.com/research/employment-at-anthropic"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "title": "Anthropic R&D spending by period",
+  "rate": "6.19x between windows",
+  "subtitle": "Annualized $B, log scale. Each step is one financial period from the filing; horizontal bars are the two window averages. Violet: figures Imas and Garicano report or construct. Blue: data they do not report.",
+  "kind": "time",
+  "alt": "Anthropic research and development spending at an annual rate, stepping up from 0.4 billion dollars in 2023 to 37.7 billion in July to September 2026, with window averages of 3.55 and 22.0 billion, and company-wide quarterly compute and personnel expense for comparison.",
+  "x": {
+    "min": 2023,
+    "max": 2027
+  },
+  "y": {
+    "scale": "log",
+    "min": 0.3,
+    "max": 60,
+    "ticks": [
+      0.3,
+      1,
+      3,
+      10,
+      30
+    ],
+    "prefix": "$",
+    "suffix": "B"
+  },
+  "bands": [
+    {
+      "from": "2024-02-29",
+      "to": "2025-10-07",
+      "label": "Window 1"
+    },
+    {
+      "from": "2025-10-08",
+      "to": "2026-09-25",
+      "label": "Window 2"
+    }
+  ],
+  "series": [
+    {
+      "name": "R&D expense by financial period",
+      "role": "primary",
+      "color": "violet",
+      "line": "step",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2023-01-01",
+          "y": 0.42,
+          "period": "2023"
+        },
+        {
+          "t": "2023-12-31",
+          "y": 0.42,
+          "period": "2023 ($422 million)"
+        },
+        {
+          "t": "2024-12-31",
+          "y": 2.27,
+          "period": "2024 ($2,275 million)"
+        },
+        {
+          "t": "2025-06-30",
+          "y": 3.73,
+          "period": "Jan–Jun 2025 ($1,850 million)"
+        },
+        {
+          "t": "2025-09-30",
+          "y": 6.92,
+          "period": "Jul–Sep 2025 ($1,744 million)"
+        },
+        {
+          "t": "2025-12-31",
+          "y": 10.89,
+          "period": "Oct–Dec 2025 ($2,744 million)"
+        },
+        {
+          "t": "2026-06-30",
+          "y": 19.66,
+          "period": "Jan–Jun 2026 ($9,741 million)"
+        },
+        {
+          "t": "2026-09-30",
+          "y": 37.71,
+          "period": "Jul–Sep 2026 ($9,499 million)"
+        }
+      ]
+    },
+    {
+      "name": "Window 1 average",
+      "legendText": "Window averages: $3.55B, $22.0B",
+      "color": "ink",
+      "marker": "none",
+      "width": 3,
+      "points": [
+        {
+          "t": "2024-02-29",
+          "y": 3.554
+        },
+        {
+          "t": "2025-10-07",
+          "y": 3.554
+        }
+      ]
+    },
+    {
+      "name": "Window 2 average",
+      "legend": false,
+      "color": "ink",
+      "marker": "none",
+      "width": 3,
+      "points": [
+        {
+          "t": "2025-10-08",
+          "y": 21.997
+        },
+        {
+          "t": "2026-09-25",
+          "y": 21.997
+        }
+      ]
+    },
+    {
+      "name": "Company-wide compute and infrastructure, quarterly ×4",
+      "legendText": "Company-wide compute, quarterly ×4",
+      "color": "blue",
+      "size": 2.4,
+      "points": [
+        {
+          "t": "2025-03-31",
+          "y": 3.78
+        },
+        {
+          "t": "2025-06-30",
+          "y": 5.56
+        },
+        {
+          "t": "2025-09-30",
+          "y": 8.19
+        },
+        {
+          "t": "2025-12-31",
+          "y": 11.78
+        },
+        {
+          "t": "2026-03-31",
+          "y": 13.55
+        },
+        {
+          "t": "2026-06-30",
+          "y": 22.23
+        },
+        {
+          "t": "2026-09-30",
+          "y": 39.45
+        }
+      ]
+    },
+    {
+      "name": "Company-wide personnel, quarterly ×4",
+      "legendText": "Company-wide personnel, quarterly ×4",
+      "color": "blue",
+      "line": "dashed",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2025-03-31",
+          "y": 0.87
+        },
+        {
+          "t": "2025-06-30",
+          "y": 1.28
+        },
+        {
+          "t": "2025-09-30",
+          "y": 1.96
+        },
+        {
+          "t": "2025-12-31",
+          "y": 3.25
+        },
+        {
+          "t": "2026-03-31",
+          "y": 5.18
+        },
+        {
+          "t": "2026-06-30",
+          "y": 7.43
+        },
+        {
+          "t": "2026-09-30",
+          "y": 6.84
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "point": "They take R&D expense from the S-1 and annualize it over two windows of unequal length: a 6.19-fold rise.",
+      "text": "Because the periods in the capability trend (February 2024 to early October 2025, and early October 2025 to late September 2026) differ in length, we express expenditure at an annual rate. It increases from approximately $3.55 billion to $22.00 billion, or 6.19 times.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "The latest quarter is running well above the second window's average.",
+      "text": "In the third quarter of 2026, Anthropic’s R&D spending was $38 billion at an annualized rate.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    }
+  ],
+  "notes": [
+    "R&D by period is the table in the authors' online appendix A ($ million): 2023 422; 2024 2,275; January–June 2025 1,850; July–September 2025 1,744; October–December 2025 2,744; January–June 2026 9,741; July–September 2026 9,499. The quarters are their differences of cumulative figures in Note 8. Each is divided by its length to give an annual rate.",
+    "The filing does not split R&D by quarter within 2024 or within each first half, so the steps are as fine as the data allow. Spending is assumed uniform within each period, which makes the window averages depend on where the window edges fall.",
+    "A window average hides the growth inside it: under steady growth the second window would average far above the first even with no change in trend. The quarterly rate rose about 5.4x from July–September 2025 to July–September 2026.",
+    "Blue lines are from the filing's quarterly statement of operations and cover the whole company, including compute used to serve customers. Imas and Garicano use them only to build a compute proxy; they are shown for the quarterly detail R&D lacks."
+  ],
+  "sources": [
+    {
+      "label": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026), with online appendix",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "label": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2), Note 8 and quarterly results",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    }
+  ]
+}

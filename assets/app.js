@@ -162,6 +162,34 @@
     }
   };
 
+  /* Shaded date ranges behind a time chart, e.g. the two windows a study compares. */
+  var bands = {
+    id: 'bands',
+    beforeDatasetsDraw: function (chart) {
+      var list = chart.options.plugins.bands || [];
+      if (!list.length) return;
+      var ctx = chart.ctx, area = chart.chartArea, x = chart.scales.x, c = colors();
+      list.forEach(function (b, i) {
+        var x0 = Math.max(area.left, x.getPixelForValue(decimalYear(b.from)));
+        var x1 = Math.min(area.right, x.getPixelForValue(decimalYear(b.to)));
+        if (x1 <= x0) return;
+        ctx.save();
+        ctx.globalAlpha = i % 2 ? 0.16 : 0.09;
+        ctx.fillStyle = c[b.color] || c.violet;
+        ctx.fillRect(x0, area.top, x1 - x0, area.bottom - area.top);
+        ctx.globalAlpha = 1;
+        if (b.label) {
+          ctx.font = '10px ' + FONT;
+          ctx.fillStyle = c.text2;
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'top';
+          ctx.fillText(b.label, (x0 + x1) / 2, area.top + 2);
+        }
+        ctx.restore();
+      });
+    }
+  };
+
   var barEndLabels = {
     id: 'barEndLabels',
     afterDatasetsDraw: function (chart) {
@@ -191,6 +219,7 @@
 
   function timeChart(canvas, spec, c) {
     var xAxis = spec.x || {};
+    var xy = spec.kind === 'xy';
     var datasets = spec.series.map(function (s) {
       var trend = s.role === 'trend';
       var color = trend ? c.trend : (c[s.color] || c.blue);
@@ -199,7 +228,7 @@
       var radius = marker === 'none' ? 0 : (marker === 'triangle' || marker === 'diamond' ? 5 : (marker === 'rect' && primary ? 4.5 : (primary ? 3.5 : 2.8)));
       if (s.size && marker !== 'none') radius = s.size;
       var edge = s.outline ? c.ink : c.surface;
-      var data = s.points.map(function (p) { return { x: decimalYear(p.t), y: p.y, p: p }; });
+      var data = s.points.map(function (p) { return { x: xy ? p.x : decimalYear(p.t), y: p.y, p: p }; });
       return {
         label: s.name,
         data: data,
@@ -230,13 +259,14 @@
         plugins: {
           legend: { display: false },
           refLines: spec.refLines || [],
+          bands: spec.bands || [],
           tooltip: Object.assign(tooltipBase(c), {
             filter: function (item) { return !item.dataset.noTooltip; },
             callbacks: {
               title: function (items) {
                 if (!items.length) return '';
                 var p = items[0].raw.p;
-                return items[0].dataset.label + ', ' + (p.period || monthYear(p.t));
+                return items[0].dataset.label + ', ' + (p.period || (xy ? formatValue(p.x, xAxis) : monthYear(p.t)));
               },
               label: function (item) {
                 var p = item.raw.p;
@@ -246,7 +276,7 @@
           })
         },
         scales: {
-          x: {
+          x: xy ? Object.assign(valueScale(xAxis, c), { grid: { display: false }, border: { color: c.axis }, title: { display: !!xAxis.title, text: xAxis.title || '' } }) : {
             type: 'linear', min: xAxis.min, max: xAxis.max,
             grid: { display: false }, border: { color: c.axis },
             afterBuildTicks: function (a) {
@@ -259,7 +289,7 @@
           y: valueScale(spec.y, c, { fixedWidth: 50 })
         }
       },
-      plugins: [refLines, directLabels]
+      plugins: [bands, refLines, directLabels]
     });
   }
 
@@ -335,7 +365,7 @@
 
   function legendFor(spec, c) {
     var box = h('div', { class: 'legend' });
-    if (spec.kind === 'time') {
+    if (spec.kind === 'time' || spec.kind === 'xy') {
       spec.series.forEach(function (s) {
         if (s.legend === false) return;
         if (spec.series.length === 1 && !s.legendText) return;
@@ -376,12 +406,12 @@
    * table lists only points that are estimated, derived or need explaining. */
   function dataTable(spec) {
     var rows = [];
-    if (spec.kind === 'time') {
+    if (spec.kind === 'time' || spec.kind === 'xy') {
       spec.series.forEach(function (s) {
         if (s.role === 'trend') return;
         s.points.forEach(function (p) {
           if (!p.est && !p.note) return;
-          rows.push([s.name + (p.label ? ': ' + p.label : ''), p.period || p.t, formatValue(p.y, spec.y),
+          rows.push([s.name + (p.label ? ': ' + p.label : ''), p.period || p.t || '', formatValue(p.y, spec.y),
             [p.est ? 'Estimate' : null, p.note].filter(Boolean).join('. ')]);
         });
       });
@@ -454,6 +484,23 @@
       li.appendChild(cite);
     });
     return ul;
+  }
+
+  /* Optional box at the top of a tab: a short account of an argument, each
+   * point backed by a quote, plus a key to the colours used on the tab. */
+  function summaryBox(sum) {
+    var c = colors();
+    var box = h('section', { class: 'summary' }, h('h2', { text: sum.title }));
+    if (sum.key && sum.key.length) {
+      var key = h('div', { class: 'legend' });
+      sum.key.forEach(function (k) {
+        key.appendChild(h('span', null, h('i', { style: 'width:10px;height:10px;border-radius:2px;background:' + (c[k.color] || c.gray) }), k.text));
+      });
+      box.appendChild(key);
+    }
+    if (sum.quotes && sum.quotes.length) box.appendChild(quotesList(sum.quotes));
+    if (sum.sources && sum.sources.length) { box.appendChild(h('h3', { text: 'Sources' })); box.appendChild(sourcesList(sum.sources)); }
+    return box;
   }
 
   /* One chart panel. A chart may define toggles: checkboxes that show extra
@@ -567,6 +614,7 @@
     if (tab.kind === 'sources') {
       main.appendChild(sourcesTab());
     } else {
+      if (tab.summary) main.appendChild(summaryBox(tab.summary));
       var grid = h('div', { class: 'grid', style: '--cols:' + (tab.columns || 3) });
       main.appendChild(grid);
       (tab.panels || []).forEach(function (entry) { grid.appendChild(panel(entry, c, tab)); });

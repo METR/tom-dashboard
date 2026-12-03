@@ -1,0 +1,405 @@
+{
+  "title": "AECI vs cumulative R&D spending",
+  "rate": "9–15 pts per doubling",
+  "subtitle": "Capability index against cumulative R&D since January 2024 plus an assumed pre-2024 stock, $B on a doubling scale. A straight line means constant returns. Violet: figures Imas and Garicano report or construct. Blue: data they do not report.",
+  "kind": "xy",
+  "alt": "Capability index against cumulative research spending on a doubling scale for two assumed starting stocks. With a 2.1 billion dollar stock the points lie on one line of 15 points per doubling. With a 0.6 billion stock the slope rises from 9 to 14 points per doubling at October 2025. Dashed lines show the 2027 outcomes the authors say would distinguish the readings.",
+  "x": {
+    "scale": "log",
+    "min": 0.8,
+    "max": 140,
+    "ticks": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "title": "Cumulative R&D including starting stock"
+  },
+  "y": {
+    "min": 120,
+    "max": 215
+  },
+  "series": [
+    {
+      "name": "Starting stock $2.1B (their fitted value)",
+      "role": "primary",
+      "color": "violet",
+      "line": "none",
+      "size": 3,
+      "points": [
+        {
+          "x": 2.47,
+          "y": 124.7,
+          "label": "Claude 3 Opus",
+          "period": "Claude 3 Opus"
+        },
+        {
+          "x": 3.14,
+          "y": 130.0,
+          "label": "Claude 3.5 Sonnet",
+          "period": "Claude 3.5 Sonnet"
+        },
+        {
+          "x": 3.87,
+          "y": 133.2,
+          "label": "Claude 3.5 Sonnet (new)",
+          "period": "Claude 3.5 Sonnet (new)"
+        },
+        {
+          "x": 4.89,
+          "y": 141.7,
+          "label": "Claude 3.7 Sonnet",
+          "period": "Claude 3.7 Sonnet"
+        },
+        {
+          "x": 5.8,
+          "y": 144.8,
+          "label": "Claude Opus 4",
+          "period": "Claude Opus 4"
+        },
+        {
+          "x": 7.82,
+          "y": 147.7,
+          "label": "Claude Sonnet 4.5",
+          "period": "Claude Sonnet 4.5"
+        },
+        {
+          "x": 9.46,
+          "y": 152.3,
+          "label": "Claude Opus 4.5",
+          "period": "Claude Opus 4.5"
+        },
+        {
+          "x": 12.0,
+          "y": 157.2,
+          "label": "Claude Opus 4.6",
+          "period": "Claude Opus 4.6"
+        },
+        {
+          "x": 13.67,
+          "y": 162.3,
+          "label": "Mythos Preview (early snapshot)",
+          "period": "Mythos Preview (early snapshot)"
+        },
+        {
+          "x": 15.61,
+          "y": 165.6,
+          "label": "Mythos Preview",
+          "period": "Mythos Preview"
+        },
+        {
+          "x": 18.89,
+          "y": 168.6,
+          "label": "Mythos 5",
+          "period": "Mythos 5"
+        },
+        {
+          "x": 21.49,
+          "y": 171.7,
+          "label": "Model 2 (early snapshot)",
+          "period": "Model 2 (early snapshot)"
+        },
+        {
+          "x": 24.38,
+          "y": 174.0,
+          "label": "Model 2",
+          "period": "Model 2"
+        },
+        {
+          "x": 27.78,
+          "y": 176.4,
+          "label": "Model 3 (early snapshot)",
+          "period": "Model 3 (early snapshot)"
+        },
+        {
+          "x": 29.13,
+          "y": 176.9,
+          "label": "Model 3",
+          "period": "Model 3"
+        },
+        {
+          "x": 29.44,
+          "y": 178.6,
+          "label": "Model 4",
+          "period": "Model 4"
+        }
+      ],
+      "legendText": "Filled: starting stock $2.1B (their fitted value)"
+    },
+    {
+      "name": "Starting stock $0.6B (Anthropic's own pre-2024 spending)",
+      "legendText": "Hollow: same models, starting stock $0.6B (Anthropic's own spending)",
+      "color": "violet",
+      "line": "none",
+      "size": 3,
+      "points": [
+        {
+          "x": 0.97,
+          "y": 124.7,
+          "label": "Claude 3 Opus",
+          "period": "Claude 3 Opus",
+          "hollow": true
+        },
+        {
+          "x": 1.64,
+          "y": 130.0,
+          "label": "Claude 3.5 Sonnet",
+          "period": "Claude 3.5 Sonnet",
+          "hollow": true
+        },
+        {
+          "x": 2.37,
+          "y": 133.2,
+          "label": "Claude 3.5 Sonnet (new)",
+          "period": "Claude 3.5 Sonnet (new)",
+          "hollow": true
+        },
+        {
+          "x": 3.39,
+          "y": 141.7,
+          "label": "Claude 3.7 Sonnet",
+          "period": "Claude 3.7 Sonnet",
+          "hollow": true
+        },
+        {
+          "x": 4.3,
+          "y": 144.8,
+          "label": "Claude Opus 4",
+          "period": "Claude Opus 4",
+          "hollow": true
+        },
+        {
+          "x": 6.32,
+          "y": 147.7,
+          "label": "Claude Sonnet 4.5",
+          "period": "Claude Sonnet 4.5",
+          "hollow": true
+        },
+        {
+          "x": 7.96,
+          "y": 152.3,
+          "label": "Claude Opus 4.5",
+          "period": "Claude Opus 4.5",
+          "hollow": true
+        },
+        {
+          "x": 10.5,
+          "y": 157.2,
+          "label": "Claude Opus 4.6",
+          "period": "Claude Opus 4.6",
+          "hollow": true
+        },
+        {
+          "x": 12.17,
+          "y": 162.3,
+          "label": "Mythos Preview (early snapshot)",
+          "period": "Mythos Preview (early snapshot)",
+          "hollow": true
+        },
+        {
+          "x": 14.11,
+          "y": 165.6,
+          "label": "Mythos Preview",
+          "period": "Mythos Preview",
+          "hollow": true
+        },
+        {
+          "x": 17.39,
+          "y": 168.6,
+          "label": "Mythos 5",
+          "period": "Mythos 5",
+          "hollow": true
+        },
+        {
+          "x": 19.99,
+          "y": 171.7,
+          "label": "Model 2 (early snapshot)",
+          "period": "Model 2 (early snapshot)",
+          "hollow": true
+        },
+        {
+          "x": 22.88,
+          "y": 174.0,
+          "label": "Model 2",
+          "period": "Model 2",
+          "hollow": true
+        },
+        {
+          "x": 26.28,
+          "y": 176.4,
+          "label": "Model 3 (early snapshot)",
+          "period": "Model 3 (early snapshot)",
+          "hollow": true
+        },
+        {
+          "x": 27.63,
+          "y": 176.9,
+          "label": "Model 3",
+          "period": "Model 3",
+          "hollow": true
+        },
+        {
+          "x": 27.94,
+          "y": 178.6,
+          "label": "Model 4",
+          "period": "Model 4",
+          "hollow": true
+        }
+      ]
+    },
+    {
+      "name": "15 points per doubling",
+      "legend": false,
+      "color": "violet",
+      "marker": "none",
+      "width": 1,
+      "tooltip": false,
+      "points": [
+        {
+          "x": 3.2,
+          "y": 129.5
+        },
+        {
+          "x": 29.33,
+          "y": 177.4
+        }
+      ]
+    },
+    {
+      "name": "9 points per doubling",
+      "legend": false,
+      "color": "violet",
+      "marker": "none",
+      "width": 1,
+      "line": "dashed",
+      "tooltip": false,
+      "points": [
+        {
+          "x": 1.0,
+          "y": 125.1
+        },
+        {
+          "x": 6.65,
+          "y": 149.7
+        }
+      ]
+    },
+    {
+      "name": "14 points per doubling",
+      "legend": false,
+      "color": "violet",
+      "marker": "none",
+      "width": 1,
+      "line": "dashed",
+      "tooltip": false,
+      "points": [
+        {
+          "x": 6.65,
+          "y": 149.7
+        },
+        {
+          "x": 27.83,
+          "y": 178.6
+        }
+      ]
+    },
+    {
+      "name": "2027 test: 14–15 points per doubling (returns stay near 0.65)",
+      "legendText": "2027 test: 14–15 pts per doubling = no change",
+      "color": "ink",
+      "marker": "none",
+      "width": 1.5,
+      "line": "dotted",
+      "tooltip": false,
+      "points": [
+        {
+          "x": 29.33,
+          "y": 177.4
+        },
+        {
+          "x": 117.32,
+          "y": 206.4
+        }
+      ]
+    },
+    {
+      "name": "2027 test: 9–10 points per doubling (one-time jump)",
+      "legendText": "9–10 = one-time jump; above 15 = rising returns",
+      "color": "ink",
+      "marker": "none",
+      "width": 1.5,
+      "line": "dotted",
+      "tooltip": false,
+      "points": [
+        {
+          "x": 29.33,
+          "y": 177.4
+        },
+        {
+          "x": 117.32,
+          "y": 196.4
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "point": "Against cumulative spending the capability line does not steepen, which is the core of their case that inputs, not an explosion, drove the speed-up.",
+      "text": "It shows that the line on this scale becomes flatter, rather than steeper.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "But the result depends on the assumed pre-2024 stock: with their fitted $2.1B the slope is unchanged; with Anthropic's own $0.6B it rises.",
+      "text": "Near $2 billion, there is virtually no jump: the returns look the same before and after October 2025 and R&D spending accounts for almost all of the acceleration; as the assumed starting stock falls, spending explains a smaller share of the speedup, and the remainder has to come from either rising returns or a one-time productivity jump.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "They commit to a test for 2027, when the starting stock no longer matters.",
+      "text": "If it gets 14 to 15, returns stay at near 0.65.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "They commit to a test for 2027, when the starting stock no longer matters.",
+      "text": "If it is clearly above 15, it means returns are increasing and points to acceleration toward an intelligence explosion.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "They commit to a test for 2027, when the starting stock no longer matters.",
+      "text": "If it is only 9 to 10, the change in October 2025 was indeed a one-time jump and returns stayed low (near 0.46).",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    }
+  ],
+  "notes": [
+    "Slopes in the title are the authors' (their Figure 4): 9 then 14 points per doubling with a $0.6B stock; 15 and 15 with $2.1B.",
+    "Cumulative spending is our rebuild of the authors' method: R&D from January 2024, spread evenly over the days of each financial period. It gives $6.08B at 7 October 2025 and $27.34B at 25 September 2026, against their $6.05B and $27.23B. Index values are our readings of METR's chart. Positions therefore differ slightly from their figure.",
+    "The dotted rays are our drawing of the three outcomes the authors name for 2027, over two further doublings of cumulative R&D from September 2026. They are not forecasts.",
+    "A doubling scale compresses recent spending: the last year of data spans about two doublings, the first twenty months two to three depending on the starting stock, which is why the early points move so much with the assumption.",
+    "The authors caution that this curve describes the historical path and is not a production function estimated holding other influences fixed."
+  ],
+  "sources": [
+    {
+      "label": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026), with online appendix",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "label": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2), Note 8 and quarterly results",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    }
+  ]
+}

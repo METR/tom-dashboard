@@ -107,3 +107,7 @@ Only the title, legend and chart are visible by default. The collapsed "Data and
 ## Lab colours
 
 On the Capabilities tab every chart uses the same colour per developer: OpenAI blue, Anthropic orange, Google aqua, xAI magenta, Meta violet, Chinese labs yellow, others gray. Keep to these when adding capability charts.
+
+## Imas & Garicano tab
+
+A tab may carry a `"summary"` box (`title`, `key` of `{color, text}`, `quotes`, `sources`) shown above its charts. Time charts may shade date ranges with `"bands": [{"from", "to", "label"}]`, and `"kind": "xy"` plots points with a numeric `x` instead of a date. On this tab violet marks figures the authors report or construct and blue marks data they do not report. Where a series is our rebuild of their method, the chart's caveats say so.

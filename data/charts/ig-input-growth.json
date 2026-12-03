@@ -1,0 +1,77 @@
+{
+  "title": "Input growth per year, before vs after Oct 2025",
+  "subtitle": "Growth factor per year in each research input, as reported by Imas and Garicano.",
+  "kind": "bars",
+  "alt": "Growth per year before and after October 2025: technical headcount 2.5 times in both periods; R&D spending 2.2 then 4.1 times; computing expenditure proxy 2.1 then 4.5 times.",
+  "categories": [
+    "Technical staff",
+    "R&D spending",
+    "Compute (proxy)"
+  ],
+  "y": {
+    "min": 0,
+    "max": 5,
+    "suffix": "x",
+    "decimals": 1
+  },
+  "series": [
+    {
+      "name": "Before October 2025",
+      "color": "faint",
+      "values": [
+        2.5,
+        2.2,
+        2.1
+      ]
+    },
+    {
+      "name": "After October 2025",
+      "color": "violet",
+      "values": [
+        2.5,
+        4.1,
+        4.5
+      ]
+    }
+  ],
+  "legendNote": "All figures are Imas and Garicano's",
+  "quotes": [
+    {
+      "point": "In the update they split inputs: hiring grew at the same rate throughout, while spending and compute growth roughly doubled.",
+      "text": "Technical headcount grew at roughly the same pace before and after October 2025, about 2.5 times a year in both periods, whereas growth in R&D spending jumped from 2.2 to 4.1 times a year and growth in our proxy for computing expenditure jumped from 2.1 to 4.5 times a year.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "So the acceleration in inputs was capital, not labour.",
+      "text": "In other words, virtually all of the acceleration in research inputs came from capital rather than labor.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "So the acceleration in inputs was capital, not labour.",
+      "text": "Computing expenditure alone explains about 30%, matching total R&D spending, of which compute accounts for more than four fifths.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    }
+  ],
+  "notes": [
+    "These are growth rates within each period, not the ratio of window averages shown in the other bar chart.",
+    "The compute series is the authors' proxy; the filing gives R&D compute only for years and year-to-date periods, and company-wide compute by quarter.",
+    "The three numbers are stated in the post; the underlying series behind them are not published."
+  ],
+  "sources": [
+    {
+      "label": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026), with online appendix",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "label": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2), Note 8 and quarterly results",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    }
+  ]
+}

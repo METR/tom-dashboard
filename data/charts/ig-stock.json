@@ -1,0 +1,80 @@
+{
+  "title": "Returns to research (ϕ) by assumed starting stock",
+  "subtitle": "Imas and Garicano's estimate of ϕ before and after October 2025 for four assumed pre-2024 R&D stocks. Below 1 means each advance makes the next harder.",
+  "kind": "bars",
+  "alt": "Estimated returns parameter before and after October 2025 for four starting stocks: 0.46 then 0.64 at 0.6 billion dollars; 0.54 then 0.65 at 1.0 billion; 0.59 then 0.66 at 1.4 billion; 0.66 then 0.67 at 2.1 billion. All are below one.",
+  "categories": [
+    "$0.6B",
+    "$1.0B",
+    "$1.4B",
+    "$2.1B"
+  ],
+  "y": {
+    "min": 0,
+    "max": 1,
+    "step": 0.25,
+    "decimals": 2
+  },
+  "series": [
+    {
+      "name": "ϕ before October 2025",
+      "color": "faint",
+      "values": [
+        0.46,
+        0.54,
+        0.59,
+        0.66
+      ]
+    },
+    {
+      "name": "ϕ after October 2025",
+      "color": "violet",
+      "values": [
+        0.64,
+        0.65,
+        0.66,
+        0.67
+      ]
+    }
+  ],
+  "legendNote": "All figures are Imas and Garicano's. The top of the axis, ϕ = 1, is the threshold for self-sustaining growth",
+  "quotes": [
+    {
+      "point": "Their one robust claim: ϕ is below one whatever stock is assumed.",
+      "text": "In sum, the core finding that ϕ is below one holds across every row of the table, with returns ranging from 0.46 to 0.67.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "Their other claims are not robust: with Anthropic's own spending as the stock, returns rose by about a third of the way to the threshold.",
+      "text": "using Anthropic’s own spending, ϕ rose enough over the past year to close roughly a third of the remaining gap to the critical ϕ=1 threshold",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "point": "Their other claims are not robust: with Anthropic's own spending as the stock, returns rose by about a third of the way to the threshold.",
+      "text": "In the lower limit, when we input Anthropic’s own reported initial spending of $0.6 billion, spending growth accounts for 30% of the acceleration, leaving either a rise in ϕ from 0.46 to 0.64 or a 2.2-fold one-time jump in productivity.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026)",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    }
+  ],
+  "notes": [
+    "From the table in the updated post. The four rows are: $0.6B, Anthropic's own spending; $1.0B, fitted on earlier data; $1.4B, fitted with a break; $2.1B, fitted with no break.",
+    "Share of the 1.9x acceleration explained by spending growth with no break: 30%, 51%, 69%, 93%. One-time productivity jump needed if ϕ is held constant: 2.2x, 1.7x, 1.4x, 1.1x.",
+    "ϕ comes from a fitted production function with sixteen observations; the original post gave a central 0.84 with a range of about 0.66 to 0.94 for the no-break fit, under a different conversion of the index."
+  ],
+  "sources": [
+    {
+      "label": "Imas and Garicano, Are we approaching an intelligence explosion? (updated 2 December 2026), with online appendix",
+      "url": "https://www.siliconcontinent.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "label": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2), Note 8 and quarterly results",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    }
+  ]
+}
