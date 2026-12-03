@@ -326,21 +326,13 @@
     },
     {
       "name": "Scale anchor",
-      "legendText": "Scale anchor: Claude 3.5 Sonnet = 130",
+      "legendText": "Anchor model (dotted lines)",
       "color": "ink",
       "line": "none",
       "marker": "diamond",
       "size": 5,
       "outline": true,
-      "labels": [
-        {
-          "i": 0,
-          "text": "3.5 Sonnet = 130",
-          "align": "left",
-          "dx": 8,
-          "dy": 4
-        }
-      ],
+      "labels": [],
       "points": [
         {
           "t": "2024-06-16",
@@ -386,6 +378,16 @@
     {
       "label": "Anthropic, Claude Fable 5.2 and Mythos 5.2 system card",
       "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+    }
+  ],
+  "refLines": [
+    {
+      "y": 130,
+      "label": "Anchor: Claude 3.5 Sonnet = 130"
+    },
+    {
+      "y": 150,
+      "label": "Anchor: GPT-5 = 150"
     }
   ]
 }

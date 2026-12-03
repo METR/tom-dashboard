@@ -127,6 +127,41 @@
     }
   };
 
+  /* Horizontal reference lines, e.g. the two anchor models that fix the ECI
+   * scale: "refLines": [{ "y": 130, "label": "Claude 3.5 Sonnet = 130" }]. */
+  var refLines = {
+    id: 'refLines',
+    beforeDatasetsDraw: function (chart) {
+      var lines = chart.options.plugins.refLines;
+      if (!lines || !lines.length) return;
+      var ctx = chart.ctx, area = chart.chartArea, y = chart.scales.y, c = colors();
+      lines.forEach(function (l) {
+        var py = y.getPixelForValue(l.y);
+        if (py < area.top || py > area.bottom) return;
+        ctx.save();
+        ctx.strokeStyle = c.ink;
+        ctx.globalAlpha = 0.55;
+        ctx.lineWidth = 1;
+        ctx.setLineDash([3, 3]);
+        ctx.beginPath();
+        ctx.moveTo(area.left, py);
+        ctx.lineTo(area.right, py);
+        ctx.stroke();
+        ctx.globalAlpha = 1;
+        ctx.setLineDash([]);
+        ctx.font = '10.5px ' + FONT;
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'bottom';
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = c.surface;
+        ctx.strokeText(l.label, area.left + 4, py - 2);
+        ctx.fillStyle = c.ink;
+        ctx.fillText(l.label, area.left + 4, py - 2);
+        ctx.restore();
+      });
+    }
+  };
+
   var barEndLabels = {
     id: 'barEndLabels',
     afterDatasetsDraw: function (chart) {
@@ -194,6 +229,7 @@
         interaction: { mode: 'nearest', intersect: false },
         plugins: {
           legend: { display: false },
+          refLines: spec.refLines || [],
           tooltip: Object.assign(tooltipBase(c), {
             filter: function (item) { return !item.dataset.noTooltip; },
             callbacks: {
@@ -223,7 +259,7 @@
           y: valueScale(spec.y, c, { fixedWidth: 50 })
         }
       },
-      plugins: [directLabels]
+      plugins: [refLines, directLabels]
     });
   }
 

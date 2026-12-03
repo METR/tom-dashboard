@@ -1558,28 +1558,12 @@
     },
     {
       "name": "Scale anchors",
-      "legendText": "Scale anchors: Claude 3.5 Sonnet = 130, GPT-5 = 150",
+      "legendText": "Anchor models (dotted lines)",
       "color": "ink",
       "line": "none",
       "marker": "diamond",
       "size": 5,
       "outline": true,
-      "labels": [
-        {
-          "i": 0,
-          "text": "3.5 Sonnet = 130",
-          "align": "left",
-          "dx": 7,
-          "dy": 11
-        },
-        {
-          "i": 1,
-          "text": "GPT-5 = 150",
-          "align": "left",
-          "dx": 7,
-          "dy": 11
-        }
-      ],
       "points": [
         {
           "t": "2024-06-20",
@@ -1632,6 +1616,16 @@
     {
       "label": "Epoch AI, AI capabilities progress has sped up",
       "url": "https://epoch.ai/data-insights/ai-capabilities-progress-has-sped-up/"
+    }
+  ],
+  "refLines": [
+    {
+      "y": 130,
+      "label": "Anchor: Claude 3.5 Sonnet = 130"
+    },
+    {
+      "y": 150,
+      "label": "Anchor: GPT-5 = 150"
     }
   ]
 }

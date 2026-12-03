@@ -133,5 +133,6 @@
       "label": "Google DeepMind, Gemini 4 Argon safety and security report",
       "url": "https://deepmind-media.storage.googleapis.com/gemini/gemini_4_safety_report.pdf"
     }
-  ]
+  ],
+  "legendNote": "Google DeepMind's own scale, not comparable with ECI"
 }

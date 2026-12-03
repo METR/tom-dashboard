@@ -20,7 +20,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "charts" / "eci.json"
 TREND_FROM = "2024-09-12"  # o1-mini, the first reasoning model
-ANCHORS = {"Claude 3.5 Sonnet": "3.5 Sonnet = 130", "GPT-5": "GPT-5 = 150"}  # fixed by Epoch
+ANCHORS = {"Claude 3.5 Sonnet", "GPT-5"}  # fixed by Epoch at 130 and 150
 LABELLED = {"GPT-4 (Mar 2023)": ("GPT-4", "left", -4, -11), "o1": ("o1", None, None, None)}
 
 # One colour per lab, shared by every chart on the Capabilities tab.
@@ -94,14 +94,13 @@ def main(path, downloaded):
 
     # Epoch fixes the scale with two anchor models; highlight them.
     anchors = [r for r in rows if (r["Display name"] or r["Model"]) in ANCHORS]
-    series.append({"name": "Scale anchors", "legendText": "Scale anchors: Claude 3.5 Sonnet = 130, GPT-5 = 150",
+    series.append({"name": "Scale anchors", "legendText": "Anchor models (dotted lines)",
                    "color": "ink", "line": "none", "marker": "diamond", "size": 5, "outline": True,
-                   "labels": [{"i": i, "text": ANCHORS[r["Display name"] or r["Model"]], "align": "left", "dx": 7, "dy": 11}
-                              for i, r in enumerate(anchors)],
                    "points": [{"t": r["date"], "y": r["eci"], "label": (r["Display name"] or r["Model"]) + " (anchor)"} for r in anchors]})
 
     spec = json.loads(OUT.read_text(encoding="utf-8"))
     spec["rate"] = rate
+    spec["refLines"] = [{"y": 130, "label": "Anchor: Claude 3.5 Sonnet = 130"}, {"y": 150, "label": "Anchor: GPT-5 = 150"}]
     spec["series"] = series
     spec["alt"] = (f"Epoch Capabilities Index for {len(rows)} models from {rows[0]['date'][:4]} to {rows[-1]['date'][:4]}, "
                    f"coloured by lab. The record high rose from {frontier[0]['eci']:.1f} to {last['eci']:.1f} "

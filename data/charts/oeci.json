@@ -419,5 +419,6 @@
       "label": "OpenAI, GPT-6.2 system card",
       "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
     }
-  ]
+  ],
+  "legendNote": "No anchor models: scores are calibrated to Epoch's across 35 shared models (GPT-5 = 151.2)"
 }
