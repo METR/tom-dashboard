@@ -1,5 +1,5 @@
 {
-  "title": "Anthropic pre-training compute multiplier (no scale published)",
+  "title": "Anthropic pre-training compute multiplier, no scale published",
   "subtitle": "A redrawing of the slide \"Pre-training compute multiplier over time (code)\" from Anthropic's IPO roadshow video. The vertical axis is logarithmic but carries no numbers, so heights are in units of the slide's gridlines.",
   "kind": "time",
   "alt": "Line through three dots and an arrowhead rising on an unlabelled log axis from July 2024 to about August 2026. Each segment is steeper than the last.",
@@ -97,7 +97,7 @@
   ],
   "notes": [
     "The slide has no numbers on its vertical axis, so the size of the multiplier is unknown. If each gridline were 10x, the rise from the first dot to the arrowhead would be about 30,000x; if each were 1.1x it would be about 1.5x. Both figures are from a LessWrong reader's analysis, which guesses 10x per gridline but calls that very uncertain.",
-    "What the slide does show without a scale is the shape: the slope roughly triples from the first segment to the second and doubles again in the third (our measurement from the image: about 0.05, 0.18 and 0.38 gridlines a month). On a log axis a rising slope means faster-than-exponential growth.",
+    "The title's acceleration figure needs no scale. The slope of the line in gridlines a year is about 0.7, then 2.2, then 4.6 (our measurement from the image), so the growth rate in log terms rose about 3.4x and then 2.1x, about 7x in all. The last segment ends in the arrowhead, not a dot; between the three dots alone the rise is about 3.4x. On a log axis a rising slope means faster-than-exponential growth.",
     "Dates are read from the horizontal axis, which is labelled \"Completion month\" and marked only at July 2024, April 2025, January 2026 and October 2026. The slide does not name the models.",
     "The title says \"(code)\" and \"pre-training\": the measure covers pre-training only, apparently on code. Changing the mix of training data toward code would raise it without any general gain.",
     "This is a marketing slide shown to prospective investors, not an audited figure."
@@ -119,5 +119,6 @@
       "label": "Anthropic, Form S-1/A (amendment 2)",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
     }
-  ]
+  ],
+  "rate": "growth rate up ~7x"
 }
