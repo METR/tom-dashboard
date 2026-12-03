@@ -1,183 +1,60 @@
 {
   "title": "R&D needed to hold the pace",
   "rate": "4x/yr",
-  "subtitle": "Annualized $B, log scale: Anthropic's R&D to date and the path Imas and Garicano say is needed to keep capability rising at the current rate. Violet: figures Imas and Garicano report or construct. Blue: data they do not report.",
-  "kind": "time",
-  "alt": "Anthropic annualized research spending rising to 38 billion dollars in the third quarter of 2026, then the authors' required path of 150 billion in 2027, 600 billion in 2028 and 2.4 trillion in 2029, compared with Anthropic revenue of 68 billion annualized and big-four cloud capital expenditure of 808 billion.",
+  "subtitle": "Annualized $B, log scale: Anthropic's latest R&D rate and the levels Imas and Garicano say are needed to keep capability rising at the current pace, with two comparisons they do not report.",
+  "kind": "hbars",
+  "alt": "Anthropic research spending of 38 billion dollars a year in the third quarter of 2026 and the authors' required 150 billion in 2027, 600 billion in 2028 and 2.4 trillion in 2029, against Anthropic revenue of 68 billion annualized and big-four cloud capital expenditure of 808 billion.",
+  "legendNote": "Violet: Imas and Garicano's figures. Blue: not in their post, for scale",
+  "valueName": "Annualized $B",
   "x": {
-    "min": 2024,
-    "max": 2030
-  },
-  "y": {
     "scale": "log",
-    "min": 1,
-    "max": 4000,
+    "min": 10,
+    "max": 6000,
     "ticks": [
-      1,
       10,
       100,
       1000
     ],
     "prefix": "$",
-    "suffix": "B"
+    "suffix": "B",
+    "decimals": 0
   },
-  "series": [
+  "bars": [
     {
-      "name": "Anthropic R&D, annualized by period",
-      "role": "primary",
+      "name": "R&D, Q3 2026",
+      "value": 38,
       "color": "violet",
-      "line": "step",
-      "marker": "none",
-      "points": [
-        {
-          "t": "2023-12-31",
-          "y": 0.42,
-          "period": "2023 ($422 million)"
-        },
-        {
-          "t": "2024-12-31",
-          "y": 2.27,
-          "period": "2024 ($2,275 million)"
-        },
-        {
-          "t": "2025-06-30",
-          "y": 3.73,
-          "period": "Jan–Jun 2025 ($1,850 million)"
-        },
-        {
-          "t": "2025-09-30",
-          "y": 6.92,
-          "period": "Jul–Sep 2025 ($1,744 million)"
-        },
-        {
-          "t": "2025-12-31",
-          "y": 10.89,
-          "period": "Oct–Dec 2025 ($2,744 million)"
-        },
-        {
-          "t": "2026-06-30",
-          "y": 19.66,
-          "period": "Jan–Jun 2026 ($9,741 million)"
-        },
-        {
-          "t": "2026-09-30",
-          "y": 37.71,
-          "period": "Jul–Sep 2026 ($9,499 million)"
-        }
-      ]
+      "note": "Stated in the post; the filing's July–September figure is $9,499 million"
     },
     {
-      "name": "Required path at 4x a year",
+      "name": "Needed, Q3 2027",
+      "value": 150,
       "color": "violet",
-      "line": "dashed",
-      "marker": "circle",
-      "size": 3,
-      "points": [
-        {
-          "t": "2026-09-30",
-          "y": 38
-        },
-        {
-          "t": "2027-09-30",
-          "y": 150
-        },
-        {
-          "t": "2028-09-30",
-          "y": 600
-        },
-        {
-          "t": "2029-09-30",
-          "y": 2400
-        }
-      ]
+      "note": "The authors' arithmetic: four times the year before"
     },
     {
-      "name": "Anthropic revenue, quarterly ×4",
-      "color": "blue",
-      "marker": "none",
-      "points": [
-        {
-          "t": "2025-03-31",
-          "y": 1.5
-        },
-        {
-          "t": "2025-06-30",
-          "y": 3.1
-        },
-        {
-          "t": "2025-09-30",
-          "y": 5.5
-        },
-        {
-          "t": "2025-12-31",
-          "y": 8.2
-        },
-        {
-          "t": "2026-03-31",
-          "y": 18.9
-        },
-        {
-          "t": "2026-06-30",
-          "y": 46.2
-        },
-        {
-          "t": "2026-09-30",
-          "y": 67.8
-        }
-      ]
+      "name": "Needed, Q3 2028",
+      "value": 600,
+      "color": "violet",
+      "note": "The authors' arithmetic"
     },
     {
-      "name": "Big-4 cloud capex, annualized",
-      "legendText": "Amazon, Alphabet, Microsoft, Meta capex",
+      "name": "Needed, Q3 2029",
+      "value": 2400,
+      "color": "violet",
+      "note": "The authors' arithmetic"
+    },
+    {
+      "name": "Revenue, Q3 2026",
+      "value": 67.8,
       "color": "blue",
-      "line": "dashed",
-      "marker": "none",
-      "points": [
-        {
-          "t": "2024-03-31",
-          "y": 177
-        },
-        {
-          "t": "2024-06-30",
-          "y": 211
-        },
-        {
-          "t": "2024-09-30",
-          "y": 235
-        },
-        {
-          "t": "2024-12-31",
-          "y": 289
-        },
-        {
-          "t": "2025-03-31",
-          "y": 288
-        },
-        {
-          "t": "2025-06-30",
-          "y": 353
-        },
-        {
-          "t": "2025-09-30",
-          "y": 389
-        },
-        {
-          "t": "2025-12-31",
-          "y": 475
-        },
-        {
-          "t": "2026-03-31",
-          "y": 519
-        },
-        {
-          "t": "2026-06-30",
-          "y": 660
-        },
-        {
-          "t": "2026-09-30",
-          "y": 808
-        }
-      ]
+      "note": "Anthropic booked revenue of $16,956 million in the quarter, times four (S-1/A)"
+    },
+    {
+      "name": "Big-4 capex, Q3 2026",
+      "value": 808,
+      "color": "blue",
+      "note": "Amazon, Alphabet, Microsoft and Meta, quarter times four (SEC filings); all capex, not AI only"
     }
   ],
   "quotes": [
@@ -201,8 +78,8 @@
     }
   ],
   "notes": [
-    "The required path is the authors' arithmetic ($38B times four each year), dated here from the end of September 2026. It is conditional on their estimate that returns stay near 0.65; it is not a forecast of what Anthropic will spend.",
-    "Blue lines are for scale and are not in the post: Anthropic's booked quarterly revenue times four (S-1/A), and the combined capital expenditure of the four largest cloud companies (SEC filings; all capex, not AI only). On the authors' path, one lab's R&D would pass today's big-four capex during 2028.",
+    "The required path is the authors' arithmetic ($38B times four each year). It is conditional on their estimate that returns stay near 0.65; it is not a forecast of what Anthropic will spend.",
+    "Blue bars are for scale and are not in the post: Anthropic's booked quarterly revenue times four (S-1/A), and the combined capital expenditure of the four largest cloud companies (SEC filings; all capex, not AI only). On the authors' path, one lab's R&D would pass today's big-four capex during 2028.",
     "Anthropic's filing also reports about $900.9B of committed future spend, about $451.6B of it before the end of 2030."
   ],
   "sources": [

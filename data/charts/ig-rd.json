@@ -1,11 +1,11 @@
 {
   "title": "Anthropic R&D spending by period",
   "rate": "6.19x between windows",
-  "subtitle": "Annualized $B, log scale. Each step is one financial period from the filing; horizontal bars are the two window averages. Violet: figures Imas and Garicano report or construct. Blue: data they do not report.",
+  "subtitle": "Annualized $B, log scale. Each step is one financial period from the filing; thick lines show growth within each window at the rates the authors report, dashed lines the window averages. Violet: figures Imas and Garicano report or construct. Blue: data they do not report.",
   "kind": "time",
-  "alt": "Anthropic research and development spending at an annual rate, stepping up from 0.4 billion dollars in 2023 to 37.7 billion in July to September 2026, with window averages of 3.55 and 22.0 billion, and company-wide quarterly compute and personnel expense for comparison.",
+  "alt": "Anthropic research and development spending at an annual rate, stepping up from 0.4 billion dollars in 2023 to 37.7 billion in July to September 2026, growing 2.2 times a year in the first window and 4.1 times a year in the second, with window averages of 3.55 and 22.0 billion, and company-wide quarterly compute and personnel expense for comparison.",
   "x": {
-    "min": 2023,
+    "min": 2024,
     "max": 2027
   },
   "y": {
@@ -43,16 +43,6 @@
       "marker": "none",
       "points": [
         {
-          "t": "2023-01-01",
-          "y": 0.42,
-          "period": "2023"
-        },
-        {
-          "t": "2023-12-31",
-          "y": 0.42,
-          "period": "2023 ($422 million)"
-        },
-        {
           "t": "2024-12-31",
           "y": 2.27,
           "period": "2024 ($2,275 million)"
@@ -85,11 +75,55 @@
       ]
     },
     {
-      "name": "Window 1 average",
-      "legendText": "Window averages: $3.55B, $22.0B",
+      "name": "Window 1 fitted growth, 2.2x/yr",
+      "legendText": "Their growth rates within each window: 2.2x/yr, then 4.1x/yr",
       "color": "ink",
       "marker": "none",
       "width": 3,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2024-02-29",
+          "y": 1.77,
+          "est": true,
+          "note": "Our construction: growth at the rate the authors report, with the level set so the line averages to their window figure"
+        },
+        {
+          "t": "2025-10-07",
+          "y": 6.26,
+          "est": true,
+          "note": "Our construction: growth at the rate the authors report, with the level set so the line averages to their window figure"
+        }
+      ]
+    },
+    {
+      "name": "Window 2 fitted growth, 4.1x/yr",
+      "legend": false,
+      "color": "ink",
+      "marker": "none",
+      "width": 3,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2025-10-08",
+          "y": 10.33,
+          "est": true,
+          "note": "Our construction: growth at the rate the authors report, with the level set so the line averages to their window figure"
+        },
+        {
+          "t": "2026-09-25",
+          "y": 40.24,
+          "est": true,
+          "note": "Our construction: growth at the rate the authors report, with the level set so the line averages to their window figure"
+        }
+      ]
+    },
+    {
+      "name": "Window 1 average",
+      "legendText": "Window averages (flat): $3.55B, $22.0B",
+      "color": "ink",
+      "marker": "none",
+      "width": 1.5,
       "points": [
         {
           "t": "2024-02-29",
@@ -99,14 +133,15 @@
           "t": "2025-10-07",
           "y": 3.554
         }
-      ]
+      ],
+      "line": "dashed"
     },
     {
       "name": "Window 2 average",
       "legend": false,
       "color": "ink",
       "marker": "none",
-      "width": 3,
+      "width": 1.5,
       "points": [
         {
           "t": "2025-10-08",
@@ -116,7 +151,8 @@
           "t": "2026-09-25",
           "y": 21.997
         }
-      ]
+      ],
+      "line": "dashed"
     },
     {
       "name": "Company-wide compute and infrastructure, quarterly ×4",
@@ -209,6 +245,7 @@
   "notes": [
     "R&D by period is the table in the authors' online appendix A ($ million): 2023 422; 2024 2,275; January–June 2025 1,850; July–September 2025 1,744; October–December 2025 2,744; January–June 2026 9,741; July–September 2026 9,499. The quarters are their differences of cumulative figures in Note 8. Each is divided by its length to give an annual rate.",
     "The filing does not split R&D by quarter within 2024 or within each first half, so the steps are as fine as the data allow. Spending is assumed uniform within each period, which makes the window averages depend on where the window edges fall.",
+    "The sloped lines use the growth rates the authors report for R&D spending, 2.2x a year before October 2025 and 4.1x after. They do not publish the fitted lines, so the level of each is ours: set so that the line averages to their window figure. On that basis spending runs from about $1.8B to $6.3B a year across window 1 and from $10.3B to $40.2B across window 2.",
     "A window average hides the growth inside it: under steady growth the second window would average far above the first even with no change in trend. The quarterly rate rose about 5.4x from July–September 2025 to July–September 2026.",
     "Blue lines are from the filing's quarterly statement of operations and cover the whole company, including compute used to serve customers. Imas and Garicano use them only to build a compute proxy; they are shown for the quarterly detail R&D lacks."
   ],
