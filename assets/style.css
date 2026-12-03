@@ -137,3 +137,15 @@ table.data td:nth-child(2) { white-space: nowrap; }
 .summary .quotes > li { margin: 0 0 12px; break-inside: avoid; }
 .summary ul:not(.quotes) { font-size: 12.5px; margin: 0 0 8px; padding-left: 18px; }
 @media (max-width: 900px) { .summary .quotes { columns: 1; } }
+
+/* Full-screen zoom of one chart. */
+.panel-head { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 10px; }
+.panel-head h2 { flex: 1; }
+.zoom { flex: none; border: 0; background: none; color: var(--muted, #777); font-size: 15px; line-height: 1; padding: 2px 4px; cursor: pointer; border-radius: 3px; opacity: .55; }
+.zoom:hover, .zoom:focus-visible { opacity: 1; background: rgba(127,127,127,.15); }
+body.has-zoom { overflow: hidden; }
+.panel.zoomed { position: fixed; inset: 0; z-index: 50; background: var(--bg, #fff); overflow: auto; padding: 20px 28px 28px; border-top: 0; }
+.panel.zoomed h2 { font-size: 24px; }
+.panel.zoomed .zoom { font-size: 22px; opacity: 1; }
+.panel.zoomed .canvas-wrap { height: calc(100vh - 230px); min-height: 280px; }
+.panel.zoomed .legend { font-size: 14px; }

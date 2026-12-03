@@ -1,10 +1,10 @@
 {
-  "title": "Growth, Feb ’24–Oct ’25 vs Oct ’25–Sep ’26",
-  "subtitle": "Ratio of yearly rates between the two windows Imas and Garicano compare.",
+  "title": "Window 2 average ÷ window 1 average",
+  "subtitle": "Each bar is the average over October 2025–September 2026 divided by the average over February 2024–October 2025. For spending and staff that is growth in a level; for the index it is growth in a rate (points a year), which is an acceleration.",
   "kind": "hbars",
   "alt": "Horizontal bars of growth factors between the two windows: R&D spend 6.2 times, R&D compute 6.2, R&D non-compute 6.6, a steady four-times-a-year spending benchmark 5.4, technical staff 3.1 and capability pace 1.9.",
   "legendNote": "Violet: Imas and Garicano's figures. Blue: our additions (compute split; what steady 4x/yr growth alone would give)",
-  "valueName": "Growth factor",
+  "valueName": "Ratio between windows",
   "x": {
     "min": 0,
     "max": 8,
@@ -14,7 +14,7 @@
   },
   "bars": [
     {
-      "name": "R&D spend",
+      "name": "R&D spend (level)",
       "value": 6.19,
       "color": "violet",
       "note": "Imas and Garicano's figure; 6.3 when rebuilt from quarterly data"
@@ -38,13 +38,13 @@
       "note": "Benchmark: ratio of window averages under constant 4x-a-year growth"
     },
     {
-      "name": "Technical staff",
+      "name": "Technical staff (level)",
       "value": 3.1,
       "color": "violet",
       "note": "Imas and Garicano, about 630 to about 1,960"
     },
     {
-      "name": "AECI pace",
+      "name": "AECI pts/yr (rate)",
       "value": 1.91,
       "color": "violet",
       "note": "Imas and Garicano's calculation from METR's AECI trend, +15 to +29 points a year"
@@ -83,6 +83,7 @@
     }
   ],
   "notes": [
+    "The bars mix two kinds of quantity. Spending and staff bars compare levels, so they show growth. The index bar compares rates of change, so it shows acceleration. Dividing one by the other is the standard research-productivity measure (output growth per unit of input), but that ratio falls whenever inputs grow exponentially, even with no change in the underlying relationship: steady 4x-a-year spending growth alone gives 5.4x between these windows.",
     "The windows differ in length (about 20 months and 12 months), so a ratio of average spending levels mostly reflects how far apart the windows are at the prevailing growth rate.",
     "Compute and non-compute grew by about the same factor, so the composition of R&D does not explain the ratio.",
     "METR's report says it is confident the acceleration was not due to an acceleration in the scale of training compute, and guesses that about 80% of the October 2026 acceleration is due to AI."

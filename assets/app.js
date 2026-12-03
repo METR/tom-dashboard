@@ -511,6 +511,7 @@
     if (!base) return h('section', { class: 'panel' }, h('h2', { text: ref.chart }), h('p', { class: 'sub', text: 'Chart file data/charts/' + ref.chart + '.json could not be loaded.' }));
     var height = ref.height || (tab && tab.height) || base.height || 170;
     var toggles = base.toggles || [];
+    var zoomed = false;
     var shown = {};
     (ref.show || []).forEach(function (id) { shown[id] = true; });
 
@@ -526,7 +527,7 @@
         if (t.y) Object.assign(spec.y, t.y);
         if (t.hideLabels) spec.hideLabels = true;
       });
-      if (tab && tab.hideLabels) spec.hideLabels = true;
+      if (tab && tab.hideLabels && !zoomed) spec.hideLabels = true;
       return spec;
     }
 
@@ -574,8 +575,23 @@
     more.appendChild(tableSlot);
     if (base.notes && base.notes.length) { more.appendChild(h('h3', { text: 'Caveats' })); more.appendChild(notesList(base.notes)); }
 
+    /* Zoom: the panel fills the window; Escape or the button returns it. */
+    var zoom = h('button', { class: 'zoom', type: 'button', title: 'Full screen', 'aria-label': 'Show this chart full screen', text: '\u2922' });
+    function setZoom(on) {
+      zoomed = on;
+      section.classList.toggle('zoomed', on);
+      document.body.classList.toggle('has-zoom', on);
+      wrap.style.height = on ? '' : height + 'px';
+      zoom.textContent = on ? '\u2715' : '\u2922';
+      zoom.title = on ? 'Close (Esc)' : 'Full screen';
+      zoom.setAttribute('aria-label', on ? 'Close full screen' : 'Show this chart full screen');
+      draw();
+    }
+    zoom.addEventListener('click', function () { setZoom(!zoomed); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && zoomed && section.isConnected) setZoom(false); });
+
     var section = h('section', { class: 'panel', id: 'chart-' + base.id },
-      heading(base, tab),
+      h('div', { class: 'panel-head' }, heading(base, tab), zoom),
       wrap, legendSlot, options, more);
     draw();
     return section;
