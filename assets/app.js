@@ -529,7 +529,7 @@
 
     var section = h('section', { class: 'panel', id: 'chart-' + base.id },
       heading(base, tab),
-      options, wrap, legendSlot, more);
+      wrap, legendSlot, options, more);
     draw();
     return section;
   }
