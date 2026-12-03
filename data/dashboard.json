@@ -60,6 +60,29 @@
       ]
     },
     {
+      "id": "usage",
+      "title": "Usage",
+      "columns": 2,
+      "panels": [
+        {
+          "chart": "revenue",
+          "height": 300,
+          "x": {
+            "min": 2023,
+            "max": 2027.2
+          }
+        },
+        {
+          "chart": "wau",
+          "height": 300
+        },
+        {
+          "chart": "hours",
+          "height": 300
+        }
+      ]
+    },
+    {
       "id": "finances",
       "title": "Finances",
       "columns": 2,
