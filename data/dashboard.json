@@ -29,6 +29,25 @@
         "aeci",
         "oeci",
         "gci"
+      ],
+      "subtitle": "Capability indexes"
+    },
+    {
+      "id": "math",
+      "parent": "capabilities",
+      "title": "Math benchmarks",
+      "columns": 3,
+      "height": 200,
+      "panels": [
+        "math-fm-v2",
+        "math-fm4-v2",
+        "math-otis",
+        "math-l5",
+        "math-fm-v1",
+        "math-fm4-v1",
+        "math-proofbench",
+        "math-erdos",
+        "math-gsm8k"
       ]
     },
     {

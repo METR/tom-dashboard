@@ -1,0 +1,933 @@
+{
+  "title": "FrontierMath Tiers 1–3 (v2)",
+  "rate": "record 95.1%, +39 pts in year to Nov 2026",
+  "subtitle": "Original, unpublished problems from undergraduate to early-research level, written by mathematicians for Epoch. This is the second problem set, released June 2026.",
+  "kind": "time",
+  "alt": "FrontierMath Tiers 1–3 (v2) scores by model release date, coloured by lab. The record rises to 95.1% (Claude Fable 5.2 (max), 2026-11-09).",
+  "x": {
+    "min": 2024,
+    "max": 2027
+  },
+  "y": {
+    "min": 0,
+    "max": 100,
+    "step": 25,
+    "suffix": "%",
+    "decimals": 1
+  },
+  "toggles": [
+    {
+      "id": "logit",
+      "shared": true,
+      "label": "Show log-odds scale",
+      "y": {
+        "scale": "logit",
+        "min": 0.5,
+        "max": 99.5,
+        "ticks": [
+          1,
+          5,
+          20,
+          50,
+          80,
+          95,
+          99
+        ],
+        "step": null
+      }
+    }
+  ],
+  "legendNote": "Part of the Epoch Capabilities Index",
+  "series": [
+    {
+      "name": "Record at release, with 95% interval",
+      "role": "primary",
+      "color": "ink",
+      "line": "step",
+      "marker": "none",
+      "width": 1.5,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2024-01-25",
+          "y": 0.0,
+          "label": "GPT-3.5 Turbo (Jan 2024)",
+          "lo": 0.0,
+          "hi": 1.3
+        },
+        {
+          "t": "2024-04-09",
+          "y": 0.7,
+          "label": "GPT-4 Turbo (Apr 2024)",
+          "lo": 0.2,
+          "hi": 2.5
+        },
+        {
+          "t": "2024-12-17",
+          "y": 14.7,
+          "label": "o1 (high)",
+          "lo": 11.1,
+          "hi": 19.3
+        },
+        {
+          "t": "2025-01-31",
+          "y": 18.6,
+          "label": "o3-mini (high)",
+          "lo": 14.5,
+          "hi": 23.5
+        },
+        {
+          "t": "2025-04-16",
+          "y": 36.1,
+          "label": "o4-mini (high)",
+          "lo": 30.8,
+          "hi": 41.9
+        },
+        {
+          "t": "2025-08-07",
+          "y": 55.4,
+          "label": "GPT-5 (high)",
+          "lo": 49.6,
+          "hi": 61.1
+        },
+        {
+          "t": "2025-10-07",
+          "y": 55.8,
+          "label": "GPT-5 Pro",
+          "lo": 50.0,
+          "hi": 61.5
+        },
+        {
+          "t": "2025-12-11",
+          "y": 74.0,
+          "label": "GPT-5.2 Pro",
+          "lo": 68.5,
+          "hi": 78.8
+        },
+        {
+          "t": "2026-03-05",
+          "y": 82.5,
+          "label": "GPT-5.4 Pro (xhigh)",
+          "lo": 77.6,
+          "hi": 86.4
+        },
+        {
+          "t": "2026-04-23",
+          "y": 87.7,
+          "label": "GPT-5.5 Pro (xhigh)",
+          "lo": 83.4,
+          "hi": 91.0
+        },
+        {
+          "t": "2026-07-09",
+          "y": 89.1,
+          "label": "GPT-5.6 Sol (max)",
+          "lo": 85.0,
+          "hi": 92.2
+        },
+        {
+          "t": "2026-09-01",
+          "y": 90.2,
+          "label": "Claude Fable 5.1 (max)",
+          "lo": 86.2,
+          "hi": 93.1
+        },
+        {
+          "t": "2026-09-03",
+          "y": 93.7,
+          "label": "GPT-6 Astra (max)",
+          "lo": 90.2,
+          "hi": 96.0
+        },
+        {
+          "t": "2026-11-09",
+          "y": 95.1,
+          "label": "Claude Fable 5.2 (max)",
+          "lo": 91.9,
+          "hi": 97.1
+        },
+        {
+          "t": "2026-11-20",
+          "y": 95.1
+        }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "color": "blue",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2024-01-25",
+          "y": 0.0,
+          "label": "GPT-3.5 Turbo (Jan 2024)",
+          "lo": 0.0,
+          "hi": 1.3
+        },
+        {
+          "t": "2024-04-09",
+          "y": 0.7,
+          "label": "GPT-4 Turbo (Apr 2024)",
+          "lo": 0.2,
+          "hi": 2.5
+        },
+        {
+          "t": "2024-07-18",
+          "y": 0.7,
+          "label": "GPT-4o mini",
+          "lo": 0.2,
+          "hi": 2.5
+        },
+        {
+          "t": "2024-08-06",
+          "y": 0.4,
+          "label": "GPT-4o (Aug 2024)",
+          "lo": 0.1,
+          "hi": 2.0
+        },
+        {
+          "t": "2024-12-17",
+          "y": 14.7,
+          "label": "o1 (high)",
+          "lo": 11.1,
+          "hi": 19.3
+        },
+        {
+          "t": "2025-01-31",
+          "y": 18.6,
+          "label": "o3-mini (high)",
+          "lo": 14.5,
+          "hi": 23.5
+        },
+        {
+          "t": "2025-04-14",
+          "y": 6.7,
+          "label": "GPT-4.1 mini",
+          "lo": 4.3,
+          "hi": 10.2
+        },
+        {
+          "t": "2025-04-14",
+          "y": 6.0,
+          "label": "GPT-4.1",
+          "lo": 3.8,
+          "hi": 9.4
+        },
+        {
+          "t": "2025-04-16",
+          "y": 36.1,
+          "label": "o4-mini (high)",
+          "lo": 30.8,
+          "hi": 41.9
+        },
+        {
+          "t": "2025-04-16",
+          "y": 33.3,
+          "label": "o3 (high)",
+          "lo": 28.1,
+          "hi": 39.0
+        },
+        {
+          "t": "2025-08-07",
+          "y": 55.4,
+          "label": "GPT-5 (high)",
+          "lo": 49.6,
+          "hi": 61.1
+        },
+        {
+          "t": "2025-08-07",
+          "y": 46.7,
+          "label": "GPT-5 mini (high)",
+          "lo": 40.9,
+          "hi": 52.5
+        },
+        {
+          "t": "2025-08-07",
+          "y": 20.0,
+          "label": "GPT-5 nano (high)",
+          "lo": 15.8,
+          "hi": 25.0
+        },
+        {
+          "t": "2025-10-07",
+          "y": 55.8,
+          "label": "GPT-5 Pro",
+          "lo": 50.0,
+          "hi": 61.5
+        },
+        {
+          "t": "2025-12-11",
+          "y": 74.0,
+          "label": "GPT-5.2 Pro",
+          "lo": 68.5,
+          "hi": 78.8
+        },
+        {
+          "t": "2025-12-11",
+          "y": 67.4,
+          "label": "GPT-5.2 (xhigh)",
+          "lo": 61.7,
+          "hi": 72.6
+        },
+        {
+          "t": "2026-03-05",
+          "y": 82.5,
+          "label": "GPT-5.4 Pro (xhigh)",
+          "lo": 77.6,
+          "hi": 86.4
+        },
+        {
+          "t": "2026-03-05",
+          "y": 78.6,
+          "label": "GPT-5.4 (xhigh)",
+          "lo": 73.5,
+          "hi": 83.0
+        },
+        {
+          "t": "2026-03-17",
+          "y": 51.2,
+          "label": "GPT-5.4 mini (xhigh)",
+          "lo": 45.4,
+          "hi": 57.0
+        },
+        {
+          "t": "2026-03-17",
+          "y": 44.9,
+          "label": "GPT-5.4 nano (high)",
+          "lo": 39.2,
+          "hi": 50.7
+        },
+        {
+          "t": "2026-04-23",
+          "y": 87.7,
+          "label": "GPT-5.5 Pro (xhigh)",
+          "lo": 83.4,
+          "hi": 91.0
+        },
+        {
+          "t": "2026-04-23",
+          "y": 85.3,
+          "label": "GPT-5.5 (xhigh)",
+          "lo": 80.7,
+          "hi": 88.9
+        },
+        {
+          "t": "2026-05-05",
+          "y": 26.3,
+          "label": "GPT-5.5 Instant",
+          "lo": 21.5,
+          "hi": 31.7
+        },
+        {
+          "t": "2026-07-09",
+          "y": 89.1,
+          "label": "GPT-5.6 Sol (max)",
+          "lo": 85.0,
+          "hi": 92.2
+        },
+        {
+          "t": "2026-07-09",
+          "y": 86.0,
+          "label": "GPT-5.6 Terra (max)",
+          "lo": 81.4,
+          "hi": 89.5
+        },
+        {
+          "t": "2026-07-09",
+          "y": 82.1,
+          "label": "GPT-5.6 Luna (max)",
+          "lo": 77.2,
+          "hi": 86.1
+        },
+        {
+          "t": "2026-09-03",
+          "y": 93.7,
+          "label": "GPT-6 Astra (max)",
+          "lo": 90.2,
+          "hi": 96.0
+        },
+        {
+          "t": "2026-09-22",
+          "y": 89.8,
+          "label": "GPT-6 Sol (max)",
+          "lo": 85.8,
+          "hi": 92.8
+        },
+        {
+          "t": "2026-09-22",
+          "y": 78.9,
+          "label": "GPT-6 Luna (max)",
+          "lo": 73.8,
+          "hi": 83.3
+        },
+        {
+          "t": "2026-09-29",
+          "y": 93.7,
+          "label": "GPT-6.1 Sol (max)",
+          "lo": 90.2,
+          "hi": 96.0
+        },
+        {
+          "t": "2026-10-26",
+          "y": 90.9,
+          "label": "GPT-6.1 Terra (max)",
+          "lo": 87.0,
+          "hi": 93.7
+        },
+        {
+          "t": "2026-11-17",
+          "y": 92.6,
+          "label": "GPT-6.2 Sol (max)",
+          "lo": 89.0,
+          "hi": 95.1
+        },
+        {
+          "t": "2026-11-17",
+          "y": 92.6,
+          "label": "GPT-6.2 Astra (max)",
+          "lo": 89.0,
+          "hi": 95.1
+        }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "color": "orange",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2025-08-05",
+          "y": 12.6,
+          "label": "Claude Opus 4.1",
+          "lo": 9.3,
+          "hi": 17.0
+        },
+        {
+          "t": "2025-09-29",
+          "y": 23.9,
+          "label": "Claude Sonnet 4.5 (32k thinking)",
+          "lo": 19.3,
+          "hi": 29.1
+        },
+        {
+          "t": "2025-11-24",
+          "y": 34.4,
+          "label": "Claude Opus 4.5 (32k thinking)",
+          "lo": 29.1,
+          "hi": 40.1
+        },
+        {
+          "t": "2026-02-05",
+          "y": 66.0,
+          "label": "Claude Opus 4.6 (max)",
+          "lo": 60.3,
+          "hi": 71.2
+        },
+        {
+          "t": "2026-04-16",
+          "y": 70.2,
+          "label": "Claude Opus 4.7 (max)",
+          "lo": 64.6,
+          "hi": 75.2
+        },
+        {
+          "t": "2026-05-28",
+          "y": 80.0,
+          "label": "Claude Opus 4.8",
+          "lo": 75.0,
+          "hi": 84.2
+        },
+        {
+          "t": "2026-06-09",
+          "y": 87.0,
+          "label": "Claude Fable 5 (max)",
+          "lo": 82.6,
+          "hi": 90.4
+        },
+        {
+          "t": "2026-06-30",
+          "y": 65.6,
+          "label": "Claude Sonnet 5 (max)",
+          "lo": 59.9,
+          "hi": 70.9
+        },
+        {
+          "t": "2026-07-24",
+          "y": 85.6,
+          "label": "Claude Opus 5 (max)",
+          "lo": 81.1,
+          "hi": 89.2
+        },
+        {
+          "t": "2026-09-01",
+          "y": 90.2,
+          "label": "Claude Fable 5.1 (max)",
+          "lo": 86.2,
+          "hi": 93.1
+        },
+        {
+          "t": "2026-09-22",
+          "y": 91.2,
+          "label": "Claude Opus 5.5 (max)",
+          "lo": 87.4,
+          "hi": 94.0
+        },
+        {
+          "t": "2026-09-28",
+          "y": 88.8,
+          "label": "Claude Sonnet 5.5 (max)",
+          "lo": 84.6,
+          "hi": 91.9
+        },
+        {
+          "t": "2026-10-07",
+          "y": 75.1,
+          "label": "Claude Haiku 5.5 (max)",
+          "lo": 69.7,
+          "hi": 79.8
+        },
+        {
+          "t": "2026-11-09",
+          "y": 95.1,
+          "label": "Claude Fable 5.2 (max)",
+          "lo": 91.9,
+          "hi": 97.1
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "color": "aqua",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2025-06-17",
+          "y": 24.6,
+          "label": "Gemini 2.5 Pro (Jun 2025)",
+          "lo": 19.9,
+          "hi": 29.9
+        },
+        {
+          "t": "2025-12-17",
+          "y": 51.2,
+          "label": "Gemini 3 Flash Preview",
+          "lo": 45.4,
+          "hi": 57.0
+        },
+        {
+          "t": "2026-02-19",
+          "y": 59.6,
+          "label": "Gemini 3.1 Pro Preview",
+          "lo": 53.9,
+          "hi": 65.2
+        },
+        {
+          "t": "2026-03-03",
+          "y": 27.7,
+          "label": "Gemini 3.1 Flash-Lite",
+          "lo": 22.8,
+          "hi": 33.2
+        },
+        {
+          "t": "2026-05-19",
+          "y": 62.8,
+          "label": "Gemini 3.5 Flash",
+          "lo": 57.0,
+          "hi": 68.2
+        },
+        {
+          "t": "2026-07-21",
+          "y": 58.9,
+          "label": "Gemini 3.6 Flash",
+          "lo": 53.1,
+          "hi": 64.5
+        },
+        {
+          "t": "2026-07-21",
+          "y": 26.0,
+          "label": "Gemini 3.5 Flash-Lite",
+          "lo": 21.2,
+          "hi": 31.4
+        },
+        {
+          "t": "2026-08-13",
+          "y": 71.6,
+          "label": "Gemini 3.7 Flash (high)",
+          "lo": 66.1,
+          "hi": 76.5
+        },
+        {
+          "t": "2026-09-02",
+          "y": 68.4,
+          "label": "Gemini 3.8 Flash (high)",
+          "lo": 62.8,
+          "hi": 73.6
+        },
+        {
+          "t": "2026-10-13",
+          "y": 86.0,
+          "label": "Gemini 4 Argon (high)",
+          "lo": 81.4,
+          "hi": 89.5
+        },
+        {
+          "t": "2026-11-10",
+          "y": 90.5,
+          "label": "Gemini 4 Carbon (high)",
+          "lo": 86.6,
+          "hi": 93.4
+        },
+        {
+          "t": "2026-11-12",
+          "y": 88.1,
+          "label": "Gemini 4 Hydrogen (xhigh)",
+          "lo": 83.8,
+          "hi": 91.3
+        },
+        {
+          "t": "2026-11-18",
+          "y": 91.2,
+          "label": "Gemini 4 Neon (xhigh)",
+          "lo": 87.4,
+          "hi": 94.0
+        }
+      ]
+    },
+    {
+      "name": "xAI",
+      "color": "magenta",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2026-02-17",
+          "y": 44.9,
+          "label": "Grok 4.20",
+          "lo": 39.2,
+          "hi": 50.7
+        },
+        {
+          "t": "2026-04-17",
+          "y": 42.8,
+          "label": "Grok 4.3 Beta",
+          "lo": 37.2,
+          "hi": 48.6
+        },
+        {
+          "t": "2026-07-08",
+          "y": 57.2,
+          "label": "Grok 4.5 (high)",
+          "lo": 51.4,
+          "hi": 62.8
+        },
+        {
+          "t": "2026-08-12",
+          "y": 66.0,
+          "label": "Grok 4.6 (xhigh)",
+          "lo": 60.3,
+          "hi": 71.2
+        },
+        {
+          "t": "2026-09-21",
+          "y": 53.0,
+          "label": "Grok 4.7 (xhigh)",
+          "lo": 47.2,
+          "hi": 58.7
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "color": "violet",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2026-09-02",
+          "y": 74.4,
+          "label": "Muse Spark 1.3 (xhigh)",
+          "lo": 69.0,
+          "hi": 79.1
+        },
+        {
+          "t": "2026-10-12",
+          "y": 82.1,
+          "label": "Muse Wonder (max)",
+          "lo": 77.2,
+          "hi": 86.1
+        },
+        {
+          "t": "2026-10-15",
+          "y": 69.8,
+          "label": "Muse Spark Open (xhigh)",
+          "lo": 64.3,
+          "hi": 74.9
+        },
+        {
+          "t": "2026-11-09",
+          "y": 72.6,
+          "label": "Muse Ember (max)",
+          "lo": 67.2,
+          "hi": 77.5
+        }
+      ]
+    },
+    {
+      "name": "Chinese labs",
+      "color": "yellow",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2025-09-24",
+          "y": 18.9,
+          "label": "Qwen3-Max-Instruct",
+          "lo": 14.8,
+          "hi": 23.9
+        },
+        {
+          "t": "2026-02-13",
+          "y": 31.2,
+          "label": "Qwen3.5 397B-A17B",
+          "lo": 26.1,
+          "hi": 36.8
+        },
+        {
+          "t": "2026-02-25",
+          "y": 18.2,
+          "label": "Qwen3.5 Flash",
+          "lo": 14.2,
+          "hi": 23.2
+        },
+        {
+          "t": "2026-03-31",
+          "y": 38.2,
+          "label": "Qwen 3.6 Plus (2026-04-02)",
+          "lo": 32.8,
+          "hi": 44.0
+        },
+        {
+          "t": "2026-04-07",
+          "y": 36.8,
+          "label": "GLM-5.1",
+          "lo": 31.4,
+          "hi": 42.6
+        },
+        {
+          "t": "2026-04-14",
+          "y": 20.4,
+          "label": "Qwen3.6 35B-A3B",
+          "lo": 16.1,
+          "hi": 25.4
+        },
+        {
+          "t": "2026-04-20",
+          "y": 57.2,
+          "label": "Kimi K2.6",
+          "lo": 51.4,
+          "hi": 62.8
+        },
+        {
+          "t": "2026-04-22",
+          "y": 35.1,
+          "label": "Qwen3.6 27B",
+          "lo": 29.8,
+          "hi": 40.8
+        },
+        {
+          "t": "2026-04-24",
+          "y": 45.3,
+          "label": "DeepSeek v4 Pro (max)",
+          "lo": 39.6,
+          "hi": 51.1
+        },
+        {
+          "t": "2026-04-27",
+          "y": 22.5,
+          "label": "Qwen 3.6 Flash (2026-04-16)",
+          "lo": 18.0,
+          "hi": 27.7
+        },
+        {
+          "t": "2026-05-19",
+          "y": 64.6,
+          "label": "Qwen3.7 Max",
+          "lo": 58.8,
+          "hi": 69.9
+        },
+        {
+          "t": "2026-06-02",
+          "y": 34.4,
+          "label": "Qwen3.7 Plus",
+          "lo": 29.1,
+          "hi": 40.1
+        },
+        {
+          "t": "2026-06-12",
+          "y": 54.0,
+          "label": "Kimi K2.7 Code",
+          "lo": 48.2,
+          "hi": 59.7
+        },
+        {
+          "t": "2026-06-16",
+          "y": 59.2,
+          "label": "GLM-5.2",
+          "lo": 53.3,
+          "hi": 64.8
+        },
+        {
+          "t": "2026-07-16",
+          "y": 72.2,
+          "label": "Kimi K3 (max)",
+          "lo": 66.7,
+          "hi": 77.1
+        },
+        {
+          "t": "2026-07-27",
+          "y": 19.3,
+          "label": "Qwen3.7 Flash",
+          "lo": 15.1,
+          "hi": 24.3
+        },
+        {
+          "t": "2026-07-31",
+          "y": 57.5,
+          "label": "DeepSeek V4 Flash 0731 (max)",
+          "lo": 51.7,
+          "hi": 63.2
+        },
+        {
+          "t": "2026-08-02",
+          "y": 74.7,
+          "label": "Qwen3.8 Max (xhigh)",
+          "lo": 69.4,
+          "hi": 79.4
+        },
+        {
+          "t": "2026-08-13",
+          "y": 64.6,
+          "label": "DeepSeek V4 Pro 0813 (max)",
+          "lo": 58.8,
+          "hi": 69.9
+        },
+        {
+          "t": "2026-08-14",
+          "y": 68.8,
+          "label": "GLM-5.3 (max)",
+          "lo": 63.2,
+          "hi": 73.9
+        },
+        {
+          "t": "2026-08-20",
+          "y": 55.8,
+          "label": "GLM-5.3-Flash (max)",
+          "lo": 50.0,
+          "hi": 61.5
+        },
+        {
+          "t": "2026-09-01",
+          "y": 65.6,
+          "label": "Qwen3.8 Max (0902) (xhigh)",
+          "lo": 59.9,
+          "hi": 70.9
+        },
+        {
+          "t": "2026-09-09",
+          "y": 67.4,
+          "label": "DeepSeek V4.1 Flash (max)",
+          "lo": 61.7,
+          "hi": 72.6
+        },
+        {
+          "t": "2026-10-17",
+          "y": 71.2,
+          "label": "DeepSeek V4.1 Flash 1017 (max)",
+          "lo": 65.7,
+          "hi": 76.2
+        },
+        {
+          "t": "2026-10-23",
+          "y": 78.2,
+          "label": "Kimi K3.1 Pro (Together, max)",
+          "lo": 73.1,
+          "hi": 82.6
+        },
+        {
+          "t": "2026-11-16",
+          "y": 78.6,
+          "label": "Qwen4-Max (xhigh)",
+          "lo": 73.5,
+          "hi": 83.0
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "color": "gray",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2026-07-15",
+          "y": 46.3,
+          "label": "Inkling Small (xhigh)",
+          "lo": 40.6,
+          "hi": 52.1
+        },
+        {
+          "t": "2026-07-15",
+          "y": 33.3,
+          "label": "Inkling (xhigh)",
+          "lo": 28.1,
+          "hi": 39.0
+        },
+        {
+          "t": "2026-10-06",
+          "y": 58.6,
+          "label": "Mistral Large 4 Preview (high)",
+          "lo": 52.8,
+          "hi": 64.2
+        },
+        {
+          "t": "2026-11-20",
+          "y": 41.1,
+          "label": "Inkling 2 Mini (xhigh)",
+          "lo": 35.5,
+          "hi": 46.9
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Original, unpublished problems from undergraduate to early-research level, written by mathematicians for Epoch. This is the second problem set, released June 2026.",
+    "Each dot is one model at its release date, using its best-scoring run where Epoch evaluated several reasoning settings. The step line joins the models that set a new record when released. 99 models are shown.",
+    "Intervals are 95% Wilson intervals built from Epoch's published standard error, by converting it to an effective number of questions (typically about 284 here). Where the standard error is zero because the score is 0% or 100%, the benchmark's typical number is used. Whiskers are drawn on record-setting models only; every dot's interval is in its tooltip.",
+    "The log-odds option plots ln(p / (1 − p)) with the axis still labelled in per cent. It stretches the regions near 0% and 100%, where equal steps in percentage points are harder to gain. Scores are clamped to 0.5%–99.5% so that 0% and 100% can be drawn.",
+    "Scores are from Epoch's benchmark data as downloaded on 3 December 2026."
+  ],
+  "sources": [
+    {
+      "label": "Epoch AI, Benchmarking Hub data (frontiermath_tiers_1_3_v2.csv in the zip file)",
+      "url": "https://epoch.ai/data/benchmark_data.zip"
+    },
+    {
+      "label": "Epoch AI, Capabilities & benchmarking",
+      "url": "https://epoch.ai/benchmarks"
+    },
+    {
+      "label": "Benchmark page",
+      "url": "https://epoch.ai/frontiermath"
+    }
+  ]
+}

@@ -149,3 +149,8 @@ body.has-zoom { overflow: hidden; }
 .panel.zoomed .zoom { font-size: 22px; opacity: 1; }
 .panel.zoomed .canvas-wrap { height: calc(100vh - 230px); min-height: 280px; }
 .panel.zoomed .legend { font-size: 14px; }
+
+/* Second-level navigation inside a tab (tabs with a "parent"). */
+.subtabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 18px; }
+.subtabs button { font: inherit; font-size: 13px; padding: 4px 12px; border: 1px solid var(--muted); border-radius: 999px; background: none; color: var(--muted); cursor: pointer; }
+.subtabs button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }

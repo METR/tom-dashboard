@@ -1,0 +1,278 @@
+{
+  "title": "FrontierMath Erdős",
+  "rate": "record 10.3%",
+  "subtitle": "Open problems posed by Paul Erdős, released September 2026. Not part of the Epoch Capabilities Index.",
+  "kind": "time",
+  "alt": "FrontierMath Erdős scores by model release date, coloured by lab. The record rises to 10.3% (GPT-6.2 Astra (max), 2026-11-17).",
+  "x": {
+    "min": 2025,
+    "max": 2027
+  },
+  "y": {
+    "min": 0,
+    "max": 100,
+    "step": 25,
+    "suffix": "%",
+    "decimals": 1
+  },
+  "toggles": [
+    {
+      "id": "logit",
+      "shared": true,
+      "label": "Show log-odds scale",
+      "y": {
+        "scale": "logit",
+        "min": 0.5,
+        "max": 99.5,
+        "ticks": [
+          1,
+          5,
+          20,
+          50,
+          80,
+          95,
+          99
+        ],
+        "step": null
+      }
+    }
+  ],
+  "legendNote": "Not part of the Epoch Capabilities Index",
+  "series": [
+    {
+      "name": "Record at release, with 95% interval",
+      "role": "primary",
+      "color": "ink",
+      "line": "step",
+      "marker": "none",
+      "width": 1.5,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2026-04-23",
+          "y": 0.0,
+          "label": "GPT-5.5 (xhigh)",
+          "lo": 0.0,
+          "hi": 5.4
+        },
+        {
+          "t": "2026-09-03",
+          "y": 2.9,
+          "label": "GPT-6 Astra (max)",
+          "lo": 0.8,
+          "hi": 10.2
+        },
+        {
+          "t": "2026-09-29",
+          "y": 4.4,
+          "label": "GPT-6.1 Sol (max)",
+          "lo": 1.5,
+          "hi": 12.3
+        },
+        {
+          "t": "2026-11-17",
+          "y": 10.3,
+          "label": "GPT-6.2 Astra (max)",
+          "lo": 5.1,
+          "hi": 19.8
+        },
+        {
+          "t": "2026-11-18",
+          "y": 10.3
+        }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "color": "blue",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2026-04-23",
+          "y": 0.0,
+          "label": "GPT-5.5 (xhigh)",
+          "lo": 0.0,
+          "hi": 5.4
+        },
+        {
+          "t": "2026-07-09",
+          "y": 0.0,
+          "label": "GPT-5.6 Sol (max)",
+          "lo": 0.0,
+          "hi": 5.4
+        },
+        {
+          "t": "2026-09-03",
+          "y": 2.9,
+          "label": "GPT-6 Astra (max)",
+          "lo": 0.8,
+          "hi": 10.2
+        },
+        {
+          "t": "2026-09-22",
+          "y": 1.5,
+          "label": "GPT-6 Sol (max)",
+          "lo": 0.3,
+          "hi": 7.9
+        },
+        {
+          "t": "2026-09-29",
+          "y": 4.4,
+          "label": "GPT-6.1 Sol (max)",
+          "lo": 1.5,
+          "hi": 12.3
+        },
+        {
+          "t": "2026-11-17",
+          "y": 10.3,
+          "label": "GPT-6.2 Astra (max)",
+          "lo": 5.1,
+          "hi": 19.8
+        }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "color": "orange",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2026-06-09",
+          "y": 0.0,
+          "label": "Claude Fable 5 (max)",
+          "lo": 0.0,
+          "hi": 5.4
+        },
+        {
+          "t": "2026-07-24",
+          "y": 0.0,
+          "label": "Claude Opus 5 (max)",
+          "lo": 0.0,
+          "hi": 5.4
+        },
+        {
+          "t": "2026-09-01",
+          "y": 0.0,
+          "label": "Claude Fable 5.1 (max)",
+          "lo": 0.0,
+          "hi": 5.4
+        },
+        {
+          "t": "2026-09-22",
+          "y": 2.9,
+          "label": "Claude Opus 5.5 (max)",
+          "lo": 0.8,
+          "hi": 10.2
+        },
+        {
+          "t": "2026-09-28",
+          "y": 2.9,
+          "label": "Claude Sonnet 5.5 (max)",
+          "lo": 0.8,
+          "hi": 10.4
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "color": "aqua",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2026-09-02",
+          "y": 0.0,
+          "label": "Gemini 3.8 Flash (high)",
+          "lo": 0.0,
+          "hi": 5.4
+        },
+        {
+          "t": "2026-10-13",
+          "y": 1.5,
+          "label": "Gemini 4 Argon (high)",
+          "lo": 0.3,
+          "hi": 7.9
+        },
+        {
+          "t": "2026-11-10",
+          "y": 2.9,
+          "label": "Gemini 4 Carbon (high)",
+          "lo": 0.8,
+          "hi": 10.2
+        },
+        {
+          "t": "2026-11-12",
+          "y": 2.9,
+          "label": "Gemini 4 Hydrogen (xhigh)",
+          "lo": 0.8,
+          "hi": 10.2
+        },
+        {
+          "t": "2026-11-18",
+          "y": 7.4,
+          "label": "Gemini 4 Neon (xhigh)",
+          "lo": 3.2,
+          "hi": 16.2
+        }
+      ]
+    },
+    {
+      "name": "xAI",
+      "color": "magenta",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2026-09-21",
+          "y": 0.0,
+          "label": "Grok 4.7 (xhigh)",
+          "lo": 0.0,
+          "hi": 5.4
+        }
+      ]
+    },
+    {
+      "name": "Chinese labs",
+      "color": "yellow",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2026-07-16",
+          "y": 0.0,
+          "label": "Kimi K3 (max)",
+          "lo": 0.0,
+          "hi": 5.4
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Open problems posed by Paul Erdős, released September 2026. Not part of the Epoch Capabilities Index.",
+    "Each dot is one model at its release date, using its best-scoring run where Epoch evaluated several reasoning settings. The step line joins the models that set a new record when released. 18 models are shown.",
+    "Intervals are 95% Wilson intervals built from Epoch's published standard error, by converting it to an effective number of questions (typically about 67 here). Where the standard error is zero because the score is 0% or 100%, the benchmark's typical number is used. Whiskers are drawn on record-setting models only; every dot's interval is in its tooltip.",
+    "The log-odds option plots ln(p / (1 − p)) with the axis still labelled in per cent. It stretches the regions near 0% and 100%, where equal steps in percentage points are harder to gain. Scores are clamped to 0.5%–99.5% so that 0% and 100% can be drawn.",
+    "Scores are from Epoch's benchmark data as downloaded on 3 December 2026."
+  ],
+  "sources": [
+    {
+      "label": "Epoch AI, Benchmarking Hub data (frontiermath_erdos.csv in the zip file)",
+      "url": "https://epoch.ai/data/benchmark_data.zip"
+    },
+    {
+      "label": "Epoch AI, Capabilities & benchmarking",
+      "url": "https://epoch.ai/benchmarks"
+    },
+    {
+      "label": "Benchmark page",
+      "url": "https://epoch.ai/frontiermath"
+    }
+  ]
+}

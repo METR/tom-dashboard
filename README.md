@@ -23,6 +23,7 @@ Opening `index.html` straight from disk will not work, because browsers block `f
 | `data/charts/<id>.json` | One chart: its series, axes, caveats and sources |
 | `scripts/check.py` | Checks that every chart file is well formed |
 | `scripts/build_eci.py` | Rebuilds the ECI chart from Epoch's score file (see the script for usage) |
+| `scripts/build_math.py` | Rebuilds the math-benchmark charts from Epoch's benchmark data zip (see the script for usage) |
 
 ## Add a chart
 
@@ -111,3 +112,7 @@ On the Capabilities tab every chart uses the same colour per developer: OpenAI b
 ## Imas & Garicano tab
 
 A tab may carry a `"summary"` box (`title`, `key` of `{color, text}`, `quotes`, `sources`) shown above its charts. Time charts may shade date ranges with `"bands": [{"from", "to", "label"}]`, and `"kind": "xy"` plots points with a numeric `x` instead of a date. On this tab violet marks figures the authors report or construct and blue marks data they do not report. Where a series is our rebuild of their method, the chart's caveats say so.
+
+## Sub-tabs, intervals and log-odds
+
+A tab with `"parent": "<tab id>"` is shown as a second-level button under that tab instead of in the top bar; the parent's button uses its `"subtitle"`. Points may carry `"lo"` and `"hi"` for a 95% interval: whiskers are drawn unless the series sets `"bars": false`, and the interval always appears in the tooltip. A toggle whose `y` sets `"scale": "logit"` (with `min`, `max` and `ticks` in per cent) redraws a percentage chart on a log-odds axis. A toggle with `"shared": true` switches every chart on the tab that has the same toggle. A `y` axis may set `"title"` and `"hideTicks": true`.

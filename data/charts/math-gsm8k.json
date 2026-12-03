@@ -1,0 +1,558 @@
+{
+  "title": "GSM8K",
+  "rate": "record 94.5%, +2 pts in year to Nov 2024",
+  "subtitle": "Grade-school word problems (2021). Scores are as reported by developers and leaderboards, collected by Epoch, with no standard errors.",
+  "kind": "time",
+  "alt": "GSM8K scores by model release date, coloured by lab. The record rises to 94.5% (DS-Coder-V2-Instruct, 2024-06-17).",
+  "x": {
+    "min": 2020,
+    "max": 2025
+  },
+  "y": {
+    "min": 0,
+    "max": 100,
+    "step": 25,
+    "suffix": "%",
+    "decimals": 1
+  },
+  "toggles": [
+    {
+      "id": "logit",
+      "shared": true,
+      "label": "Show log-odds scale",
+      "y": {
+        "scale": "logit",
+        "min": 0.5,
+        "max": 99.5,
+        "ticks": [
+          1,
+          5,
+          20,
+          50,
+          80,
+          95,
+          99
+        ],
+        "step": null
+      }
+    }
+  ],
+  "legendNote": "Part of the Epoch Capabilities Index",
+  "series": [
+    {
+      "name": "Record at release",
+      "role": "primary",
+      "color": "ink",
+      "line": "step",
+      "marker": "none",
+      "width": 1.5,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2020-06-22",
+          "y": 0.7,
+          "label": "babbage (1.3B)"
+        },
+        {
+          "t": "2022-03-15",
+          "y": 56.8,
+          "label": "code-davinci-002"
+        },
+        {
+          "t": "2022-11-28",
+          "y": 78.2,
+          "label": "GPT-3.5 (8-shot)"
+        },
+        {
+          "t": "2023-03-14",
+          "y": 92.0,
+          "label": "GPT-4 (Mar 2023)"
+        },
+        {
+          "t": "2024-06-17",
+          "y": 94.5,
+          "label": "DS-Coder-V2-Instruct"
+        },
+        {
+          "t": "2024-11-29",
+          "y": 94.5
+        }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "color": "blue",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2020-06-22",
+          "y": 0.7,
+          "label": "babbage (1.3B)"
+        },
+        {
+          "t": "2022-03-15",
+          "y": 56.8,
+          "label": "code-davinci-002"
+        },
+        {
+          "t": "2022-11-28",
+          "y": 78.2,
+          "label": "GPT-3.5 (8-shot)"
+        },
+        {
+          "t": "2023-03-14",
+          "y": 92.0,
+          "label": "GPT-4 (Mar 2023)"
+        },
+        {
+          "t": "2023-06-13",
+          "y": 90.0,
+          "label": "GPT-4 (Jun 2023)"
+        },
+        {
+          "t": "2023-06-13",
+          "y": 57.8,
+          "label": "GPT-3.5 Turbo (June 2023)"
+        },
+        {
+          "t": "2024-07-18",
+          "y": 91.3,
+          "label": "GPT-4o-mini"
+        }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "color": "orange",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2023-08-09",
+          "y": 86.7,
+          "label": "Claude Instant 1.2"
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "color": "aqua",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2024-02-21",
+          "y": 46.4,
+          "label": "Gemma 7B"
+        },
+        {
+          "t": "2024-02-21",
+          "y": 17.7,
+          "label": "Gemma 2B"
+        },
+        {
+          "t": "2024-05-23",
+          "y": 82.4,
+          "label": "Gemini 1.5 Flash (May 2024)"
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "color": "violet",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2022-05-02",
+          "y": 4.0,
+          "label": "OPT (175B)"
+        },
+        {
+          "t": "2022-05-03",
+          "y": 1.8,
+          "label": "OPT (66B)"
+        },
+        {
+          "t": "2023-02-24",
+          "y": 54.4,
+          "label": "LLaMA 65B"
+        },
+        {
+          "t": "2023-02-24",
+          "y": 44.1,
+          "label": "LLaMA 1 33B    "
+        },
+        {
+          "t": "2023-02-24",
+          "y": 20.5,
+          "label": "LLaMA-13B"
+        },
+        {
+          "t": "2023-02-24",
+          "y": 11.0,
+          "label": "LLAMA 1 7B"
+        },
+        {
+          "t": "2023-07-18",
+          "y": 69.6,
+          "label": "LLaMA 2 70B    "
+        },
+        {
+          "t": "2023-07-18",
+          "y": 42.2,
+          "label": "LLaMA-2 34B"
+        },
+        {
+          "t": "2023-07-18",
+          "y": 36.9,
+          "label": "LLaMA2-Chat 13B"
+        },
+        {
+          "t": "2023-07-18",
+          "y": 16.7,
+          "label": "LlaMA 2 7B"
+        },
+        {
+          "t": "2024-07-23",
+          "y": 82.4,
+          "label": "Llama-3.1-In 8B"
+        }
+      ]
+    },
+    {
+      "name": "Chinese labs",
+      "color": "yellow",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2023-06-01",
+          "y": 9.2,
+          "label": "Baichuan 1-7B"
+        },
+        {
+          "t": "2023-07-11",
+          "y": 26.8,
+          "label": "Baichuan 1-13B-Base"
+        },
+        {
+          "t": "2023-09-06",
+          "y": 52.8,
+          "label": "Baichuan-2 13B"
+        },
+        {
+          "t": "2023-09-20",
+          "y": 24.6,
+          "label": "Baichuan2 7B"
+        },
+        {
+          "t": "2023-09-24",
+          "y": 61.2,
+          "label": "Qwen-Chat 14B"
+        },
+        {
+          "t": "2023-09-28",
+          "y": 61.3,
+          "label": "Qwen 14B"
+        },
+        {
+          "t": "2023-09-28",
+          "y": 51.7,
+          "label": "Qwen 7B"
+        },
+        {
+          "t": "2023-11-02",
+          "y": 67.2,
+          "label": "Yi 34B"
+        },
+        {
+          "t": "2023-11-02",
+          "y": 35.4,
+          "label": "DS-Coder-33B-Base"
+        },
+        {
+          "t": "2023-11-02",
+          "y": 32.5,
+          "label": "Yi 6B"
+        },
+        {
+          "t": "2023-11-02",
+          "y": 21.3,
+          "label": "DS-Coder-6.7B-Base"
+        },
+        {
+          "t": "2023-11-02",
+          "y": 4.4,
+          "label": "DS-Coder-1.3B-Base"
+        },
+        {
+          "t": "2023-11-22",
+          "y": 76.0,
+          "label": "Yi-Chat 34B"
+        },
+        {
+          "t": "2023-11-22",
+          "y": 44.9,
+          "label": "Yi-Chat 6B"
+        },
+        {
+          "t": "2024-06-17",
+          "y": 94.5,
+          "label": "DS-Coder-V2-Instruct"
+        },
+        {
+          "t": "2024-09-17",
+          "y": 86.7,
+          "label": "Qwen2.5-Coder-7B-Instruct"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 91.1,
+          "label": "Qwen2.5-Coder-32B"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 83.9,
+          "label": "Qwen2.5-Coder-7B"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 65.8,
+          "label": "Qwen2.5-Coder-1.5B"
+        },
+        {
+          "t": "2024-11-21",
+          "y": 93.0,
+          "label": "Qwen2.5-Coder-32B-Instruct"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "color": "gray",
+      "line": "none",
+      "size": 2.6,
+      "bars": false,
+      "points": [
+        {
+          "t": "2022-04-04",
+          "y": 56.5,
+          "label": "PaLM 540B"
+        },
+        {
+          "t": "2022-04-04",
+          "y": 33.0,
+          "label": "PaLM 62B"
+        },
+        {
+          "t": "2022-07-06",
+          "y": 9.5,
+          "label": "BLOOM (176B)"
+        },
+        {
+          "t": "2023-03-15",
+          "y": 25.0,
+          "label": "Falcon (40B)"
+        },
+        {
+          "t": "2023-04-12",
+          "y": 28.1,
+          "label": "Vicuna-13B"
+        },
+        {
+          "t": "2023-04-24",
+          "y": 6.8,
+          "label": "Falcon 7B"
+        },
+        {
+          "t": "2023-05-05",
+          "y": 9.1,
+          "label": "MPT 7B"
+        },
+        {
+          "t": "2023-05-25",
+          "y": 33.8,
+          "label": "Falcon-Instruct (40B)"
+        },
+        {
+          "t": "2023-06-18",
+          "y": 22.6,
+          "label": "Vicuna v1.3 (13B)"
+        },
+        {
+          "t": "2023-06-22",
+          "y": 34.4,
+          "label": "MPT-Instruct (30B)"
+        },
+        {
+          "t": "2023-06-24",
+          "y": 32.4,
+          "label": "ChatGLM2 6B"
+        },
+        {
+          "t": "2023-07-05",
+          "y": 31.2,
+          "label": "InternLM 7B"
+        },
+        {
+          "t": "2023-07-20",
+          "y": 69.6,
+          "label": "StableBeluga2 70B"
+        },
+        {
+          "t": "2023-09-06",
+          "y": 54.4,
+          "label": "Falcon 180B"
+        },
+        {
+          "t": "2023-09-06",
+          "y": 45.7,
+          "label": "Baichuan2-Chat 13B"
+        },
+        {
+          "t": "2023-09-17",
+          "y": 15.7,
+          "label": "InternLM-Chat 20B"
+        },
+        {
+          "t": "2023-09-18",
+          "y": 62.9,
+          "label": "InternLM 20B"
+        },
+        {
+          "t": "2023-09-27",
+          "y": 54.4,
+          "label": "Mistral 7B"
+        },
+        {
+          "t": "2023-11-30",
+          "y": 21.2,
+          "label": "Qwen-1.8B"
+        },
+        {
+          "t": "2023-12-11",
+          "y": 74.4,
+          "label": "Mixtral 8x7B   "
+        },
+        {
+          "t": "2023-12-11",
+          "y": 35.4,
+          "label": "Mistral 7B"
+        },
+        {
+          "t": "2024-02-20",
+          "y": 57.7,
+          "label": "StarCoder2-15B"
+        },
+        {
+          "t": "2024-02-20",
+          "y": 32.7,
+          "label": "StarCoder2-7B"
+        },
+        {
+          "t": "2024-02-22",
+          "y": 21.6,
+          "label": "StarCoder2-3B"
+        },
+        {
+          "t": "2024-02-26",
+          "y": 46.0,
+          "label": "Nemotron-4 15B"
+        },
+        {
+          "t": "2024-04-15",
+          "y": 37.7,
+          "label": "CodeQwen1.5-7B"
+        },
+        {
+          "t": "2024-05-09",
+          "y": 53.8,
+          "label": "Falcon 2-11B"
+        },
+        {
+          "t": "2024-06-13",
+          "y": 87.6,
+          "label": "DS-Coder-V2-Lite-Instruct"
+        },
+        {
+          "t": "2024-06-13",
+          "y": 67.1,
+          "label": "DS-Coder-V2-Lite-Base"
+        },
+        {
+          "t": "2024-07-18",
+          "y": 84.2,
+          "label": "Mistral-Nemo 12B"
+        },
+        {
+          "t": "2024-08-16",
+          "y": 86.2,
+          "label": "Phi-3.5-mini"
+        },
+        {
+          "t": "2024-08-17",
+          "y": 88.7,
+          "label": "Phi-3.5-MoE"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 88.7,
+          "label": "Qwen2.5-Coder-14B"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 75.7,
+          "label": "Qwen2.5-Coder-3B"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 34.5,
+          "label": "Qwen2.5-Coder-0.5B"
+        },
+        {
+          "t": "2024-11-06",
+          "y": 94.2,
+          "label": "Qwen2.5-Coder-14B-Instruct"
+        },
+        {
+          "t": "2024-11-06",
+          "y": 80.7,
+          "label": "Qwen2.5-Coder-3B-Instruct"
+        },
+        {
+          "t": "2024-11-29",
+          "y": 38.6,
+          "label": "INTELLECT-1-Instruct"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Grade-school word problems (2021). Scores are as reported by developers and leaderboards, collected by Epoch, with no standard errors.",
+    "Each dot is one model at its release date, using its best-scoring run where Epoch evaluated several reasoning settings. The step line joins the models that set a new record when released. 80 models are shown.",
+    "Epoch's file has no standard errors for this benchmark, so no intervals are shown.",
+    "The log-odds option plots ln(p / (1 − p)) with the axis still labelled in per cent. It stretches the regions near 0% and 100%, where equal steps in percentage points are harder to gain. Scores are clamped to 0.5%–99.5% so that 0% and 100% can be drawn.",
+    "Scores are from Epoch's benchmark data as downloaded on 3 December 2026."
+  ],
+  "sources": [
+    {
+      "label": "Epoch AI, Benchmarking Hub data (gsm8k_external.csv in the zip file)",
+      "url": "https://epoch.ai/data/benchmark_data.zip"
+    },
+    {
+      "label": "Epoch AI, Capabilities & benchmarking",
+      "url": "https://epoch.ai/benchmarks"
+    },
+    {
+      "label": "Benchmark page",
+      "url": "https://epoch.ai/benchmarks"
+    }
+  ]
+}

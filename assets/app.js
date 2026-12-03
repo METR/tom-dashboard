@@ -20,7 +20,7 @@
   var FONT = '"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif';
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-  var state = { config: null, charts: {}, live: [], tab: null };
+  var state = { config: null, charts: {}, live: [], tab: null, shared: {} };
 
   function colors() { return PALETTE.light; }
 
@@ -66,6 +66,13 @@
     return (axis.prefix || '') + String(+Number(v).toFixed(3)) + (axis.suffix || '');
   }
 
+  /* Percentage to log-odds, clamped to the axis range so 0% and 100% stay drawable. */
+  function logit(pct, axis) {
+    var lo = axis && axis.min !== undefined ? axis.min : 0.5, hi = axis && axis.max !== undefined ? axis.max : 99.5;
+    var q = Math.min(hi, Math.max(lo, pct)) / 100;
+    return Math.log(q / (1 - q));
+  }
+
   function valueScale(axis, c, opts) {
     axis = axis || {};
     var scale = {
@@ -75,7 +82,16 @@
       border: { display: false },
       ticks: { callback: function (v) { return formatTick(v, axis); } }
     };
-    if (axis.scale === 'log') {
+    if (axis.scale === 'logit') {
+      /* Log-odds axis: values are percentages, drawn at ln(p / (1 - p)) and
+       * labelled in per cent. min, max and ticks are given in per cent. */
+      scale.min = logit(axis.min === undefined ? 0.5 : axis.min, axis);
+      scale.max = logit(axis.max === undefined ? 99.5 : axis.max, axis);
+      scale.afterBuildTicks = function (a) {
+        a.ticks = (axis.ticks || [1, 5, 20, 50, 80, 95, 99]).map(function (v) { return { value: logit(v, axis) }; });
+      };
+      scale.ticks.callback = function (v) { return String(+(100 / (1 + Math.exp(-v))).toFixed(1)) + '%'; };
+    } else if (axis.scale === 'log') {
       scale.type = 'logarithmic';
       if (axis.ticks) {
         scale.afterBuildTicks = function (a) {
@@ -121,6 +137,34 @@
           ctx.lineJoin = 'round';
           ctx.strokeText(l.text, lx, ly);
           ctx.fillText(l.text, lx, ly);
+          ctx.restore();
+        });
+      });
+    }
+  };
+
+  /* Confidence-interval whiskers for points that carry "lo" and "hi". */
+  var errorBars = {
+    id: 'errorBars',
+    beforeDatasetsDraw: function (chart) {
+      var ctx = chart.ctx, ys = chart.scales.y, area = chart.chartArea;
+      chart.data.datasets.forEach(function (ds, i) {
+        var meta = chart.getDatasetMeta(i);
+        if (meta.hidden || ds.noBars) return;
+        ds.data.forEach(function (d, j) {
+          if (d.lo === undefined || !meta.data[j]) return;
+          var x = meta.data[j].x;
+          if (x < area.left || x > area.right) return;
+          var y1 = Math.min(area.bottom, ys.getPixelForValue(d.lo)), y2 = Math.max(area.top, ys.getPixelForValue(d.hi));
+          ctx.save();
+          ctx.strokeStyle = ds.borderColor;
+          ctx.globalAlpha = 0.7;
+          ctx.lineWidth = 1.25;
+          ctx.beginPath();
+          ctx.moveTo(x, y1); ctx.lineTo(x, y2);
+          ctx.moveTo(x - 3, y1); ctx.lineTo(x + 3, y1);
+          ctx.moveTo(x - 3, y2); ctx.lineTo(x + 3, y2);
+          ctx.stroke();
           ctx.restore();
         });
       });
@@ -220,6 +264,8 @@
   function timeChart(canvas, spec, c) {
     var xAxis = spec.x || {};
     var xy = spec.kind === 'xy';
+    var isLogit = spec.y && spec.y.scale === 'logit';
+    function ty(v) { return isLogit ? logit(v, spec.y) : v; }
     var datasets = spec.series.map(function (s) {
       var trend = s.role === 'trend';
       var color = trend ? c.trend : (c[s.color] || c.blue);
@@ -228,7 +274,11 @@
       var radius = marker === 'none' ? 0 : (marker === 'triangle' || marker === 'diamond' ? 5 : (marker === 'rect' && primary ? 4.5 : (primary ? 3.5 : 2.8)));
       if (s.size && marker !== 'none') radius = s.size;
       var edge = s.outline ? c.ink : c.surface;
-      var data = s.points.map(function (p) { return { x: xy ? p.x : decimalYear(p.t), y: p.y, p: p }; });
+      var data = s.points.map(function (p) {
+        var d = { x: xy ? p.x : decimalYear(p.t), y: ty(p.y), p: p };
+        if (p.lo !== undefined && p.hi !== undefined) { d.lo = ty(p.lo); d.hi = ty(p.hi); }
+        return d;
+      });
       return {
         label: s.name,
         data: data,
@@ -246,6 +296,7 @@
         pointBorderWidth: data.map(function (d) { return d.p.hollow ? 2 : 1; }),
         order: trend ? 9 : (primary ? 1 : 2),
         noTooltip: trend || s.tooltip === false,
+        noBars: s.bars === false,
         directLabels: spec.hideLabels ? null : s.labels
       };
     });
@@ -270,7 +321,8 @@
               },
               label: function (item) {
                 var p = item.raw.p;
-                return (p.label ? p.label + ': ' : '') + formatValue(p.y, spec.y) + (p.est ? ' (estimate)' : '');
+                var ci = p.lo !== undefined && p.hi !== undefined ? ' (95% CI ' + formatValue(p.lo, spec.y) + ' to ' + formatValue(p.hi, spec.y) + ')' : '';
+                return (p.label ? p.label + ': ' : '') + formatValue(p.y, spec.y) + ci + (p.est ? ' (estimate)' : '');
               }
             }
           })
@@ -294,7 +346,7 @@
           })()
         }
       },
-      plugins: [bands, refLines, directLabels]
+      plugins: [bands, refLines, errorBars, directLabels]
     });
   }
 
@@ -519,6 +571,8 @@
     var zoomed = false;
     var shown = {};
     (ref.show || []).forEach(function (id) { shown[id] = true; });
+    /* A "shared" toggle applies to every chart that has it, across the tab. */
+    toggles.forEach(function (t) { if (t.shared && state.shared[t.id]) shown[t.id] = true; });
 
     function effective() {
       var spec = Object.assign({}, base);
@@ -566,7 +620,14 @@
       toggles.forEach(function (t) {
         var box = h('input', { type: 'checkbox' });
         box.checked = !!shown[t.id];
-        box.addEventListener('change', function () { shown[t.id] = box.checked; draw(); });
+        box.addEventListener('change', function () {
+          shown[t.id] = box.checked;
+          if (!t.shared) { draw(); return; }
+          state.shared[t.id] = box.checked;
+          var at = window.scrollY;
+          render();
+          window.scrollTo(0, at);
+        });
         options.appendChild(h('label', null, box, t.label));
       });
     }
@@ -632,6 +693,18 @@
     Chart.defaults.font.size = 11;
     Chart.defaults.color = c.text2;
 
+    var top = tab.parent || tab.id;
+    var family = state.config.tabs.filter(function (t) { return t.id === top || t.parent === top; });
+    if (family.length > 1) {
+      var sub = h('nav', { class: 'subtabs', 'aria-label': 'Sections of this tab' });
+      family.forEach(function (t) {
+        var b = h('button', { type: 'button', 'aria-pressed': t.id === tab.id ? 'true' : 'false', text: t.subtitle || t.title });
+        b.addEventListener('click', function () { location.hash = t.id; });
+        sub.appendChild(b);
+      });
+      main.appendChild(sub);
+    }
+
     if (tab.kind === 'sources') {
       main.appendChild(sourcesTab());
     } else {
@@ -641,8 +714,8 @@
       (tab.panels || []).forEach(function (entry) { grid.appendChild(panel(entry, c, tab)); });
     }
     Array.prototype.forEach.call(document.querySelectorAll('#tabs button'), function (b) {
-      b.setAttribute('aria-selected', b.dataset.tab === tab.id ? 'true' : 'false');
-      b.tabIndex = b.dataset.tab === tab.id ? 0 : -1;
+      b.setAttribute('aria-selected', b.dataset.tab === top ? 'true' : 'false');
+      b.tabIndex = b.dataset.tab === top ? 0 : -1;
     });
   }
 
@@ -655,6 +728,7 @@
   function buildTabs() {
     var nav = document.getElementById('tabs');
     state.config.tabs.forEach(function (tab) {
+      if (tab.parent) return;
       var b = h('button', { type: 'button', role: 'tab', 'data-tab': tab.id, text: tab.title });
       b.addEventListener('click', function () { location.hash = tab.id; });
       nav.appendChild(b);
