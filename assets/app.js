@@ -397,11 +397,11 @@
 
   /* One chart panel. A chart may define toggles: checkboxes that show extra
    * series (those with a matching "group") and may widen the axes. */
-  function panel(entry, c) {
+  function panel(entry, c, tab) {
     var ref = typeof entry === 'string' ? { chart: entry } : entry;
     var base = state.charts[ref.chart];
     if (!base) return h('section', { class: 'panel' }, h('h2', { text: ref.chart }), h('p', { class: 'sub', text: 'Chart file data/charts/' + ref.chart + '.json could not be loaded.' }));
-    var height = ref.height || base.height || 210;
+    var height = ref.height || (tab && tab.height) || base.height || 210;
     var toggles = base.toggles || [];
     var shown = {};
     (ref.show || []).forEach(function (id) { shown[id] = true; });
@@ -409,7 +409,7 @@
     function effective() {
       var spec = Object.assign({}, base);
       spec.x = Object.assign({}, base.x, ref.x);
-      spec.y = Object.assign({}, base.y);
+      spec.y = Object.assign({}, base.y, ref.y);
       if (base.series) spec.series = base.series.filter(function (s) { return !s.group || shown[s.group]; });
       toggles.forEach(function (t) {
         if (!shown[t.id]) return;
@@ -417,6 +417,7 @@
         if (t.y) Object.assign(spec.y, t.y);
         if (t.hideLabels) spec.hideLabels = true;
       });
+      if (tab && tab.compact) spec.hideLabels = true;
       return spec;
     }
 
@@ -503,9 +504,9 @@
     if (tab.kind === 'sources') {
       main.appendChild(sourcesTab());
     } else {
-      var grid = h('div', { class: 'grid', style: '--cols:' + (tab.columns || 2) });
+      var grid = h('div', { class: 'grid' + (tab.compact ? ' compact' : ''), style: '--cols:' + (tab.columns || 2) });
       main.appendChild(grid);
-      (tab.panels || []).forEach(function (entry) { grid.appendChild(panel(entry, c)); });
+      (tab.panels || []).forEach(function (entry) { grid.appendChild(panel(entry, c, tab)); });
     }
     Array.prototype.forEach.call(document.querySelectorAll('#tabs button'), function (b) {
       b.setAttribute('aria-selected', b.dataset.tab === tab.id ? 'true' : 'false');

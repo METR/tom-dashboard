@@ -1,5 +1,5 @@
 {
-  "title": "Pretraining loss on OpenAI's code evaluation set",
+  "title": "Pretraining loss, OpenAI code eval",
   "rate": "−0.16/yr",
   "subtitle": "Base-model log-perplexity on a fixed snapshot of OpenAI's internal codebase. Lower is better. Microsoft's models were evaluated on the same set, with the same tokenizer, with OpenAI's permission.",
   "kind": "time",

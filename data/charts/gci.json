@@ -1,0 +1,134 @@
+{
+  "title": "Google DeepMind's GCI v2",
+  "rate": "+4.7 pts/mo",
+  "subtitle": "Google DeepMind's internal General Capability Index, modelled on Epoch's ECI but on its own scale: these values cannot be compared with ECI, AECI or OECI.",
+  "kind": "time",
+  "alt": "Google DeepMind's GCI v2 score for Gemini models rising from about 78 for Gemini 3 Flash in December 2025 to about 135 for Gemini 4 Carbon in October 2026.",
+  "x": {
+    "min": 2024,
+    "max": 2027.2
+  },
+  "y": {
+    "min": 60,
+    "max": 140,
+    "step": 20,
+    "decimals": 1
+  },
+  "series": [
+    {
+      "name": "GCI v2",
+      "legend": false,
+      "role": "primary",
+      "color": "blue",
+      "labels": [
+        {
+          "i": 0,
+          "text": "Gemini 3 Flash",
+          "dx": -6,
+          "dy": -9
+        },
+        {
+          "i": 6,
+          "text": "Gemini 4 Argon",
+          "dx": -6,
+          "dy": -9
+        }
+      ],
+      "points": [
+        {
+          "t": "2025-12-17",
+          "y": 77.9,
+          "label": "Gemini 3 Flash",
+          "est": true,
+          "note": "Read off the Gemini 4 Carbon report's Figure 3.1"
+        },
+        {
+          "t": "2026-02-19",
+          "y": 88.2,
+          "label": "Gemini 3.1 Pro",
+          "est": true,
+          "note": "Read off the Gemini 4 Carbon report's Figure 3.1"
+        },
+        {
+          "t": "2026-05-19",
+          "y": 93.8,
+          "label": "Gemini 3.5 Flash",
+          "est": true,
+          "note": "Read off the Gemini 4 Carbon report's Figure 3.1"
+        },
+        {
+          "t": "2026-07-21",
+          "y": 99.3,
+          "label": "Gemini 3.6 Flash",
+          "est": true,
+          "note": "Read off the Gemini 4 Carbon report's Figure 3.1"
+        },
+        {
+          "t": "2026-08-13",
+          "y": 110.1,
+          "label": "Gemini 3.7 Flash",
+          "est": true,
+          "note": "Read off the Gemini 4 Carbon report's Figure 3.1"
+        },
+        {
+          "t": "2026-09-02",
+          "y": 114.5,
+          "label": "Gemini 3.8 Flash",
+          "est": true,
+          "note": "Read off the Gemini 4 Carbon report's Figure 3.1"
+        },
+        {
+          "t": "2026-10-13",
+          "y": 131.7,
+          "label": "Gemini 4 Argon",
+          "est": true,
+          "note": "Read off the Gemini 4 Carbon report's Figure 3.1"
+        },
+        {
+          "t": "2026-10-28",
+          "y": 134.5,
+          "label": "Gemini 4 Carbon",
+          "est": true,
+          "note": "Read off the Gemini 4 Carbon report's Figure 3.1"
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "text": "We do this by measuring its general capability using GCI v2, our internal General Capability Index modeled on the Epoch Capabilities Index (ECI)",
+      "source": "Google DeepMind, Gemini 4 Neon safety and security report (November 2026)",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"
+    },
+    {
+      "text": "Across historical frontier Gemini releases, this general capability score has increased at a rate of roughly 4.7 GCI points per month.",
+      "source": "Google DeepMind, Gemini 4 Neon safety and security report",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"
+    },
+    {
+      "text": "Because we use different models and benchmarks, GCI v1 scores are not comparable to ECI scores.",
+      "source": "Google DeepMind, Gemini 4 Argon safety and security report (October 2026)",
+      "url": "https://deepmind-media.storage.googleapis.com/gemini/gemini_4_safety_report.pdf"
+    }
+  ],
+  "notes": [
+    "Growth rate in the title: Google DeepMind's stated rate across historical frontier Gemini releases, about 56 GCI points a year. GCI points are a different unit from ECI points.",
+    "Google DeepMind publishes no exact GCI values; all points are read off the Gemini 4 Carbon report's figure by pixel position. Release dates on that figure match the known release dates.",
+    "GCI v2 replaced GCI v1 (October 2026, values about 0.5 to 3.3) with new scaling; the two versions cannot be compared. Gemini 4 Argon is about 132 on GCI v2 and about 165 on Epoch's ECI.",
+    "The Gemini 4 Argon report concludes there is no significant end-to-end acceleration of AI R&D on GCI v1."
+  ],
+  "sources": [
+    {
+      "label": "Google DeepMind, Gemini 4 Carbon safety and security report",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf"
+    },
+    {
+      "label": "Google DeepMind, Gemini 4 Neon safety and security report",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"
+    },
+    {
+      "label": "Google DeepMind, Gemini 4 Argon safety and security report",
+      "url": "https://deepmind-media.storage.googleapis.com/gemini/gemini_4_safety_report.pdf"
+    }
+  ]
+}

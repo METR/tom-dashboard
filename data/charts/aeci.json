@@ -1,0 +1,212 @@
+{
+  "title": "Anthropic's ECI (AECI)",
+  "rate": "+29 pts/yr",
+  "subtitle": "Anthropic's fork of Epoch's index, with internal benchmarks added. Same anchors (Claude 3.5 Sonnet = 130, GPT-5 = 150) but not directly comparable with Epoch's scores. Models are dated when a snapshot became available to most Anthropic staff, not by public release.",
+  "kind": "time",
+  "alt": "Anthropic's capability index for its frontier models rising from about 125 for Claude 3 Opus in early 2024 to 178.6 for an internal model in September 2026, steepening after October 2025.",
+  "hollowMeans": "Internal model at that date",
+  "x": {
+    "min": 2024,
+    "max": 2027.2
+  },
+  "y": {
+    "min": 120,
+    "max": 180,
+    "step": 20,
+    "decimals": 1
+  },
+  "series": [
+    {
+      "name": "AECI frontier",
+      "legend": false,
+      "role": "primary",
+      "color": "blue",
+      "labels": [
+        {
+          "i": 1,
+          "text": "3.5 Sonnet",
+          "dx": -6,
+          "dy": -9
+        },
+        {
+          "i": 3,
+          "text": "3.7 Sonnet",
+          "dx": -6,
+          "dy": -9
+        },
+        {
+          "i": 7,
+          "text": "Opus 4.6",
+          "dx": -6,
+          "dy": -8
+        },
+        {
+          "i": 10,
+          "text": "Mythos 5",
+          "dx": -6,
+          "dy": -8
+        },
+        {
+          "i": 15,
+          "text": "Model 4",
+          "dx": -6,
+          "dy": -9
+        }
+      ],
+      "points": [
+        {
+          "t": "2024-02-29",
+          "y": 124.7,
+          "label": "Claude 3 Opus",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2024-06-16",
+          "y": 130.0,
+          "label": "Claude 3.5 Sonnet",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2024-10-10",
+          "y": 133.2,
+          "label": "Claude 3.5 Sonnet (new)",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2025-02-19",
+          "y": 141.7,
+          "label": "Claude 3.7 Sonnet",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2025-05-19",
+          "y": 144.8,
+          "label": "Claude Opus 4",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2025-09-22",
+          "y": 147.7,
+          "label": "Claude Sonnet 4.5",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2025-11-19",
+          "y": 152.3,
+          "label": "Claude Opus 4.5",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-01-24",
+          "y": 157.2,
+          "label": "Claude Opus 4.6",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-02-24",
+          "y": 162.3,
+          "label": "Mythos Preview (early snapshot)",
+          "hollow": true,
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-04-01",
+          "y": 165.6,
+          "label": "Mythos Preview",
+          "hollow": true,
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-06-01",
+          "y": 168.6,
+          "label": "Mythos 5",
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-07-10",
+          "y": 171.7,
+          "label": "Model 2 (early snapshot)",
+          "hollow": true,
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-08-07",
+          "y": 174.0,
+          "label": "Model 2",
+          "hollow": true,
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-09-09",
+          "y": 176.4,
+          "label": "Model 3 (early snapshot)",
+          "hollow": true,
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-09-22",
+          "y": 176.9,
+          "label": "Model 3",
+          "hollow": true,
+          "est": true,
+          "note": "Read off METR's chart"
+        },
+        {
+          "t": "2026-09-25",
+          "y": 178.6,
+          "label": "Model 4",
+          "hollow": true,
+          "note": "Value stated in METR's text"
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Since October 2025, benchmark scores (measured via AECI, Anthropic’s version of the Epoch Capabilities Index) for Anthropic’s models have been growing at an estimated 1.9x the pre-October 2025 rate [95% confidence interval: 1.5–2.8x], implying that Anthropic has made roughly two years of historical progress over the last year.",
+      "source": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "text": "Anthropic models had a lower historical growth rate on AECI than the broader industry frontier before late 2025, which could explain some of the acceleration.",
+      "source": "METR, Independent assessment of AI R&D acceleration at Anthropic",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "text": "It follows the methodology of the Epoch Capabilities Index but uses internal benchmark results, so the scores are not comparable to Epoch’s public leaderboard. The scale is fixed by Claude Sonnet 3.5 at 130 and GPT-5 at 150.",
+      "source": "Anthropic, Claude Fable 5.2 and Mythos 5.2 system card (November 2026)",
+      "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+    }
+  ],
+  "notes": [
+    "Growth rate in the title: METR's fit gives +15 points a year before a breakpoint on 7 October 2025 and +29 after it (1.9x; 95% CI 1.5–2.8x). Anthropic's own fit in the Fable 5.2 system card gives 15.3 and 28.7.",
+    "All values except Model 4 are read off METR's chart by pixel position (about ±0.2 points). The chart was checked against the two values METR states exactly. Anthropic's system cards give exact values only for 2026 models, on slightly different fits.",
+    "AECI is refit as models are added, which shifts the whole scale; values from different fits should not be mixed. Anthropic's 95% intervals on recent models are about ±4 to 6 points.",
+    "Dates are internal-availability dates, earlier than public releases, so this chart is not on the same date basis as Epoch's ECI or OpenAI's OECI.",
+    "Each lab's index uses benchmarks that may favour its own models. Model 4's benchmarks are mostly above 50% solved, so the index is close to saturating."
+  ],
+  "sources": [
+    {
+      "label": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "label": "Anthropic, Claude Fable 5.2 and Mythos 5.2 system card",
+      "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+    }
+  ]
+}

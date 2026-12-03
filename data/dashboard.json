@@ -5,28 +5,47 @@
     {
       "id": "overview",
       "title": "Overview",
-      "columns": 2,
+      "columns": 3,
       "panels": [
         "eci",
-        "revenue",
         "perplexity",
         "uplift",
+        "revenue",
+        "wau",
         "hours",
-        "wau"
-      ]
+        "rd-run-rate"
+      ],
+      "compact": true,
+      "height": 160
     },
     {
       "id": "capabilities",
       "title": "Capabilities",
-      "columns": 1,
+      "columns": 2,
       "panels": [
         {
           "chart": "eci",
-          "height": 320,
+          "height": 280,
           "x": {
-            "min": 2023,
+            "min": 2024,
             "max": 2027.2
+          },
+          "y": {
+            "min": 120,
+            "max": 180
           }
+        },
+        {
+          "chart": "aeci",
+          "height": 280
+        },
+        {
+          "chart": "oeci",
+          "height": 280
+        },
+        {
+          "chart": "gci",
+          "height": 280
         }
       ]
     },

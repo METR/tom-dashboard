@@ -1,5 +1,5 @@
 {
-  "title": "Annualized revenue of OpenAI and Anthropic",
+  "title": "OpenAI + Anthropic revenue run rate",
   "rate": "4.6x/yr",
   "subtitle": "Annualized run rate, $B, log scale.",
   "kind": "time",

@@ -39,7 +39,7 @@ Add an entry to `tabs` in `data/dashboard.json`:
 { "id": "compute", "title": "Compute", "columns": 2, "panels": ["chart-a", "chart-b"] }
 ```
 
-Optional key: `"kind": "sources"`.
+Optional keys: `"compact": true` and `"height"` (default chart height) for a dense grid like Overview's, and `"kind": "sources"`.
 
 ## Chart file formats
 
