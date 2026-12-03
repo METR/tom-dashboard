@@ -1,0 +1,23 @@
+{
+  "title": "Anthropic personnel cost, whole company",
+  "subtitle": "Annualized $B. Not split by function in the parts of the filing read so far.",
+  "kind": "bars",
+  "stacked": true,
+  "alt": "Stacked bars of Anthropic personnel expense split into cash and stock-based compensation. Stock-based compensation is 64 to 70 percent of the total from the second half of 2025.",
+  "categories": ["2024", "H1 25", "H2 25", "H1 26", "Q3 26"],
+  "y": { "prefix": "$", "suffix": "B" },
+  "series": [
+    { "name": "Cash pay and benefits", "color": "yellow", "values": [0.26, 0.50, 0.77, 1.90, 2.44] },
+    { "name": "Stock-based compensation", "color": "magenta", "values": [0.19, 0.57, 1.83, 4.40, 4.40] }
+  ],
+  "notes": [
+    "Stock-based compensation is rounded to $0.1B in the filing ($1.2B for 2025, $2.2B for H1 2026, $3.3B for the first nine months of 2026), so the H2 2025 and Q3 2026 values, which are differences, are rough.",
+    "These are company-wide figures. Stock-based compensation by function may be in the filing's notes, which were not read.",
+    "Stock compensation rises with the company's valuation, so it overstates growth in real labour input."
+  ],
+  "sources": [
+    { "label": "Anthropic, Form S-1 (26 October 2026)", "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm" },
+    { "label": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm" },
+    { "label": "Kadoa, quarterly costs from the S-1/A", "url": "https://www.kadoa.com/companies/ipos/anthropic" }
+  ]
+}

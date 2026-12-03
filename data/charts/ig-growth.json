@@ -1,0 +1,26 @@
+{
+  "title": "Growth between Imas & Garicano's two windows",
+  "subtitle": "Feb 2024 to Oct 2025 against Oct 2025 to Sep 2026: ratio of yearly rates.",
+  "kind": "hbars",
+  "alt": "Horizontal bars of growth factors between the two windows: R&D spend 6.2 times, R&D compute 6.2, R&D non-compute 6.6, a steady four-times-a-year spending benchmark 5.4, technical staff 3.1 and capability pace 1.9.",
+  "legendNote": "Light gray bar: what steady 4x/yr spending growth alone would give",
+  "valueName": "Growth factor",
+  "x": { "min": 0, "max": 8, "step": 2, "suffix": "x", "decimals": 1 },
+  "bars": [
+    { "name": "R&D spend", "value": 6.19, "color": "blue", "note": "Imas and Garicano's figure; 6.3 when rebuilt from quarterly data" },
+    { "name": "R&D compute", "value": 6.15, "color": "orange", "note": "Upper-bound compute series, same windows" },
+    { "name": "R&D non-compute", "value": 6.64, "color": "aqua", "note": "Remainder series, same windows" },
+    { "name": "Steady 4x/yr", "value": 5.40, "color": "faint", "note": "Benchmark: ratio of window averages under constant 4x-a-year growth" },
+    { "name": "Technical staff", "value": 3.10, "color": "gray", "note": "Imas and Garicano, about 630 to about 1,960" },
+    { "name": "AECI pace", "value": 1.91, "color": "gray", "note": "Imas and Garicano's calculation from METR's AECI trend, +15 to +29 points a year" }
+  ],
+  "notes": [
+    "The windows differ in length (about 20 months and 12 months), so a ratio of average spending levels mostly reflects how far apart the windows are at the prevailing growth rate.",
+    "Compute and non-compute grew by about the same factor, so the composition of R&D does not explain the ratio.",
+    "METR's report says it is confident the acceleration was not due to an acceleration in the scale of training compute, and guesses that about 80% of the October 2026 acceleration is due to AI."
+  ],
+  "sources": [
+    { "label": "Imas and Garicano, Are we approaching an intelligence explosion?", "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence" },
+    { "label": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/" }
+  ]
+}

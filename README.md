@@ -1,0 +1,100 @@
+# tom-dashboard
+
+Charts tracking AI capabilities, revenue, usage and R&D spending, published with GitHub Pages.
+
+The site is static: `index.html` loads `data/dashboard.json`, then one JSON file per chart from `data/charts/`, and draws everything with a vendored copy of Chart.js. There is no build step.
+
+## Run it locally
+
+```sh
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+Opening `index.html` straight from disk will not work, because browsers block `fetch` on `file://` pages.
+
+## Layout
+
+| Path | What it holds |
+|---|---|
+| `index.html`, `assets/style.css`, `assets/app.js` | Page shell, styles, renderer |
+| `assets/vendor/chart.umd.js` | Chart.js 4.4.9 (MIT) |
+| `data/dashboard.json` | Title, tabs, the growth-rate table, and which charts go on which tab |
+| `data/charts/<id>.json` | One chart: its series, axes, caveats and sources |
+| `scripts/check.py` | Checks that every chart file is well formed |
+
+## Add a chart
+
+1. Write `data/charts/<id>.json` (formats below).
+2. Add `"<id>"` to a tab's `panels` list in `data/dashboard.json`. To override the height or time range on one tab, use an object: `{ "chart": "<id>", "height": 300, "x": { "min": 2023, "max": 2027 } }`.
+3. Run `python3 scripts/check.py`.
+
+The Sources tab is generated from each chart's `sources` and `notes`, so it needs no separate edit.
+
+## Add a tab
+
+Add an entry to `tabs` in `data/dashboard.json`:
+
+```json
+{ "id": "compute", "title": "Compute", "columns": 2, "intro": "One sentence.", "panels": ["chart-a", "chart-b"] }
+```
+
+Optional keys: `ledger` (rows for a rate table, as on Overview) and `"kind": "sources"`.
+
+## Chart file formats
+
+Every chart has `title`, `subtitle`, `kind`, `alt` (a one-sentence description for screen readers), `notes` (caveats) and `sources` (`label`, optional `url`).
+
+### `"kind": "time"`
+
+```json
+{
+  "kind": "time",
+  "x": { "min": 2022.5, "max": 2027.1 },
+  "y": { "scale": "log", "min": 1, "max": 400, "ticks": [1, 10, 100], "prefix": "$", "suffix": "B" },
+  "series": [
+    {
+      "name": "OpenAI + Anthropic",
+      "role": "primary",
+      "color": "blue",
+      "line": "solid",
+      "marker": "circle",
+      "points": [ { "t": "2024-01-01", "y": 2.1, "label": "optional", "period": "optional", "est": false, "hollow": false, "note": "optional" } ],
+      "labels": [ { "i": 0, "text": "Label drawn on the chart", "align": "left", "dx": 7, "dy": 0 } ]
+    }
+  ]
+}
+```
+
+- `t` is an ISO date. For a period total, use the mid-point and set `period` (for example `"2024 total"`), which replaces the date in tooltips and the data table.
+- `y.scale` is `"log"` or omitted for linear. Linear axes take `step`; log axes take `ticks`. `decimals` fixes the number format.
+- `role`: `"primary"` (drawn on top), `"trend"` (thin gray line, dashed or `"line": "dotted"`, no tooltip), or omitted for a context series.
+- `line`: `solid`, `dashed`, `dotted`, `step` or `none`. `marker`: `circle`, `rect`, `triangle`, `diamond` or `none`.
+- `est: true` marks an estimate or derived value; `hollow: true` draws an open marker (projections, unreleased models). Set `hollowMeans` on the chart to explain it in the legend.
+- `legend: false` hides a series from the legend; `legendText` overrides its name there; `legendNote` adds a plain sentence.
+- `size` sets the marker radius; `outline: true` gives markers a dark edge (useful for pale colours).
+- Optional series: give a series `"group": "<id>"` and add a matching entry to the chart's `toggles`, for example `{ "id": "literature", "label": "Show estimates from other studies", "x": { "min": 2022 }, "y": { "min": 0.7 }, "hideLabels": true }`. The series are hidden until the reader ticks the box; the toggle can widen the axes and hide direct labels while it is on. A tab can switch a toggle on by default with `{ "chart": "<id>", "show": ["literature"] }`.
+
+### `"kind": "bars"`
+
+```json
+{ "kind": "bars", "stacked": true, "categories": ["2024", "H1 25"], "y": { "prefix": "$", "suffix": "B" },
+  "series": [ { "name": "Compute", "color": "orange", "values": [1.77, 2.63] } ] }
+```
+
+### `"kind": "hbars"`
+
+```json
+{ "kind": "hbars", "x": { "min": 0, "max": 8, "step": 2, "suffix": "x", "decimals": 1 },
+  "bars": [ { "name": "R&D spend", "value": 6.19, "color": "blue", "note": "optional" } ] }
+```
+
+### Colours
+
+`blue`, `orange`, `aqua`, `yellow`, `magenta`, `green`, `violet`, `red` for series, in that order of preference; `gray`, `ink` and `faint` for context. Each has a light and a dark value in `assets/app.js`. Keep one colour per entity across charts, and distinguish gray context series by line style and marker.
+
+## Data conventions
+
+- Never plot two measures against two y-axes; give each measure its own panel on the shared time axis.
+- Anything interpolated, back-calculated or read off someone else's chart gets `est: true` and a `note` saying how it was derived.
+- Each chart's `notes` should state the weak points of the series, not only its source.

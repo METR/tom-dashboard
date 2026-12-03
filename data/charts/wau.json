@@ -1,0 +1,35 @@
+{
+  "title": "ChatGPT weekly users",
+  "subtitle": "Company-reported milestones, billions, log scale.",
+  "kind": "time",
+  "alt": "ChatGPT weekly active users rising from 100 million in November 2023 to 1.2 billion in October 2026 on a log scale.",
+  "x": { "min": 2022.5, "max": 2027.1 },
+  "y": { "scale": "log", "min": 0.08, "max": 1.5, "ticks": [0.1, 0.2, 0.5, 1], "suffix": "B", "decimals": 1 },
+  "series": [
+    {
+      "name": "Weekly users",
+      "role": "primary",
+      "color": "blue",
+      "points": [
+        { "t": "2023-11-06", "y": 0.1 },
+        { "t": "2024-08-29", "y": 0.2, "note": "Date and value from memory, not re-checked" },
+        { "t": "2024-12-04", "y": 0.3, "note": "Date and value from memory, not re-checked" },
+        { "t": "2025-02-20", "y": 0.4, "note": "Date and value from memory, not re-checked" },
+        { "t": "2025-03-31", "y": 0.5, "note": "Date and value from memory, not re-checked" },
+        { "t": "2025-08-04", "y": 0.7, "note": "Date and value from memory, not re-checked" },
+        { "t": "2025-10-06", "y": 0.8, "note": "Date and value from memory, not re-checked" },
+        { "t": "2026-02-25", "y": 0.9, "note": "More than 900M; day of month approximate" },
+        { "t": "2026-08-15", "y": 1.0, "note": "More than 1B; day of month approximate" },
+        { "t": "2026-10-07", "y": 1.2 }
+      ]
+    }
+  ],
+  "notes": [
+    "Each point is a threshold OpenAI announced (\"more than 800 million\"), not a measurement at that date, so growth between points is approximate.",
+    "The 2024 and 2025 milestones are from memory and should be re-checked against OpenAI's announcements; the 100M, 900M, 1B and 1.2B points were checked.",
+    "Users are not hours: time per user also changed over this period."
+  ],
+  "sources": [
+    { "label": "Tools8020, ChatGPT statistics citing OpenAI announcements", "url": "https://tools8020.com/blog/chatgpt-statistics/" }
+  ]
+}

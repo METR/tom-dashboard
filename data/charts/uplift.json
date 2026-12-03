@@ -1,0 +1,164 @@
+{
+  "title": "Self-reported uplift (Anthropic staff)",
+  "subtitle": "Average self-reported speedup from the latest model, in staff surveys and Slack polls. Log scale.",
+  "kind": "time",
+  "alt": "Anthropic staff self-reported productivity uplift rising from about 1.2 times for Claude 3.7 Sonnet in February 2025 to about 12 times for an internal model in late September 2026, on a log scale, with METR's exponential fit of 3.9 times a year and its superexponential fit.",
+  "x": { "min": 2022.5, "max": 2027.1 },
+  "y": { "scale": "log", "min": 0.9, "max": 20, "ticks": [1, 2, 5, 10, 20], "suffix": "x", "decimals": 2 },
+  "toggles": [
+    {
+      "id": "literature",
+      "label": "Show estimates from other studies",
+      "x": { "min": 2022 },
+      "y": { "min": 0.7 },
+      "hideLabels": true
+    }
+  ],
+  "series": [
+    {
+      "name": "Exponential fit: 3.9x/yr (METR)",
+      "role": "trend",
+      "points": [
+        { "t": "2025-02-25", "y": 0.96 },
+        { "t": "2026-09-18", "y": 7.96 }
+      ]
+    },
+    {
+      "name": "Superexponential fit (METR)",
+      "role": "trend",
+      "line": "dotted",
+      "points": [
+        { "t": "2025-02-19", "y": 1.22 },
+        { "t": "2025-04-08", "y": 1.28 },
+        { "t": "2025-07-01", "y": 1.49 },
+        { "t": "2025-08-12", "y": 1.64 },
+        { "t": "2025-10-01", "y": 1.90 },
+        { "t": "2025-11-20", "y": 2.24 },
+        { "t": "2026-01-01", "y": 2.64 },
+        { "t": "2026-02-16", "y": 3.23 },
+        { "t": "2026-05-15", "y": 4.99 },
+        { "t": "2026-07-01", "y": 6.43 },
+        { "t": "2026-08-11", "y": 8.12 },
+        { "t": "2026-09-18", "y": 10.13 }
+      ]
+    },
+    {
+      "name": "Targeted survey (hours saved)",
+      "role": "primary",
+      "color": "blue",
+      "line": "none",
+      "marker": "circle",
+      "size": 4.5,
+      "labels": [
+        { "i": 0, "text": "3.7 Sonnet", "dx": -8, "dy": 0 }
+      ],
+      "points": [
+        { "t": "2025-02-19", "y": 1.23, "label": "Claude 3.7 Sonnet", "est": true, "note": "Read off METR's figure; METR's text says about 1.2x" },
+        { "t": "2025-05-19", "y": 1.33, "label": "Claude Opus 4", "est": true, "note": "Read off METR's figure" }
+      ]
+    },
+    {
+      "name": "Targeted survey (% increase)",
+      "role": "primary",
+      "color": "blue",
+      "line": "none",
+      "marker": "rect",
+      "size": 5,
+      "labels": [
+        { "i": 0, "text": "Opus 4.5", "dx": -9, "dy": -1 }
+      ],
+      "points": [
+        { "t": "2025-11-19", "y": 2.58, "label": "Claude Opus 4.5", "est": true, "note": "Read off METR's figure" },
+        { "t": "2026-01-24", "y": 2.18, "label": "Claude Opus 4.6", "est": true, "note": "Read off METR's figure" }
+      ]
+    },
+    {
+      "name": "Adjusted to broad-poll scale",
+      "color": "gray",
+      "line": "none",
+      "marker": "diamond",
+      "size": 4,
+      "points": [
+        { "t": "2025-11-19", "y": 2.42, "label": "Claude Opus 4.5", "est": true, "note": "Read off METR's figure; METR's rescaling of the targeted-survey answer" }
+      ]
+    },
+    {
+      "name": "Broad Slack poll",
+      "role": "primary",
+      "color": "blue",
+      "line": "none",
+      "marker": "triangle",
+      "size": 6.5,
+      "labels": [
+        { "i": 1, "text": "Mythos Preview", "dx": -9, "dy": 0 },
+        { "i": 2, "text": "Mythos 5", "dx": -9, "dy": -2 },
+        { "i": 3, "text": "Model 4", "dx": -9, "dy": 0 }
+      ],
+      "points": [
+        { "t": "2026-01-24", "y": 2.85, "label": "Claude Opus 4.6", "est": true, "note": "Read off METR's figure" },
+        { "t": "2026-04-01", "y": 3.95, "label": "Claude Mythos Preview", "est": true, "note": "Read off METR's figure" },
+        { "t": "2026-06-01", "y": 5.18, "label": "Claude Mythos 5", "est": true, "note": "Read off METR's figure" },
+        { "t": "2026-09-25", "y": 12.3, "label": "Internal Model 4", "est": true, "note": "Read off METR's figure; METR's text says about 12x in October 2026" }
+      ]
+    },
+    {
+      "name": "Other studies: field experiment or RCT",
+      "group": "literature",
+      "color": "violet",
+      "line": "none",
+      "marker": "rect",
+      "size": 4.5,
+      "outline": true,
+      "points": [
+        { "t": "2023-04-14", "y": 1.26, "label": "Cui et al. (2024)", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2023-10-01", "y": 1.09, "label": "Gao et al. (2024)", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2025-04-01", "y": 0.84, "label": "Becker et al. (2025) RCT", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2025-11-15", "y": 1.04, "label": "Becker et al. (2026) RCT, new developers", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2025-11-15", "y": 1.22, "label": "Becker et al. (2026) RCT, repeat developers", "est": true, "note": "Read off METR's literature figure" }
+      ]
+    },
+    {
+      "name": "Other studies: quasi-experiment",
+      "group": "literature",
+      "color": "aqua",
+      "line": "none",
+      "marker": "diamond",
+      "size": 5,
+      "outline": true,
+      "points": [
+        { "t": "2022-05-01", "y": 1.46, "label": "Yeverechyahu et al. (2024)", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2023-10-14", "y": 1.50, "label": "Gambacorta et al. (2026)", "est": true, "note": "Read off METR's literature figure" }
+      ]
+    },
+    {
+      "name": "Other studies: survey or self-report",
+      "group": "literature",
+      "color": "yellow",
+      "line": "none",
+      "marker": "circle",
+      "size": 4.5,
+      "outline": true,
+      "points": [
+        { "t": "2025-03-15", "y": 1.47, "label": "Becker (2026) retrodictions", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2025-04-01", "y": 1.25, "label": "Becker et al. (2025) retrodictions", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2025-08-15", "y": 1.50, "label": "Huang et al. (2025)", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2025-11-17", "y": 2.00, "label": "Claude Opus 4.5 System Card", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2026-01-29", "y": 2.00, "label": "Claude Opus 4.6 System Card", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2026-03-15", "y": 2.01, "label": "Becker (2026) value measure", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2026-03-15", "y": 2.86, "label": "Becker (2026) speed measure", "est": true, "note": "Read off METR's literature figure" },
+        { "t": "2026-04-01", "y": 4.00, "label": "Claude Mythos System Card", "est": true, "note": "Read off METR's literature figure" }
+      ]
+    }
+  ],
+  "notes": [
+    "All points are read off METR's published figures by pixel position, so values are accurate to roughly 2% and dates to about a week. METR's text states only about 1.2x for Claude 3.7 Sonnet and about 12x for the most capable internal model in October 2026.",
+    "The method changes along the series: two targeted surveys asking about hours saved, two asking about percentage increase, then broad Slack polls. The gray diamond is METR's adjustment of one targeted-survey answer to the broad-poll scale.",
+    "METR calls this very loose evidence: respondents are likely an unrepresentative subset of staff, answers reflect low-effort consideration, and self-reports can overstate real productivity gains. Uplift levels do not translate directly into rates of research acceleration.",
+    "The estimates from other studies measure different things (task completion time, pull requests, self-reported multipliers), use different statistics (medians, arithmetic and geometric means) and cover different populations. Their dates are approximate dates of data collection. Several of the surveys are Anthropic system-card figures, so they overlap in source with the staff polls."
+  ],
+  "sources": [
+    { "label": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/" },
+    { "label": "METR figure: informal self-reported uplift over time from Anthropic employees", "url": "https://metr.org/assets/images/ai-rd-acceleration-assessment/self-reported-uplift.png" },
+    { "label": "METR figure: estimates of AI's impact on engineering productivity (CC-BY)", "url": "https://metr.org/assets/images/ai-usage-survey/literature_uplift_simple.png" }
+  ]
+}

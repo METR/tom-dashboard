@@ -1,0 +1,131 @@
+{
+  "title": "AI progress dashboard",
+  "lede": "Capabilities, revenue, usage and R&D spending for frontier AI, plotted on shared time axes so their growth rates can be compared. Every series lists its source and its weak points.",
+  "updated": "3 December 2026",
+  "tabs": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "columns": 2,
+      "ledger": [
+        {
+          "measure": "Frontier ECI",
+          "rate": "+16.5 points/yr",
+          "window": "Sep 2024 to Nov 2026",
+          "basis": "Least-squares fit through record-high models. Epoch's own published fits are 14 to 15.",
+          "chart": "eci"
+        },
+        {
+          "measure": "Frontier-lab revenue",
+          "rate": "4.6x/yr",
+          "window": "Jan 2024 to Oct 2026",
+          "basis": "Log-linear fit to OpenAI + Anthropic run rate. By year: 3.1x in 2024, 4.6x in 2025.",
+          "chart": "revenue"
+        },
+        {
+          "measure": "Self-reported uplift, Anthropic staff",
+          "rate": "3.9x/yr",
+          "window": "Feb 2025 to Sep 2026",
+          "basis": "METR's exponential fit to staff survey and poll averages, about 1.2x to about 12x.",
+          "chart": "uplift"
+        },
+        {
+          "measure": "OpenAI pretraining loss",
+          "rate": "-0.16/yr",
+          "window": "Feb 2026 to Nov 2026",
+          "basis": "Log-perplexity. About -0.02/yr from 2022 to 2025.",
+          "chart": "perplexity"
+        },
+        {
+          "measure": "Time in gen-AI mobile apps",
+          "rate": "2.1x/yr",
+          "window": "H1 2025 to H1 2026",
+          "basis": "Sensor Tower hours. 3.6x between 2024 and 2025.",
+          "chart": "hours"
+        },
+        {
+          "measure": "ChatGPT weekly users",
+          "rate": "1.5x/yr",
+          "window": "Oct 2025 to Oct 2026",
+          "basis": "Company-reported milestones. About 2.7x from Dec 2024 to Oct 2025.",
+          "chart": "wau"
+        },
+        {
+          "measure": "Anthropic R&D expense",
+          "rate": "5.4x/yr",
+          "window": "Jan-Sep 2025 to Jan-Sep 2026",
+          "basis": "S-1/A operating expenses by function. See the Anthropic R&D tab."
+        }
+      ],
+      "panels": [
+        "eci",
+        "revenue",
+        "perplexity",
+        "uplift",
+        "hours",
+        "wau"
+      ]
+    },
+    {
+      "id": "capabilities-revenue",
+      "title": "Capabilities and revenue",
+      "columns": 1,
+      "intro": "The frontier capability index rises roughly linearly while revenue rises exponentially. The two charts share a time axis; revenue is on a log scale.",
+      "panels": [
+        {
+          "chart": "eci",
+          "height": 300,
+          "x": {
+            "min": 2023,
+            "max": 2027.2
+          }
+        },
+        {
+          "chart": "revenue",
+          "height": 320,
+          "x": {
+            "min": 2023,
+            "max": 2027.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "uplift",
+      "title": "Productivity uplift",
+      "columns": 1,
+      "intro": "Self-reported speedups from Anthropic staff, read off METR's figure, with the option to compare them against experimental and survey estimates from other studies.",
+      "panels": [
+        {
+          "chart": "uplift",
+          "height": 400,
+          "show": [
+            "literature"
+          ],
+          "x": {
+            "min": 2022,
+            "max": 2027.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "anthropic-rd",
+      "title": "Anthropic R&D",
+      "columns": 2,
+      "intro": "R&D spending from Anthropic's IPO filings, with the two window averages Imas and Garicano use and the splits that can be derived from the filing. Quarterly values are differences of the cumulative figures the filing reports.",
+      "panels": [
+        "rd-run-rate",
+        "rd-composition",
+        "personnel",
+        "ig-growth"
+      ]
+    },
+    {
+      "id": "sources",
+      "title": "Sources",
+      "kind": "sources",
+      "intro": "Sources and caveats for every chart on the dashboard."
+    }
+  ]
+}

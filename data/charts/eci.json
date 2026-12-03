@@ -1,0 +1,66 @@
+{
+  "title": "Frontier ECI",
+  "subtitle": "Epoch Capabilities Index: each model that set a new record at release.",
+  "kind": "time",
+  "alt": "Frontier Epoch Capabilities Index from 121.6 for GPT-4 in March 2023 to 173.2 for Claude Fable 5.2 in November 2026, rising about 16.5 points a year since September 2024.",
+  "x": { "min": 2022.5, "max": 2027.1 },
+  "y": { "min": 120, "max": 180, "step": 20, "decimals": 1 },
+  "series": [
+    {
+      "name": "Trend: +16.5 points/yr since Sep 2024",
+      "role": "trend",
+      "points": [
+        { "t": "2024-09-12", "y": 135.58 },
+        { "t": "2026-12-02", "y": 172.21 }
+      ]
+    },
+    {
+      "name": "Frontier ECI",
+      "legendText": "Record-high ECI at release",
+      "role": "primary",
+      "color": "blue",
+      "line": "step",
+      "width": 1.5,
+      "labels": [
+        { "i": 0, "text": "GPT-4", "align": "left", "dx": -4, "dy": -11 },
+        { "i": 7, "text": "o1" },
+        { "i": 11, "text": "GPT-5" },
+        { "i": 21, "text": "Fable 5.2" }
+      ],
+      "points": [
+        { "t": "2023-03-14", "y": 121.59, "label": "GPT-4" },
+        { "t": "2024-01-25", "y": 124.74, "label": "GPT-4 Turbo" },
+        { "t": "2024-02-29", "y": 125.58, "label": "Claude 3 Opus" },
+        { "t": "2024-04-09", "y": 125.83, "label": "GPT-4 Turbo (Apr 2024)" },
+        { "t": "2024-05-13", "y": 128.14, "label": "GPT-4o" },
+        { "t": "2024-06-20", "y": 130.00, "label": "Claude 3.5 Sonnet" },
+        { "t": "2024-09-12", "y": 135.27, "label": "o1-mini" },
+        { "t": "2024-12-17", "y": 141.18, "label": "o1" },
+        { "t": "2025-03-31", "y": 143.97, "label": "Gemini 2.5 Pro" },
+        { "t": "2025-04-16", "y": 147.06, "label": "o3" },
+        { "t": "2025-06-10", "y": 147.46, "label": "o3-pro" },
+        { "t": "2025-08-07", "y": 150.00, "label": "GPT-5" },
+        { "t": "2025-10-07", "y": 151.29, "label": "GPT-5 Pro" },
+        { "t": "2025-11-18", "y": 153.03, "label": "Gemini 3 Pro" },
+        { "t": "2025-12-11", "y": 157.36, "label": "GPT-5.2 Pro" },
+        { "t": "2026-03-05", "y": 160.30, "label": "GPT-5.4 Pro" },
+        { "t": "2026-04-23", "y": 162.78, "label": "GPT-5.5 Pro" },
+        { "t": "2026-06-09", "y": 164.12, "label": "Claude Fable 5" },
+        { "t": "2026-07-24", "y": 164.63, "label": "Claude Opus 5" },
+        { "t": "2026-09-01", "y": 166.94, "label": "Claude Fable 5.1" },
+        { "t": "2026-09-03", "y": 169.09, "label": "GPT-6 Astra" },
+        { "t": "2026-11-09", "y": 173.16, "label": "Claude Fable 5.2" }
+      ]
+    }
+  ],
+  "notes": [
+    "Scores are from Epoch's score file as downloaded on 2 December 2026. Epoch refits the index, so values shift between versions: GPT-4 is 121.6 here and was 126.2 on Epoch's September 2026 trend page.",
+    "The trend is an ordinary least-squares fit through the record-high models from September 2024 onward. Fitting from March 2023 gives 15.8 points a year; the last twelve months added about 20.",
+    "Epoch's own published slopes are lower: 14 points a year for the reasoning frontier (September 2026 page) and about 15 after an April 2024 breakpoint (December 2025 analysis)."
+  ],
+  "sources": [
+    { "label": "Epoch AI, ECI scores (CSV)", "url": "https://epoch.ai/data/eci_scores.csv" },
+    { "label": "Epoch AI, ECI frontier trend", "url": "https://epoch.ai/data-insights/eci-frontier-trend" },
+    { "label": "Epoch AI, AI capabilities progress has sped up", "url": "https://epoch.ai/data-insights/ai-capabilities-progress-has-sped-up/" }
+  ]
+}

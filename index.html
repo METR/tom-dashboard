@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI progress dashboard</title>
+<meta name="description" content="Charts tracking AI capabilities, revenue, usage and R&amp;D spending, with sources and caveats for every series.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=STIX+Two+Text:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="masthead">
+  <h1 id="site-title">AI progress dashboard</h1>
+  <p id="site-lede" class="lede"></p>
+  <p id="site-updated" class="updated"></p>
+</header>
+<nav class="tabs" id="tabs" role="tablist" aria-label="Dashboard sections"></nav>
+<main id="main" tabindex="-1">
+  <p class="loading">Loading charts.</p>
+</main>
+<footer class="foot">
+  <p>Every series is listed with its source and caveats under “Data and sources” on its chart, and on the Sources tab. Chart definitions live in <a href="data/dashboard.json">data/dashboard.json</a> and <code>data/charts/</code>.</p>
+</footer>
+<noscript><p class="loading">This dashboard needs JavaScript to draw its charts. The underlying numbers are in the data folder of the repository.</p></noscript>
+<script src="assets/vendor/chart.umd.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+{
+  "title": "Anthropic R&D expense, annualized",
+  "subtitle": "Each reported period scaled to a yearly rate, $B, log scale.",
+  "kind": "time",
+  "alt": "Anthropic annualized R&D expense rising from about 0.4 billion dollars in 2023 to 38 billion in the third quarter of 2026 on a log scale, with Imas and Garicano's two window averages of 3.55 and 22 billion and cost of revenue for comparison.",
+  "x": { "min": 2023, "max": 2027 },
+  "y": { "scale": "log", "min": 0.3, "max": 60, "ticks": [0.3, 1, 3, 10, 30], "prefix": "$", "suffix": "B" },
+  "series": [
+    {
+      "name": "Imas & Garicano window 1 average",
+      "legendText": "Imas & Garicano window averages: $3.55B, $22.0B",
+      "color": "ink",
+      "width": 3,
+      "marker": "none",
+      "points": [
+        { "t": "2024-02-05", "y": 3.55 },
+        { "t": "2025-10-07", "y": 3.55 }
+      ]
+    },
+    {
+      "name": "Imas & Garicano window 2 average",
+      "legend": false,
+      "color": "ink",
+      "width": 3,
+      "marker": "none",
+      "points": [
+        { "t": "2025-10-07", "y": 22.0 },
+        { "t": "2026-09-25", "y": 22.0 }
+      ]
+    },
+    {
+      "name": "Cost of revenue",
+      "color": "gray",
+      "line": "dashed",
+      "marker": "rect",
+      "points": [
+        { "t": "2024-07-01", "y": 0.753, "period": "2024", "est": true, "note": "Back-calculated from $1.95 of cost per $1 of revenue" },
+        { "t": "2025-04-01", "y": 2.04, "period": "H1 2025, x2" },
+        { "t": "2025-08-15", "y": 3.11, "period": "Q3 2025, x4", "est": true, "note": "Nine-month figure back-calculated from a published ratio, less H1" },
+        { "t": "2025-11-15", "y": 3.90, "period": "Q4 2025, x4", "est": true, "note": "Full year less the back-calculated nine months" },
+        { "t": "2026-04-01", "y": 4.76, "period": "H1 2026, x2" },
+        { "t": "2026-08-15", "y": 9.73, "period": "Q3 2026, x4" }
+      ]
+    },
+    {
+      "name": "R&D",
+      "role": "primary",
+      "color": "blue",
+      "points": [
+        { "t": "2023-07-01", "y": 0.42, "period": "2023", "est": true, "note": "Back-calculated from R&D being 16.2x cost of revenue" },
+        { "t": "2024-07-01", "y": 2.275, "period": "2024" },
+        { "t": "2025-04-01", "y": 3.70, "period": "H1 2025, x2", "note": "$1,850M in the half" },
+        { "t": "2025-08-15", "y": 6.98, "period": "Q3 2025, x4", "note": "$3,594M for nine months less $1,850M" },
+        { "t": "2025-11-15", "y": 10.98, "period": "Q4 2025, x4", "note": "$6,338M for the year less $3,594M" },
+        { "t": "2026-04-01", "y": 19.48, "period": "H1 2026, x2", "note": "$9,741M in the half" },
+        { "t": "2026-08-15", "y": 38.0, "period": "Q3 2026, x4", "note": "$19,240M for nine months less $9,741M" }
+      ]
+    }
+  ],
+  "notes": [
+    "Imas and Garicano's inputs ($3.594B for January to September 2025, $19.240B for January to September 2026) match the R&D line in the amended S-1. Rebuilding their two windows from the quarterly figures gives a ratio of about 6.3x against their 6.19x.",
+    "R&D grew 5.4x in 2024, 2.8x in 2025 and 5.35x in the first nine months of 2026. Steady 4x-a-year growth alone would give 5.4x between their two windows, so the ratio is not evidence that inputs stepped up around October 2025.",
+    "The filing defines R&D as mainly compute for model development, research and internal usage workloads, plus personnel, software and overhead. Internal use of Claude is therefore inside the line, so it cannot separate money from AI as a cause.",
+    "Dollars are not real input: the third quarter of 2026 is about 42% of the second window's spend, and that quarter included $5.0B of short-term compute (company-wide) bought at prices the filing says are well above multi-year contracts.",
+    "R&D figures come from secondary write-ups of the filing's operating-expenses-by-function note, not from the note itself."
+  ],
+  "sources": [
+    { "label": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm" },
+    { "label": "Imas and Garicano, Are we approaching an intelligence explosion?", "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence" },
+    { "label": "FourWeekMBA, R&D against cost of revenue from the S-1/A", "url": "https://fourweekmba.com/ai-anthropics-rd-is-4x-its-cost-of-serving-claude-up-from-2x/" },
+    { "label": "FourWeekMBA, half-year R&D figures from the S-1", "url": "https://fourweekmba.com/ai-anthropics-rd-rose-5-3x-as-metrs-progress-rate-rose-1-9x/" }
+  ]
+}
