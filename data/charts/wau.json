@@ -4,32 +4,105 @@
   "subtitle": "Company-reported milestones, billions, log scale.",
   "kind": "time",
   "alt": "ChatGPT weekly active users rising from 100 million in November 2023 to 1.2 billion in October 2026 on a log scale.",
-  "x": { "min": 2022.5, "max": 2027.1 },
-  "y": { "scale": "log", "min": 0.08, "max": 1.5, "ticks": [0.1, 0.2, 0.5, 1], "suffix": "B", "decimals": 1 },
+  "x": {
+    "min": 2022.5,
+    "max": 2027.1
+  },
+  "y": {
+    "scale": "log",
+    "min": 0.08,
+    "max": 1.5,
+    "ticks": [
+      0.1,
+      0.2,
+      0.5,
+      1
+    ],
+    "suffix": "B",
+    "decimals": 1
+  },
   "series": [
     {
       "name": "Weekly users",
       "role": "primary",
       "color": "blue",
       "points": [
-        { "t": "2023-11-06", "y": 0.1 },
-        { "t": "2024-08-29", "y": 0.2, "note": "Date and value from memory, not re-checked" },
-        { "t": "2024-12-04", "y": 0.3, "note": "Date and value from memory, not re-checked" },
-        { "t": "2025-02-20", "y": 0.4, "note": "Date and value from memory, not re-checked" },
-        { "t": "2025-03-31", "y": 0.5, "note": "Date and value from memory, not re-checked" },
-        { "t": "2025-08-04", "y": 0.7, "note": "Date and value from memory, not re-checked" },
-        { "t": "2025-10-06", "y": 0.8, "note": "Date and value from memory, not re-checked" },
-        { "t": "2026-02-25", "y": 0.9, "note": "More than 900M; day of month approximate" },
-        { "t": "2026-08-15", "y": 1.0, "note": "More than 1B; day of month approximate" },
-        { "t": "2026-10-07", "y": 1.2 }
+        {
+          "t": "2023-11-06",
+          "y": 0.1
+        },
+        {
+          "t": "2024-08-29",
+          "y": 0.2,
+          "note": "Date and value from memory, not re-checked"
+        },
+        {
+          "t": "2024-12-04",
+          "y": 0.3,
+          "note": "Date and value from memory, not re-checked"
+        },
+        {
+          "t": "2025-02-20",
+          "y": 0.4,
+          "note": "Date and value from memory, not re-checked"
+        },
+        {
+          "t": "2025-03-31",
+          "y": 0.5,
+          "note": "Date and value from memory, not re-checked"
+        },
+        {
+          "t": "2025-08-04",
+          "y": 0.7,
+          "note": "Date and value from memory, not re-checked"
+        },
+        {
+          "t": "2025-10-06",
+          "y": 0.8,
+          "note": "Date and value from memory, not re-checked"
+        },
+        {
+          "t": "2026-02-25",
+          "y": 0.9,
+          "note": "More than 900M; day of month approximate"
+        },
+        {
+          "t": "2026-08-15",
+          "y": 1.0,
+          "note": "More than 1B; day of month approximate"
+        },
+        {
+          "t": "2026-10-07",
+          "y": 1.2
+        }
       ]
     }
   ],
   "quotes": [
-    {"text": "chatgpt recently crossed 400M WAU, we feel very fortunate to serve 5% of the world every week", "source": "Brad Lightcap (OpenAI), post on X (20 February 2025)", "url": "https://x.com/bradlightcap/status/1892579908179882057"},
-    {"text": "With more than 800 million weekly users already familiar with ChatGPT, adoption and ROI within businesses is realized more rapidly", "source": "OpenAI, 1 million business customers (5 November 2025)", "url": "https://openai.com/index/1-million-businesses-putting-ai-to-work/"},
-    {"text": "ChatGPT is where people start with AI, with more than 900M weekly active users, and we now have more than 50 million consumer subscribers.", "source": "OpenAI, Scaling AI for everyone (27 February 2026)", "url": "https://openai.com/index/scaling-ai-for-everyone/"},
-    {"text": "GPT‑6 brings our latest advances in intelligence to the more than 1.2 billion people who use ChatGPT every week.", "source": "OpenAI, GPT-6 and Intelligent UI for everyone (7 October 2026)", "url": "https://openai.com/index/gpt-6-for-everyone/"}
+    {
+      "point": "OpenAI announced 400 million weekly users in February 2025…",
+      "text": "chatgpt recently crossed 400M WAU, we feel very fortunate to serve 5% of the world every week",
+      "source": "Brad Lightcap (OpenAI), post on X (20 February 2025)",
+      "url": "https://x.com/bradlightcap/status/1892579908179882057"
+    },
+    {
+      "point": "…more than 800 million by late 2025…",
+      "text": "With more than 800 million weekly users already familiar with ChatGPT, adoption and ROI within businesses is realized more rapidly",
+      "source": "OpenAI, 1 million business customers (5 November 2025)",
+      "url": "https://openai.com/index/1-million-businesses-putting-ai-to-work/"
+    },
+    {
+      "point": "…more than 900 million in February 2026…",
+      "text": "ChatGPT is where people start with AI, with more than 900M weekly active users, and we now have more than 50 million consumer subscribers.",
+      "source": "OpenAI, Scaling AI for everyone (27 February 2026)",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "point": "…and more than 1.2 billion in October 2026.",
+      "text": "GPT‑6 brings our latest advances in intelligence to the more than 1.2 billion people who use ChatGPT every week.",
+      "source": "OpenAI, GPT-6 and Intelligent UI for everyone (7 October 2026)",
+      "url": "https://openai.com/index/gpt-6-for-everyone/"
+    }
   ],
   "notes": [
     "Growth rate in the title: 1.5x/yr over Oct 2025 to Oct 2026. Company-reported milestones. About 2.7x from Dec 2024 to Oct 2025.",
@@ -38,6 +111,9 @@
     "Users are not hours: time per user also changed over this period."
   ],
   "sources": [
-    { "label": "Tools8020, ChatGPT statistics citing OpenAI announcements", "url": "https://tools8020.com/blog/chatgpt-statistics/" }
+    {
+      "label": "Tools8020, ChatGPT statistics citing OpenAI announcements",
+      "url": "https://tools8020.com/blog/chatgpt-statistics/"
+    }
   ]
 }

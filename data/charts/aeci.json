@@ -352,16 +352,19 @@
   ],
   "quotes": [
     {
+      "point": "METR estimates Anthropic's capability index has risen about 1.9 times faster since October 2025, roughly two years of earlier-pace progress in one year.",
       "text": "Since October 2025, benchmark scores (measured via AECI, Anthropic’s version of the Epoch Capabilities Index) for Anthropic’s models have been growing at an estimated 1.9x the pre-October 2025 rate [95% confidence interval: 1.5–2.8x], implying that Anthropic has made roughly two years of historical progress over the last year.",
       "source": "METR, Independent assessment of AI R&D acceleration at Anthropic (5 November 2026)",
       "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
     },
     {
+      "point": "Part of that may be catch-up: Anthropic's models had been improving more slowly than the industry frontier.",
       "text": "Anthropic models had a lower historical growth rate on AECI than the broader industry frontier before late 2025, which could explain some of the acceleration.",
       "source": "METR, Independent assessment of AI R&D acceleration at Anthropic",
       "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
     },
     {
+      "point": "AECI copies Epoch's method and anchors but adds Anthropic's internal benchmarks, so its scores don't match Epoch's.",
       "text": "It follows the methodology of the Epoch Capabilities Index but uses internal benchmark results, so the scores are not comparable to Epoch’s public leaderboard. The scale is fixed by Claude Sonnet 3.5 at 130 and GPT-5 at 150.",
       "source": "Anthropic, Claude Fable 5.2 and Mythos 5.2 system card (November 2026)",
       "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"

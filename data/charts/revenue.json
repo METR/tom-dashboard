@@ -4,15 +4,38 @@
   "subtitle": "Annualized run rate, $B, log scale.",
   "kind": "time",
   "alt": "OpenAI plus Anthropic annualized revenue rising from 2.1 billion dollars in January 2024 to about 137 billion in October 2026 on a log scale, about 4.6 times a year, with each lab and Menlo's enterprise spending estimates shown separately.",
-  "x": { "min": 2022.5, "max": 2027.1 },
-  "y": { "scale": "log", "min": 1, "max": 400, "ticks": [1, 3, 10, 30, 100, 300], "prefix": "$", "suffix": "B" },
+  "x": {
+    "min": 2022.5,
+    "max": 2027.1
+  },
+  "y": {
+    "scale": "log",
+    "min": 1,
+    "max": 400,
+    "ticks": [
+      1,
+      3,
+      10,
+      30,
+      100,
+      300
+    ],
+    "prefix": "$",
+    "suffix": "B"
+  },
   "series": [
     {
       "name": "Trend: 4.6x/yr since Jan 2024",
       "role": "trend",
       "points": [
-        { "t": "2024-01-01", "y": 1.74 },
-        { "t": "2026-11-25", "y": 141.4 }
+        {
+          "t": "2024-01-01",
+          "y": 1.74
+        },
+        {
+          "t": "2026-11-25",
+          "y": 141.4
+        }
       ]
     },
     {
@@ -21,14 +44,38 @@
       "line": "dashed",
       "marker": "rect",
       "points": [
-        { "t": "2023-12-31", "y": 2.0 },
-        { "t": "2024-12-31", "y": 5.5 },
-        { "t": "2025-06-15", "y": 10 },
-        { "t": "2025-08-01", "y": 13 },
-        { "t": "2025-12-31", "y": 21 },
-        { "t": "2026-06-15", "y": 25 },
-        { "t": "2026-08-13", "y": 40 },
-        { "t": "2026-09-30", "y": 50 }
+        {
+          "t": "2023-12-31",
+          "y": 2.0
+        },
+        {
+          "t": "2024-12-31",
+          "y": 5.5
+        },
+        {
+          "t": "2025-06-15",
+          "y": 10
+        },
+        {
+          "t": "2025-08-01",
+          "y": 13
+        },
+        {
+          "t": "2025-12-31",
+          "y": 21
+        },
+        {
+          "t": "2026-06-15",
+          "y": 25
+        },
+        {
+          "t": "2026-08-13",
+          "y": 40
+        },
+        {
+          "t": "2026-09-30",
+          "y": 50
+        }
       ]
     },
     {
@@ -37,13 +84,37 @@
       "line": "dotted",
       "marker": "circle",
       "points": [
-        { "t": "2024-12-31", "y": 1.0 },
-        { "t": "2025-07-15", "y": 5 },
-        { "t": "2025-12-31", "y": 9 },
-        { "t": "2026-03-31", "y": 30, "est": true, "note": "Implied by Epoch's combined figure less OpenAI" },
-        { "t": "2026-05-15", "y": 47 },
-        { "t": "2026-07-31", "y": 65 },
-        { "t": "2026-10-31", "y": 81, "note": "S-1/A, run-rate revenue at 31 October" }
+        {
+          "t": "2024-12-31",
+          "y": 1.0
+        },
+        {
+          "t": "2025-07-15",
+          "y": 5
+        },
+        {
+          "t": "2025-12-31",
+          "y": 9
+        },
+        {
+          "t": "2026-03-31",
+          "y": 30,
+          "est": true,
+          "note": "Implied by Epoch's combined figure less OpenAI"
+        },
+        {
+          "t": "2026-05-15",
+          "y": 47
+        },
+        {
+          "t": "2026-07-31",
+          "y": 65
+        },
+        {
+          "t": "2026-10-31",
+          "y": 81,
+          "note": "S-1/A, run-rate revenue at 31 October"
+        }
       ]
     },
     {
@@ -53,10 +124,26 @@
       "line": "none",
       "marker": "triangle",
       "points": [
-        { "t": "2023-07-01", "y": 1.7, "period": "2023 total" },
-        { "t": "2024-07-01", "y": 8.5, "period": "2024 total" },
-        { "t": "2025-07-01", "y": 33, "period": "2025 total" },
-        { "t": "2026-09-15", "y": 176.8, "period": "Sep 2026 run rate" }
+        {
+          "t": "2023-07-01",
+          "y": 1.7,
+          "period": "2023 total"
+        },
+        {
+          "t": "2024-07-01",
+          "y": 8.5,
+          "period": "2024 total"
+        },
+        {
+          "t": "2025-07-01",
+          "y": 33,
+          "period": "2025 total"
+        },
+        {
+          "t": "2026-09-15",
+          "y": 176.8,
+          "period": "Sep 2026 run rate"
+        }
       ]
     },
     {
@@ -65,22 +152,72 @@
       "role": "primary",
       "color": "blue",
       "points": [
-        { "t": "2024-01-01", "y": 2.1 },
-        { "t": "2025-01-01", "y": 6.5 },
-        { "t": "2025-08-01", "y": 18 },
-        { "t": "2026-01-01", "y": 30 },
-        { "t": "2026-03-31", "y": 55 },
-        { "t": "2026-08-15", "y": 105 },
-        { "t": "2026-10-31", "y": 137, "est": true, "note": "Anthropic $81B reported; OpenAI interpolated between $50B (end September) and its $70B year-end target" }
+        {
+          "t": "2024-01-01",
+          "y": 2.1
+        },
+        {
+          "t": "2025-01-01",
+          "y": 6.5
+        },
+        {
+          "t": "2025-08-01",
+          "y": 18
+        },
+        {
+          "t": "2026-01-01",
+          "y": 30
+        },
+        {
+          "t": "2026-03-31",
+          "y": 55
+        },
+        {
+          "t": "2026-08-15",
+          "y": 105
+        },
+        {
+          "t": "2026-10-31",
+          "y": 137,
+          "est": true,
+          "note": "Anthropic $81B reported; OpenAI interpolated between $50B (end September) and its $70B year-end target"
+        }
       ]
     }
   ],
   "quotes": [
-    {"text": "Their growth rates have been both extremely rapid and remarkably robust since 2023: together, they tripled in 2024, and then grew more than fourfold in 2025. And this year they’ve already grown by 3.5×, from $30B to $105B combined, and it’s only August!", "source": "Epoch AI, An update on AI’s most important number (27 August 2026)", "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number"},
-    {"text": "Anthropic grew its revenue from $1 billion to $9 billion in 2025, and its growth rate accelerated from there: Anthropic more than tripled its run rate in just the first quarter of 2026. Reportedly, it reached $65 billion by the end of July.", "source": "Epoch AI, An update on AI’s most important number", "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number"},
-    {"text": "Additionally, our Run-Rate Revenue was approximately $81 billion as of October 31, 2026, up $10 billion from September 30, 2026.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "Business"},
-    {"text": "When people buy tokens through cloud platforms, OpenAI books only the cut it receives from the cloud provider, while Anthropic books the full cost, which inflates Anthropic’s reported revenue relative to OpenAI’s.", "source": "Epoch AI, An update on AI’s most important number", "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number", "where": "footnote"},
-    {"text": "Enterprise AI deployment spend scaled to $177B by September 2026, up from $33B last year.", "source": "Menlo Ventures, 2026: The State of Enterprise AI (3 November 2026)", "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf"}
+    {
+      "point": "Epoch finds OpenAI and Anthropic together tripled revenue in 2024 and more than quadrupled it in 2025.",
+      "text": "Their growth rates have been both extremely rapid and remarkably robust since 2023: together, they tripled in 2024, and then grew more than fourfold in 2025. And this year they’ve already grown by 3.5×, from $30B to $105B combined, and it’s only August!",
+      "source": "Epoch AI, An update on AI’s most important number (27 August 2026)",
+      "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number"
+    },
+    {
+      "point": "Anthropic's growth sped up in 2026: its run rate more than tripled in the first quarter alone.",
+      "text": "Anthropic grew its revenue from $1 billion to $9 billion in 2025, and its growth rate accelerated from there: Anthropic more than tripled its run rate in just the first quarter of 2026. Reportedly, it reached $65 billion by the end of July.",
+      "source": "Epoch AI, An update on AI’s most important number",
+      "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number"
+    },
+    {
+      "point": "Anthropic's filing puts its run rate at about $81B at the end of October 2026.",
+      "text": "Additionally, our Run-Rate Revenue was approximately $81 billion as of October 31, 2026, up $10 billion from September 30, 2026.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Business"
+    },
+    {
+      "point": "The two labs book cloud sales differently, which flatters Anthropic's figure relative to OpenAI's.",
+      "text": "When people buy tokens through cloud platforms, OpenAI books only the cut it receives from the cloud provider, while Anthropic books the full cost, which inflates Anthropic’s reported revenue relative to OpenAI’s.",
+      "source": "Epoch AI, An update on AI’s most important number",
+      "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number",
+      "where": "footnote"
+    },
+    {
+      "point": "Menlo estimates enterprise AI spend at $177B a year by September 2026, up from $33B.",
+      "text": "Enterprise AI deployment spend scaled to $177B by September 2026, up from $33B last year.",
+      "source": "Menlo Ventures, 2026: The State of Enterprise AI (3 November 2026)",
+      "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf"
+    }
   ],
   "notes": [
     "Growth rate in the title: 4.6x/yr over Jan 2024 to Oct 2026. Log-linear fit to OpenAI + Anthropic run rate. By year: 3.1x in 2024, 4.6x in 2025.",
@@ -91,9 +228,20 @@
     "Mid-2025 and mid-2026 OpenAI points and the 2025 Anthropic points come from press reports of company statements rather than filings."
   ],
   "sources": [
-    { "label": "Epoch AI, An update on AI's most important number", "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number" },
-    { "label": "Anthropic, Form S-1 (26 October 2026)", "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm" },
-    { "label": "OpenAI run rate near $50B (Bloomberg figures, via Crypto Briefing)", "url": "https://cryptobriefing.com/openai-revenue-run-rate-nears-50-billion/" },
-    { "label": "Menlo Ventures, State of Generative AI in the Enterprise (2026 edition)" }
+    {
+      "label": "Epoch AI, An update on AI's most important number",
+      "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number"
+    },
+    {
+      "label": "Anthropic, Form S-1 (26 October 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+    },
+    {
+      "label": "OpenAI run rate near $50B (Bloomberg figures, via Crypto Briefing)",
+      "url": "https://cryptobriefing.com/openai-revenue-run-rate-nears-50-billion/"
+    },
+    {
+      "label": "Menlo Ventures, State of Generative AI in the Enterprise (2026 edition)"
+    }
   ]
 }

@@ -4,8 +4,24 @@
   "subtitle": "Each reported period scaled to a yearly rate, $B, log scale.",
   "kind": "time",
   "alt": "Anthropic annualized R&D expense rising from about 0.4 billion dollars in 2023 to 38 billion in the third quarter of 2026 on a log scale, with Imas and Garicano's two window averages of 3.55 and 22 billion and cost of revenue for comparison.",
-  "x": { "min": 2023, "max": 2027 },
-  "y": { "scale": "log", "min": 0.3, "max": 60, "ticks": [0.3, 1, 3, 10, 30], "prefix": "$", "suffix": "B" },
+  "x": {
+    "min": 2023,
+    "max": 2027
+  },
+  "y": {
+    "scale": "log",
+    "min": 0.3,
+    "max": 60,
+    "ticks": [
+      0.3,
+      1,
+      3,
+      10,
+      30
+    ],
+    "prefix": "$",
+    "suffix": "B"
+  },
   "series": [
     {
       "name": "Imas & Garicano window 1 average",
@@ -14,8 +30,14 @@
       "width": 3,
       "marker": "none",
       "points": [
-        { "t": "2024-02-05", "y": 3.55 },
-        { "t": "2025-10-07", "y": 3.55 }
+        {
+          "t": "2024-02-05",
+          "y": 3.55
+        },
+        {
+          "t": "2025-10-07",
+          "y": 3.55
+        }
       ]
     },
     {
@@ -25,8 +47,14 @@
       "width": 3,
       "marker": "none",
       "points": [
-        { "t": "2025-10-07", "y": 22.0 },
-        { "t": "2026-09-25", "y": 22.0 }
+        {
+          "t": "2025-10-07",
+          "y": 22.0
+        },
+        {
+          "t": "2026-09-25",
+          "y": 22.0
+        }
       ]
     },
     {
@@ -35,12 +63,42 @@
       "line": "dashed",
       "marker": "rect",
       "points": [
-        { "t": "2024-07-01", "y": 0.752, "period": "2024", "note": "$752M for the year" },
-        { "t": "2025-04-01", "y": 2.04, "period": "H1 2025, x2", "note": "$1,019M in the half" },
-        { "t": "2025-08-15", "y": 3.11, "period": "Q3 2025, x4", "note": "$1,796M for nine months less $1,019M" },
-        { "t": "2025-11-15", "y": 3.91, "period": "Q4 2025, x4", "note": "$2,773M for the year less $1,796M" },
-        { "t": "2026-04-01", "y": 4.76, "period": "H1 2026, x2", "note": "$2,380M in the half" },
-        { "t": "2026-08-15", "y": 9.73, "period": "Q3 2026, x4", "note": "$4,812M for nine months less $2,380M" }
+        {
+          "t": "2024-07-01",
+          "y": 0.752,
+          "period": "2024",
+          "note": "$752M for the year"
+        },
+        {
+          "t": "2025-04-01",
+          "y": 2.04,
+          "period": "H1 2025, x2",
+          "note": "$1,019M in the half"
+        },
+        {
+          "t": "2025-08-15",
+          "y": 3.11,
+          "period": "Q3 2025, x4",
+          "note": "$1,796M for nine months less $1,019M"
+        },
+        {
+          "t": "2025-11-15",
+          "y": 3.91,
+          "period": "Q4 2025, x4",
+          "note": "$2,773M for the year less $1,796M"
+        },
+        {
+          "t": "2026-04-01",
+          "y": 4.76,
+          "period": "H1 2026, x2",
+          "note": "$2,380M in the half"
+        },
+        {
+          "t": "2026-08-15",
+          "y": 9.73,
+          "period": "Q3 2026, x4",
+          "note": "$4,812M for nine months less $2,380M"
+        }
       ]
     },
     {
@@ -48,21 +106,86 @@
       "role": "primary",
       "color": "blue",
       "points": [
-        { "t": "2023-07-01", "y": 0.422, "period": "2023", "note": "$422M for the year" },
-        { "t": "2024-07-01", "y": 2.275, "period": "2024", "note": "$2,275M for the year" },
-        { "t": "2025-04-01", "y": 3.70, "period": "H1 2025, x2", "note": "$1,850M in the half" },
-        { "t": "2025-08-15", "y": 6.98, "period": "Q3 2025, x4", "note": "$3,594M for nine months less $1,850M" },
-        { "t": "2025-11-15", "y": 10.98, "period": "Q4 2025, x4", "note": "$6,338M for the year less $3,594M" },
-        { "t": "2026-04-01", "y": 19.48, "period": "H1 2026, x2", "note": "$9,741M in the half" },
-        { "t": "2026-08-15", "y": 38.0, "period": "Q3 2026, x4", "note": "$19,240M for nine months less $9,741M" }
+        {
+          "t": "2023-07-01",
+          "y": 0.422,
+          "period": "2023",
+          "note": "$422M for the year"
+        },
+        {
+          "t": "2024-07-01",
+          "y": 2.275,
+          "period": "2024",
+          "note": "$2,275M for the year"
+        },
+        {
+          "t": "2025-04-01",
+          "y": 3.7,
+          "period": "H1 2025, x2",
+          "note": "$1,850M in the half"
+        },
+        {
+          "t": "2025-08-15",
+          "y": 6.98,
+          "period": "Q3 2025, x4",
+          "note": "$3,594M for nine months less $1,850M"
+        },
+        {
+          "t": "2025-11-15",
+          "y": 10.98,
+          "period": "Q4 2025, x4",
+          "note": "$6,338M for the year less $3,594M"
+        },
+        {
+          "t": "2026-04-01",
+          "y": 19.48,
+          "period": "H1 2026, x2",
+          "note": "$9,741M in the half"
+        },
+        {
+          "t": "2026-08-15",
+          "y": 38.0,
+          "period": "Q3 2026, x4",
+          "note": "$19,240M for nine months less $9,741M"
+        }
       ]
     }
   ],
   "quotes": [
-    {"text": "Research and development expenses primarily consist of compute and infrastructure costs associated with model development, research, and internal usage workloads, personnel-related costs, software expenses, and allocated overhead costs.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "Note 8, operating expenses by function, footnote 2"},
-    {"text": "Substantially all of cost of revenue consists of compute and infrastructure costs associated with customer-serving workloads. Additionally, cost of revenue includes certain personnel-related costs, and allocated overhead costs.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "Note 8, footnote 1"},
-    {"text": "In the three months ended September 30, 2026, our underlying compute efficiency improvements were partially offset by the delivery of additional compute, including $5.0 billion of compute under short-term commitments, which currently costs significantly more than comparable compute procured under our multi-year commitments.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "MD&A, Compute Efficiency"},
-    {"text": "The numbers are $3.594 billion in January–September 2025 and $19.240 billion in January–September 2026. That is a 5.35-fold increase.", "source": "Imas and Garicano, Are we approaching an intelligence explosion?", "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"}
+    {
+      "point": "The filing breaks expenses down by function only for full years and year-to-date periods (six months in the S-1, nine in the S-1/A). Its quarterly table is by type of expense, so quarterly R&D here is a difference of cumulative figures.",
+      "text": "The following table presents the Company's operating expenses grouped by function (in millions):",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Note 8"
+    },
+    {
+      "point": "R&D is mostly compute for model development, research and internal use, plus pay, software and overhead.",
+      "text": "Research and development expenses primarily consist of compute and infrastructure costs associated with model development, research, and internal usage workloads, personnel-related costs, software expenses, and allocated overhead costs.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Note 8, operating expenses by function, footnote 2"
+    },
+    {
+      "point": "Cost of revenue is almost all compute for serving customers.",
+      "text": "Substantially all of cost of revenue consists of compute and infrastructure costs associated with customer-serving workloads. Additionally, cost of revenue includes certain personnel-related costs, and allocated overhead costs.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Note 8, footnote 1"
+    },
+    {
+      "point": "Q3 2026 includes $5.0B of short-term compute bought at a premium, which inflates that quarter.",
+      "text": "In the three months ended September 30, 2026, our underlying compute efficiency improvements were partially offset by the delivery of additional compute, including $5.0 billion of compute under short-term commitments, which currently costs significantly more than comparable compute procured under our multi-year commitments.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "MD&A, Compute Efficiency"
+    },
+    {
+      "point": "Imas and Garicano read the same R&D line: $3.594B in Jan–Sep 2025 and $19.240B in Jan–Sep 2026, 5.35 times higher.",
+      "text": "The numbers are $3.594 billion in January–September 2025 and $19.240 billion in January–September 2026. That is a 5.35-fold increase.",
+      "source": "Imas and Garicano, Are we approaching an intelligence explosion?",
+      "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"
+    }
   ],
   "notes": [
     "Growth rate in the title: 5.4x/yr over Jan-Sep 2025 to Jan-Sep 2026. S-1/A operating expenses by function.",
@@ -73,9 +196,21 @@
     "All values are from the operating-expenses-by-function table in Note 8 of the S-1 (six-month columns) and S-1/A (nine-month columns). Half-year and quarterly values are differences of those cumulative columns, scaled to a yearly rate."
   ],
   "sources": [
-    { "label": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm" },
-    { "label": "Imas and Garicano, Are we approaching an intelligence explosion?", "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence" },
-    { "label": "FourWeekMBA, R&D against cost of revenue from the S-1/A", "url": "https://fourweekmba.com/ai-anthropics-rd-is-4x-its-cost-of-serving-claude-up-from-2x/" },
-    { "label": "FourWeekMBA, half-year R&D figures from the S-1", "url": "https://fourweekmba.com/ai-anthropics-rd-rose-5-3x-as-metrs-progress-rate-rose-1-9x/" }
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    {
+      "label": "Imas and Garicano, Are we approaching an intelligence explosion?",
+      "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"
+    },
+    {
+      "label": "FourWeekMBA, R&D against cost of revenue from the S-1/A",
+      "url": "https://fourweekmba.com/ai-anthropics-rd-is-4x-its-cost-of-serving-claude-up-from-2x/"
+    },
+    {
+      "label": "FourWeekMBA, half-year R&D figures from the S-1",
+      "url": "https://fourweekmba.com/ai-anthropics-rd-rose-5-3x-as-metrs-progress-rate-rose-1-9x/"
+    }
   ]
 }

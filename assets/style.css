@@ -120,8 +120,10 @@ table.data th.num { text-align: right; }
 
 /* Verbatim quotes from sources */
 .quotes { margin: 0; padding: 0; list-style: none; max-width: 80ch; }
-.quotes li { margin: 8px 0 12px; }
-.quotes blockquote { margin: 0; padding: 2px 0 2px 12px; border-left: 3px solid var(--rule); font-family: var(--serif); font-size: 14.5px; line-height: 1.45; }
+.quotes > li { margin: 10px 0 16px; }
+.quotes .point { margin: 0 0 6px; font-size: 13.5px; color: var(--ink); }
+.quotes blockquote + .cite + blockquote { margin-top: 8px; }
+.quotes blockquote { margin: 0; padding: 1px 0 1px 12px; border-left: 3px solid var(--rule); font-family: var(--serif); font-size: 13.5px; line-height: 1.45; color: var(--muted); }
 .quotes .cite { display: block; margin-top: 3px; padding-left: 15px; color: var(--muted); font-size: 12.5px; }
 table.data td:nth-child(2) { white-space: nowrap; }
 .title-link { color: inherit; text-decoration: none; }

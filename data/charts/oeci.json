@@ -386,16 +386,19 @@
   ],
   "quotes": [
     {
+      "point": "OECI follows Epoch's method but adds OpenAI's internal benchmarks.",
       "text": "The methodology behind OpenAI ECI (OECI) is very similar to Epoch’s methodology, but OECI uses a combination of public benchmarks and OpenAI internal benchmarks.",
       "source": "OpenAI, Research acceleration: the jagged frontier (2 December 2026)",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
     },
     {
+      "point": "OpenAI measures its frontier rising 16.4 points a year since August 2025, a bit faster than Epoch's 14.",
       "text": "We find that the OECI frontier for OpenAI models has increased by 16.4 points per year since August 2025, compared to a trend that Epoch observed of 14 points per year",
       "source": "OpenAI, Research acceleration: the jagged frontier",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
     },
     {
+      "point": "OpenAI's own models look relatively stronger on OECI than on Epoch's index.",
       "text": "Note that OpenAI models score higher relative to competitors on OECI than they do on Epoch’s ECI, likely due to differences in the benchmark mixture.",
       "source": "OpenAI, Research acceleration: the jagged frontier",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier/"

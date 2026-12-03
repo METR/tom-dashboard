@@ -4,17 +4,70 @@
   "kind": "bars",
   "stacked": true,
   "alt": "Stacked bars of Anthropic personnel expense split into cash and stock-based compensation. Stock-based compensation is 64 to 70 percent of the total from the second half of 2025.",
-  "categories": ["2024", "H1 25", "H2 25", "H1 26", "Q3 26"],
-  "y": { "prefix": "$", "suffix": "B" },
+  "categories": [
+    "2024",
+    "H1 25",
+    "H2 25",
+    "H1 26",
+    "Q3 26"
+  ],
+  "y": {
+    "prefix": "$",
+    "suffix": "B"
+  },
   "series": [
-    { "name": "Cash pay and benefits", "color": "yellow", "values": [0.26, 0.50, 0.77, 1.90, 2.44] },
-    { "name": "Stock-based compensation", "color": "magenta", "values": [0.19, 0.57, 1.83, 4.40, 4.40] }
+    {
+      "name": "Cash pay and benefits",
+      "color": "yellow",
+      "values": [
+        0.26,
+        0.5,
+        0.77,
+        1.9,
+        2.44
+      ]
+    },
+    {
+      "name": "Stock-based compensation",
+      "color": "magenta",
+      "values": [
+        0.19,
+        0.57,
+        1.83,
+        4.4,
+        4.4
+      ]
+    }
   ],
   "quotes": [
-    {"text": "Personnel expenses primarily consist of stock-based compensation, including expense related to stock options, RSUs, and restricted stock awards (\"RSAs\"), cash compensation, including base salaries and bonuses, employee benefits, including health and welfare benefits, and employer payroll taxes.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "MD&A, Components of Results of Operations"},
-    {"text": "Includes stock-based compensation expense of $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $591 million and $3.3 billion for the nine months ended September 30, 2025 and 2026, respectively.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "Results of Operations, footnote 1"},
-    {"text": "Includes stock-based compensation expense of $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $286 million and $2.2 billion for the six months ended June 30, 2025 and 2026, respectively.", "source": "Anthropic, Form S-1 (26 October 2026)", "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm", "where": "Results of Operations, footnote 1"},
-    {"text": "The increase was driven by a $2.7 billion increase in stock-based compensation expense and an $891 million increase in cash compensation, both as a result of headcount growth.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "MD&A, nine months ended September 30, 2026"}
+    {
+      "point": "Personnel expense is mostly stock-based compensation, plus cash pay, benefits and payroll taxes.",
+      "text": "Personnel expenses primarily consist of stock-based compensation, including expense related to stock options, RSUs, and restricted stock awards (\"RSAs\"), cash compensation, including base salaries and bonuses, employee benefits, including health and welfare benefits, and employer payroll taxes.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "MD&A, Components of Results of Operations"
+    },
+    {
+      "point": "The filing gives stock-based compensation for each period, which is how the stock and cash split here is derived.",
+      "text": "Includes stock-based compensation expense of $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $591 million and $3.3 billion for the nine months ended September 30, 2025 and 2026, respectively.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Results of Operations, footnote 1"
+    },
+    {
+      "point": "The filing gives stock-based compensation for each period, which is how the stock and cash split here is derived.",
+      "text": "Includes stock-based compensation expense of $29 million, $192 million, and $1.2 billion for the years ended December 31, 2023, 2024, and 2025, respectively, and $286 million and $2.2 billion for the six months ended June 30, 2025 and 2026, respectively.",
+      "source": "Anthropic, Form S-1 (26 October 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm",
+      "where": "Results of Operations, footnote 1"
+    },
+    {
+      "point": "In the first nine months of 2026, personnel cost rose $3.8B, three-quarters of it stock compensation, driven by hiring.",
+      "text": "The increase was driven by a $2.7 billion increase in stock-based compensation expense and an $891 million increase in cash compensation, both as a result of headcount growth.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "MD&A, nine months ended September 30, 2026"
+    }
   ],
   "notes": [
     "Stock-based compensation is rounded to $0.1B in the filing ($1.2B for 2025, $2.2B for H1 2026, $3.3B for the first nine months of 2026), so the H2 2025 and Q3 2026 values, which are differences, are rough.",
@@ -22,8 +75,17 @@
     "Stock compensation rises with the company's valuation, so it overstates growth in real labour input."
   ],
   "sources": [
-    { "label": "Anthropic, Form S-1 (26 October 2026)", "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm" },
-    { "label": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm" },
-    { "label": "Kadoa, quarterly costs from the S-1/A", "url": "https://www.kadoa.com/companies/ipos/anthropic" }
+    {
+      "label": "Anthropic, Form S-1 (26 October 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+    },
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    {
+      "label": "Kadoa, quarterly costs from the S-1/A",
+      "url": "https://www.kadoa.com/companies/ipos/anthropic"
+    }
   ]
 }

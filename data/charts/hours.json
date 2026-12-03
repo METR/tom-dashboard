@@ -5,8 +5,22 @@
   "kind": "time",
   "alt": "Annualized hours spent in generative AI mobile apps rising from about 5 billion in 2023 to about 72 billion in the first half of 2026 on a log scale, with website hours at about 65 and 92 billion in the first quarters of 2025 and 2026.",
   "hollowMeans": "Projected",
-  "x": { "min": 2022.5, "max": 2027.1 },
-  "y": { "scale": "log", "min": 3, "max": 150, "ticks": [3, 10, 30, 100], "suffix": "B" },
+  "x": {
+    "min": 2022.5,
+    "max": 2027.1
+  },
+  "y": {
+    "scale": "log",
+    "min": 3,
+    "max": 150,
+    "ticks": [
+      3,
+      10,
+      30,
+      100
+    ],
+    "suffix": "B"
+  },
   "series": [
     {
       "name": "Websites",
@@ -15,8 +29,19 @@
       "line": "dashed",
       "marker": "rect",
       "points": [
-        { "t": "2025-02-15", "y": 65, "period": "Q1 2025, x4", "est": true, "note": "Implied by 23B hours in Q1 2026 being up 41% on the year" },
-        { "t": "2026-02-15", "y": 92, "period": "Q1 2026, x4", "note": "About 23B hours in the quarter" }
+        {
+          "t": "2025-02-15",
+          "y": 65,
+          "period": "Q1 2025, x4",
+          "est": true,
+          "note": "Implied by 23B hours in Q1 2026 being up 41% on the year"
+        },
+        {
+          "t": "2026-02-15",
+          "y": 92,
+          "period": "Q1 2026, x4",
+          "note": "About 23B hours in the quarter"
+        }
       ]
     },
     {
@@ -24,17 +49,56 @@
       "role": "primary",
       "color": "blue",
       "points": [
-        { "t": "2023-07-01", "y": 4.8, "period": "2023 total", "est": true, "note": "Back-calculated: 2025 was about 10x 2023" },
-        { "t": "2024-07-01", "y": 13.3, "period": "2024 total", "est": true, "note": "Back-calculated: 2025 was 3.6x 2024" },
-        { "t": "2025-04-01", "y": 34.4, "period": "H1 2025, x2", "note": "17.2B hours in the half" },
-        { "t": "2025-10-01", "y": 61.6, "period": "H2 2025, x2", "note": "48B for 2025 less 17.2B for H1" },
-        { "t": "2026-04-01", "y": 72, "period": "H1 2026, x2", "est": true, "hollow": true, "note": "36B hours in the half, a projection made in June 2026" }
+        {
+          "t": "2023-07-01",
+          "y": 4.8,
+          "period": "2023 total",
+          "est": true,
+          "note": "Back-calculated: 2025 was about 10x 2023"
+        },
+        {
+          "t": "2024-07-01",
+          "y": 13.3,
+          "period": "2024 total",
+          "est": true,
+          "note": "Back-calculated: 2025 was 3.6x 2024"
+        },
+        {
+          "t": "2025-04-01",
+          "y": 34.4,
+          "period": "H1 2025, x2",
+          "note": "17.2B hours in the half"
+        },
+        {
+          "t": "2025-10-01",
+          "y": 61.6,
+          "period": "H2 2025, x2",
+          "note": "48B for 2025 less 17.2B for H1"
+        },
+        {
+          "t": "2026-04-01",
+          "y": 72,
+          "period": "H1 2026, x2",
+          "est": true,
+          "hollow": true,
+          "note": "36B hours in the half, a projection made in June 2026"
+        }
       ]
     }
   ],
   "quotes": [
-    {"text": "The report reveals that global time spent on Generative AI apps is projected to more than double year-over-year (YoY) in H1 2026, climbing from 17.2 billion hours in H1 2025 to 36 billion hours in H1 2026.", "source": "Sensor Tower, State of AI 2026 press release (16 June 2026)", "url": "https://sensortower.com/press/sensor-tower-state-of-ai-2026-report-global-time-spent-on-generative-ai-apps-projected-to-more-than-double-year-over-year"},
-    {"text": "Web Engagement Scales: Gen AI websites generated 67B+ visits and ~23B hours in Q1 2026, up 28% and 41% YoY respectively.", "source": "Sensor Tower, State of AI 2026 press release", "url": "https://sensortower.com/press/sensor-tower-state-of-ai-2026-report-global-time-spent-on-generative-ai-apps-projected-to-more-than-double-year-over-year"}
+    {
+      "point": "Sensor Tower projects time in gen-AI apps roughly doubling in a year, to 36 billion hours in the first half of 2026.",
+      "text": "The report reveals that global time spent on Generative AI apps is projected to more than double year-over-year (YoY) in H1 2026, climbing from 17.2 billion hours in H1 2025 to 36 billion hours in H1 2026.",
+      "source": "Sensor Tower, State of AI 2026 press release (16 June 2026)",
+      "url": "https://sensortower.com/press/sensor-tower-state-of-ai-2026-report-global-time-spent-on-generative-ai-apps-projected-to-more-than-double-year-over-year"
+    },
+    {
+      "point": "Gen-AI websites added about 23 billion hours in the first quarter of 2026, up 41% on a year earlier.",
+      "text": "Web Engagement Scales: Gen AI websites generated 67B+ visits and ~23B hours in Q1 2026, up 28% and 41% YoY respectively.",
+      "source": "Sensor Tower, State of AI 2026 press release",
+      "url": "https://sensortower.com/press/sensor-tower-state-of-ai-2026-report-global-time-spent-on-generative-ai-apps-projected-to-more-than-double-year-over-year"
+    }
   ],
   "notes": [
     "Growth rate in the title: 2.1x/yr over H1 2025 to H1 2026. Sensor Tower hours. 3.6x between 2024 and 2025.",
@@ -44,8 +108,17 @@
     "Adding apps and websites gives roughly 100B hours annualized in Q1 2025 and roughly 165B in Q1 2026, about 1.6x."
   ],
   "sources": [
-    { "label": "Sensor Tower, State of AI 2026 press release", "url": "https://sensortower.com/press/sensor-tower-state-of-ai-2026-report-global-time-spent-on-generative-ai-apps-projected-to-more-than-double-year-over-year" },
-    { "label": "TechCrunch on Sensor Tower's State of Mobile 2026 (48B hours in 2025)", "url": "https://techcrunch.com/2026/01/21/consumers-spent-more-on-mobile-apps-than-games-in-2025-driven-by-ai-app-adoption" },
-    { "label": "BlazeHive, website visits and hours citing Sensor Tower", "url": "https://www.blazehive.io/statistics/chatgpt-user-statistics/" }
+    {
+      "label": "Sensor Tower, State of AI 2026 press release",
+      "url": "https://sensortower.com/press/sensor-tower-state-of-ai-2026-report-global-time-spent-on-generative-ai-apps-projected-to-more-than-double-year-over-year"
+    },
+    {
+      "label": "TechCrunch on Sensor Tower's State of Mobile 2026 (48B hours in 2025)",
+      "url": "https://techcrunch.com/2026/01/21/consumers-spent-more-on-mobile-apps-than-games-in-2025-driven-by-ai-app-adoption"
+    },
+    {
+      "label": "BlazeHive, website visits and hours citing Sensor Tower",
+      "url": "https://www.blazehive.io/statistics/chatgpt-user-statistics/"
+    }
   ]
 }

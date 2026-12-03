@@ -407,12 +407,20 @@
   /* Chart title with its recent growth rate, e.g. "Frontier ECI (+16.5 pts/yr)". */
   function titleOf(spec) { return spec.rate ? spec.title + ' (' + spec.rate + ')' : spec.title; }
 
-  /* Verbatim passages from the sources, each with its citation. */
+  /* Key points in our words, each followed by the verbatim passage(s) that
+   * back it. Consecutive quotes with the same point share one bullet. */
   function quotesList(items) {
     var ul = h('ul', { class: 'quotes' });
+    var li = null, last = null;
     items.forEach(function (q) {
+      if (!li || q.point !== last) {
+        li = h('li', null, q.point ? h('p', { class: 'point', text: q.point }) : null);
+        ul.appendChild(li);
+        last = q.point;
+      }
       var cite = h('span', { class: 'cite' }, '\u2014 ', q.url ? h('a', { href: q.url, text: q.source }) : q.source, q.where ? ', ' + q.where : null);
-      ul.appendChild(h('li', null, h('blockquote', { text: '\u201c' + q.text + '\u201d' }), cite));
+      li.appendChild(h('blockquote', { text: '\u201c' + q.text + '\u201d' }));
+      li.appendChild(cite);
     });
     return ul;
   }
@@ -481,7 +489,7 @@
 
     var more = h('details', { class: 'more' }, h('summary', { text: 'Data and sources' }));
     if (base.subtitle) more.appendChild(h('p', { class: 'about', text: base.subtitle }));
-    if (base.quotes && base.quotes.length) { more.appendChild(h('h3', { text: 'What the sources say' })); more.appendChild(quotesList(base.quotes)); }
+    if (base.quotes && base.quotes.length) { more.appendChild(h('h3', { text: 'Key points' })); more.appendChild(quotesList(base.quotes)); }
     more.appendChild(h('h3', { text: 'Data' }));
     more.appendChild(tableSlot);
     if (base.notes && base.notes.length) { more.appendChild(h('h3', { text: 'Caveats' })); more.appendChild(notesList(base.notes)); }
@@ -504,7 +512,7 @@
         if (!spec || seen[id]) return;
         seen[id] = true;
         var item = h('li', null, h('h2', { text: titleOf(spec) }));
-        if (spec.quotes && spec.quotes.length) { item.appendChild(h('h3', { text: 'What the sources say' })); item.appendChild(quotesList(spec.quotes)); }
+        if (spec.quotes && spec.quotes.length) { item.appendChild(h('h3', { text: 'Key points' })); item.appendChild(quotesList(spec.quotes)); }
         if (spec.sources && spec.sources.length) { item.appendChild(h('h3', { text: 'Sources' })); item.appendChild(sourcesList(spec.sources)); }
         if (spec.notes && spec.notes.length) { item.appendChild(h('h3', { text: 'Caveats' })); item.appendChild(notesList(spec.notes)); }
         list.appendChild(item);

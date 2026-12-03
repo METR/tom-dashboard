@@ -4,16 +4,68 @@
   "kind": "bars",
   "stacked": true,
   "alt": "Stacked bars of Anthropic R&D split into compute and non-compute by period. Compute is 67 to 78 percent of the total in every period and reaches about 30 billion dollars annualized in the third quarter of 2026.",
-  "categories": ["2024", "H1 25", "Q3 25", "Q4 25", "H1 26", "Q3 26"],
-  "y": { "prefix": "$", "suffix": "B" },
+  "categories": [
+    "2024",
+    "H1 25",
+    "Q3 25",
+    "Q4 25",
+    "H1 26",
+    "Q3 26"
+  ],
+  "y": {
+    "prefix": "$",
+    "suffix": "B"
+  },
   "series": [
-    { "name": "Compute", "legendText": "Compute: training, research, internal usage", "color": "orange", "values": [1.77, 2.63, 5.08, 7.88, 13.13, 29.72] },
-    { "name": "Non-compute", "legendText": "Non-compute: pay, stock, data, overhead", "color": "aqua", "values": [0.51, 1.07, 1.90, 3.10, 6.35, 8.27] }
+    {
+      "name": "Compute",
+      "legendText": "Compute: training, research, internal usage",
+      "color": "orange",
+      "values": [
+        1.77,
+        2.63,
+        5.08,
+        7.88,
+        13.13,
+        29.72
+      ]
+    },
+    {
+      "name": "Non-compute",
+      "legendText": "Non-compute: pay, stock, data, overhead",
+      "color": "aqua",
+      "values": [
+        0.51,
+        1.07,
+        1.9,
+        3.1,
+        6.35,
+        8.27
+      ]
+    }
   ],
   "quotes": [
-    {"text": "Compute and infrastructure expenses primarily consist of costs attributable to operating our technology infrastructure, which supports the full range of workloads for our models, including research, model development, serving customers, and internal usage of Claude.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "MD&A, Components of Results of Operations"},
-    {"text": "We deploy this committed compute as a single, shared resource across all workloads, and thus plan, incur, and assess it on a total basis rather than by individual workload.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "MD&A, Components of Results of Operations"},
-    {"text": "Sales and marketing expenses primarily consist of channel partner costs, marketing and advertising, personnel-related costs, compute and infrastructure costs associated with providing free access to the Company's intelligence service, and allocated overhead costs.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "Note 8, footnote 3"}
+    {
+      "point": "Compute is one expense line covering research, training, serving customers and internal use of Claude.",
+      "text": "Compute and infrastructure expenses primarily consist of costs attributable to operating our technology infrastructure, which supports the full range of workloads for our models, including research, model development, serving customers, and internal usage of Claude.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "MD&A, Components of Results of Operations"
+    },
+    {
+      "point": "Anthropic runs compute as one shared pool and does not track it by workload, so the split here is an estimate.",
+      "text": "We deploy this committed compute as a single, shared resource across all workloads, and thus plan, incur, and assess it on a total basis rather than by individual workload.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "MD&A, Components of Results of Operations"
+    },
+    {
+      "point": "Compute for free users is booked in sales and marketing, not R&D or cost of revenue.",
+      "text": "Sales and marketing expenses primarily consist of channel partner costs, marketing and advertising, personnel-related costs, compute and infrastructure costs associated with providing free access to the Company's intelligence service, and allocated overhead costs.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Note 8, footnote 3"
+    }
   ],
   "notes": [
     "R&D compute is derived as total compute and infrastructure expense minus cost of revenue. It is an upper bound because cost of revenue is not all compute and because free-tier compute is booked in sales and marketing. For H1 2026 the range is about $5.9B to $6.6B for the half.",
@@ -21,8 +73,17 @@
     "Non-compute is the remainder: personnel including stock-based compensation, purchased data, software and allocated overhead."
   ],
   "sources": [
-    { "label": "Anthropic, Form S-1 (26 October 2026)", "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm" },
-    { "label": "Kadoa, quarterly costs from the S-1/A", "url": "https://www.kadoa.com/companies/ipos/anthropic" },
-    { "label": "Tom's Hardware, serving against other compute", "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ipo-filing-shows-most-of-its-compute-goes-to-r-and-d-not-serving-customers-company-details-massive-usd800-billion-in-tpu-and-gpu-contracts" }
+    {
+      "label": "Anthropic, Form S-1 (26 October 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+    },
+    {
+      "label": "Kadoa, quarterly costs from the S-1/A",
+      "url": "https://www.kadoa.com/companies/ipos/anthropic"
+    },
+    {
+      "label": "Tom's Hardware, serving against other compute",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ipo-filing-shows-most-of-its-compute-goes-to-r-and-d-not-serving-customers-company-details-massive-usd800-billion-in-tpu-and-gpu-contracts"
+    }
   ]
 }

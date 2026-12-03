@@ -44,7 +44,7 @@ Optional keys: `"linkCharts": true` (each chart title links to the first other t
 
 ## Chart file formats
 
-Every chart has `title`, `subtitle`, `kind`, `alt` (a one-sentence description for screen readers), `notes` (caveats), `sources` (`label`, optional `url`) and, where possible, `quotes`: verbatim passages from the sources, as `{ "text": "...", "source": "label", "url": "...", "where": "optional section" }`. Copy quotes exactly; never paraphrase inside one.
+Every chart has `title`, `subtitle`, `kind`, `alt` (a one-sentence description for screen readers), `notes` (caveats), `sources` (`label`, optional `url`) and, where possible, `quotes`: key points backed by verbatim passages, as `{ "point": "the claim, in our words", "text": "the exact passage", "source": "label", "url": "...", "where": "optional section" }`. Copy quote text exactly; never paraphrase inside one. Consecutive entries with the same `point` are shown under one bullet.
 
 Optional `rate` (for example `"+16.5 pts/yr"`) is shown in brackets after the title; the first note should say how it was calculated and over what window.
 

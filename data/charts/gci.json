@@ -96,16 +96,19 @@
   ],
   "quotes": [
     {
+      "point": "Google DeepMind tracks Gemini's capability on its own index, GCI, built on Epoch's method.",
       "text": "We do this by measuring its general capability using GCI v2, our internal General Capability Index modeled on the Epoch Capabilities Index (ECI)",
       "source": "Google DeepMind, Gemini 4 Neon safety and security report (November 2026)",
       "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"
     },
     {
+      "point": "Frontier Gemini releases have gained about 4.7 GCI points a month.",
       "text": "Across historical frontier Gemini releases, this general capability score has increased at a rate of roughly 4.7 GCI points per month.",
       "source": "Google DeepMind, Gemini 4 Neon safety and security report",
       "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf"
     },
     {
+      "point": "GCI's scale is not comparable with ECI's.",
       "text": "Because we use different models and benchmarks, GCI v1 scores are not comparable to ECI scores.",
       "source": "Google DeepMind, Gemini 4 Argon safety and security report (October 2026)",
       "url": "https://deepmind-media.storage.googleapis.com/gemini/gemini_4_safety_report.pdf"
