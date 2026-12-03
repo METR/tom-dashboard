@@ -24,9 +24,15 @@
       ]
     }
   ],
+  "quotes": [
+    {"text": "chatgpt recently crossed 400M WAU, we feel very fortunate to serve 5% of the world every week", "source": "Brad Lightcap (OpenAI), post on X (20 February 2025)", "url": "https://x.com/bradlightcap/status/1892579908179882057"},
+    {"text": "With more than 800 million weekly users already familiar with ChatGPT, adoption and ROI within businesses is realized more rapidly", "source": "OpenAI, 1 million business customers (5 November 2025)", "url": "https://openai.com/index/1-million-businesses-putting-ai-to-work/"},
+    {"text": "ChatGPT is where people start with AI, with more than 900M weekly active users, and we now have more than 50 million consumer subscribers.", "source": "OpenAI, Scaling AI for everyone (27 February 2026)", "url": "https://openai.com/index/scaling-ai-for-everyone/"},
+    {"text": "GPT‑6 brings our latest advances in intelligence to the more than 1.2 billion people who use ChatGPT every week.", "source": "OpenAI, GPT-6 and Intelligent UI for everyone (7 October 2026)", "url": "https://openai.com/index/gpt-6-for-everyone/"}
+  ],
   "notes": [
     "Each point is a threshold OpenAI announced (\"more than 800 million\"), not a measurement at that date, so growth between points is approximate.",
-    "The 2024 and 2025 milestones are from memory and should be re-checked against OpenAI's announcements; the 100M, 900M, 1B and 1.2B points were checked.",
+    "The 400M, 500M, 800M, 900M, 1B and 1.2B points were checked against OpenAI's own posts; the 100M, 200M, 300M and 700M points were not re-checked for this version.",
     "Users are not hours: time per user also changed over this period."
   ],
   "sources": [

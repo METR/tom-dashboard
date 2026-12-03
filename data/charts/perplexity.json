@@ -1,44 +1,74 @@
 {
   "title": "Pretraining loss on OpenAI's code evaluation set",
-  "subtitle": "Base-model log-perplexity on OpenAI's held-out code set. Lower is better.",
+  "subtitle": "Base-model log-perplexity on a fixed snapshot of OpenAI's internal codebase. Lower is better. Microsoft's models were evaluated on the same set, with the same tokenizer, with OpenAI's permission.",
   "kind": "time",
-  "alt": "OpenAI base-model log-perplexity falling from about 0.99 for GPT-3.5 in 2022 to about 0.76 for GPT-6.2 Astra in November 2026, with most of the decline in 2026.",
-  "hollowMeans": "Unreleased internal model",
-  "x": { "min": 2022.5, "max": 2027.1 },
-  "y": { "min": 0.7, "max": 1.0, "step": 0.1, "decimals": 2 },
+  "alt": "Base-model log-perplexity falling from 0.986 for GPT-3.5 in 2022 to 0.761 for GPT-6.2 Astra in November 2026 and 0.732 for an unreleased OpenAI model, with most of the decline in 2026. Microsoft's MAI-1 Base scores 0.878 and its unreleased MAI-2 Base 0.819.",
+  "hollowMeans": "Unreleased model",
+  "x": { "min": 2022, "max": 2027.1 },
+  "y": { "min": 0.7, "max": 1.0, "step": 0.05, "decimals": 3 },
   "series": [
     {
-      "name": "Log-perplexity",
-      "legend": false,
+      "name": "OpenAI",
       "role": "primary",
       "color": "blue",
       "labels": [
         { "i": 0, "text": "GPT-3.5", "align": "left", "dx": 7, "dy": 0 },
-        { "i": 1, "text": "GPT-4", "align": "left", "dx": 7, "dy": -6 },
-        { "i": 2, "text": "GPT-4.5", "align": "center", "dx": 4, "dy": -10 },
-        { "i": 3, "text": "GPT-5.5", "dx": -7, "dy": 6 },
-        { "i": 6, "text": "GPT-6.2", "dx": -8, "dy": 5 }
+        { "i": 1, "text": "GPT-4", "align": "left", "dx": 6, "dy": -9 },
+        { "i": 4, "text": "GPT-4.5", "align": "center", "dx": 0, "dy": 12 },
+        { "i": 9, "text": "GPT-5.5", "dx": -7, "dy": -2 },
+        { "i": 12, "text": "GPT-6.2 Astra", "dx": -8, "dy": 0 }
       ],
       "points": [
-        { "t": "2022-11-30", "y": 0.99, "label": "GPT-3.5", "note": "Value stated by OpenAI; date is the ChatGPT launch" },
-        { "t": "2023-03-14", "y": 0.91, "label": "GPT-4", "note": "Value stated by OpenAI" },
-        { "t": "2025-02-27", "y": 0.88, "label": "GPT-4.5", "est": true, "note": "Read off OpenAI's chart by a third party" },
-        { "t": "2026-04-23", "y": 0.85, "label": "GPT-5.5", "est": true, "note": "Read off OpenAI's chart by a third party" },
-        { "t": "2026-07-09", "y": 0.83, "label": "GPT-5.6 Sol", "est": true, "note": "Read off OpenAI's chart by a third party" },
-        { "t": "2026-09-03", "y": 0.78, "label": "GPT-6 Astra", "est": true, "note": "Read off OpenAI's chart by a third party" },
-        { "t": "2026-11-17", "y": 0.761, "label": "GPT-6.2 Astra", "note": "Value from the chart's data as reported" },
-        { "t": "2026-11-22", "y": 0.73, "label": "Internal model", "est": true, "hollow": true, "note": "Unreleased; plotted at the date OpenAI published the chart" }
+        { "t": "2022-03-15", "y": 0.986, "label": "GPT-3.5" },
+        { "t": "2023-03-15", "y": 0.913, "label": "GPT-4" },
+        { "t": "2023-11-15", "y": 0.909, "label": "GPT-4 Turbo" },
+        { "t": "2024-05-15", "y": 0.904, "label": "GPT-4o / o1" },
+        { "t": "2025-02-15", "y": 0.876, "label": "GPT-4.5" },
+        { "t": "2025-04-15", "y": 0.902, "label": "GPT-4.1 / o3" },
+        { "t": "2025-08-15", "y": 0.893, "label": "GPT-5 / 5.1" },
+        { "t": "2025-12-15", "y": 0.888, "label": "GPT-5.2" },
+        { "t": "2026-02-15", "y": 0.871, "label": "GPT-5.3-Codex / 5.4" },
+        { "t": "2026-04-15", "y": 0.848, "label": "GPT-5.5" },
+        { "t": "2026-07-15", "y": 0.828, "label": "GPT-5.6 Sol" },
+        { "t": "2026-09-15", "y": 0.783, "label": "GPT-6 Astra" },
+        { "t": "2026-11-15", "y": 0.761, "label": "GPT-6.2 Astra" },
+        { "t": "2026-11-15", "y": 0.732, "label": "Internal model", "hollow": true, "note": "Unreleased" }
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "color": "orange",
+      "line": "dashed",
+      "marker": "rect",
+      "size": 4.5,
+      "labels": [
+        { "i": 0, "text": "MAI-1 Base", "align": "left", "dx": 8, "dy": -6 },
+        { "i": 1, "text": "MAI-2 Base", "align": "left", "dx": 9, "dy": 0 }
+      ],
+      "points": [
+        { "t": "2026-04-15", "y": 0.878, "label": "MAI-1 Base", "note": "Value printed on Microsoft's chart; date read off that chart's position. MAI-Thinking-1, post-trained on this base, was announced 2 June 2026" },
+        { "t": "2026-09-15", "y": 0.819, "label": "MAI-2 Base", "hollow": true, "note": "Value stated by Microsoft; unreleased; date read off Microsoft's chart (pretrained in August and September 2026)" }
       ]
     }
   ],
+  "quotes": [
+    { "text": "GPT‑3.5, at a log-perplexity of ~0.99 on our current main evaluation dataset, was capable of fluent conversation and formed the basis for the original ChatGPT. GPT‑4, at ~0.91, was proficient at utilizing chain-of-thought reasoning productively, which motivated the subsequent targeted elicitation of this capability and the creation of modern reasoning models. Now, as we have reached losses below 0.8, we have seen the emergence of transformative capabilities in fields like cybersecurity and mathematics.", "source": "OpenAI, Perplexity and Intelligence (22 November 2026)", "url": "https://openai.com/index/perplexity-and-intelligence/" },
+    { "text": "The primary held-out datasets we’ve been using since GPT-3.5 are sourced from our internal codebase, and those are the numbers reported here (for a fixed snapshot).", "source": "OpenAI, Perplexity and Intelligence", "url": "https://openai.com/index/perplexity-and-intelligence/", "where": "footnote 3" },
+    { "text": "Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window.", "source": "OpenAI, Perplexity and Intelligence", "url": "https://openai.com/index/perplexity-and-intelligence/" },
+    { "text": "With OpenAI's permission, we report MAI-2 Base on their evaluation set. Its log-perplexity is 0.819, putting it in the same ballpark as the GPT-5.6 Sol base model. Our model uses the same tokenizer as OpenAI, so the numbers are directly comparable.", "source": "Mustafa Suleyman (Microsoft AI), post on X (23 November 2026)", "url": "https://x.com/mustafasuleyman/status/2124663594449318173" },
+    { "text": "OpenAI recently published the base-model log-perplexity of 13 models it has trained since GPT-3.5, measured on a fixed held-out dataset sourced from its own codebase. It shows an acceleration in pretraining loss: since early 2026, loss on this dataset has been falling several times faster than from 2022 through 2025 (roughly 4 to 10 times, depending on how the trend is fit).", "source": "METR, Interpreting a recent acceleration in pretraining loss (24 November 2026)", "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/" }
+  ],
   "notes": [
-    "OpenAI's text states only three values (about 0.99, 0.91 and 0.76). The others are a third party's rounded readings of OpenAI's chart, and release dates were assigned here. Eight of the thirteen models OpenAI plotted are shown.",
-    "A two-segment fit attributed to METR gives about -0.022 a year through 2025 and about -0.156 a year after a February 2026 break. METR's own post says the 2026 decline is 4 to 10 times faster depending on the fit.",
-    "The evaluation set is a fixed snapshot of OpenAI's internal codebase, so the series may not represent other kinds of text, and models are plotted by release date although pretraining ended earlier."
+    "OpenAI values are from the data behind OpenAI's chart, which places each model by month of release or evaluation; points are plotted mid-month. Where OpenAI's chart groups models (\"GPT-4o / o1\"), they share a base model.",
+    "MAI-2 Base's value is stated in Suleyman's post; MAI-1 Base's value is printed on the chart attached to it. Both dates are read off that chart's horizontal position, so they are accurate to about a month. Microsoft has not published these numbers elsewhere, and no one outside OpenAI and Microsoft can rerun the evaluation.",
+    "Log-perplexity is per token, so it is comparable only between models with the same tokenizer on the same text. Microsoft says MAI uses OpenAI's tokenizer; its own October 2026 report used bits per byte on different datasets, which are not comparable with this chart.",
+    "These are base-model losses: post-training and reasoning do not lower them. The evaluation set is code only, so it may not represent other kinds of text, and models are plotted by release or evaluation date although pretraining ended earlier.",
+    "Loss has an unknown irreducible floor, so equal drops lower down may represent larger gains in capability."
   ],
   "sources": [
     { "label": "OpenAI, Perplexity and Intelligence (22 November 2026)", "url": "https://openai.com/index/perplexity-and-intelligence/" },
-    { "label": "METR, Interpreting a recent acceleration in pretraining loss", "url": "https://metr.substack.com/p/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss" },
-    { "label": "CellCog, chart readings for individual models", "url": "https://cellcog.ai/blog/openai-perplexity-and-intelligence/" }
+    { "label": "Mustafa Suleyman, post on X with Microsoft's chart (23 November 2026)", "url": "https://x.com/mustafasuleyman/status/2124663594449318173" },
+    { "label": "METR, Interpreting a recent acceleration in pretraining loss", "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/" },
+    { "label": "Microsoft AI, Frontier pre-training at Microsoft AI (15 October 2026)", "url": "https://microsoft.ai/news/frontier-pre-training-at-microsoft-ai/" }
   ]
 }

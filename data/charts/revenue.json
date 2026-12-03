@@ -74,6 +74,13 @@
       ]
     }
   ],
+  "quotes": [
+    {"text": "Their growth rates have been both extremely rapid and remarkably robust since 2023: together, they tripled in 2024, and then grew more than fourfold in 2025. And this year they’ve already grown by 3.5×, from $30B to $105B combined, and it’s only August!", "source": "Epoch AI, An update on AI’s most important number (27 August 2026)", "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number"},
+    {"text": "Anthropic grew its revenue from $1 billion to $9 billion in 2025, and its growth rate accelerated from there: Anthropic more than tripled its run rate in just the first quarter of 2026. Reportedly, it reached $65 billion by the end of July.", "source": "Epoch AI, An update on AI’s most important number", "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number"},
+    {"text": "Additionally, our Run-Rate Revenue was approximately $81 billion as of October 31, 2026, up $10 billion from September 30, 2026.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "Business"},
+    {"text": "When people buy tokens through cloud platforms, OpenAI books only the cut it receives from the cloud provider, while Anthropic books the full cost, which inflates Anthropic’s reported revenue relative to OpenAI’s.", "source": "Epoch AI, An update on AI’s most important number", "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number", "where": "footnote"},
+    {"text": "Enterprise AI deployment spend scaled to $177B by September 2026, up from $33B last year.", "source": "Menlo Ventures, 2026: The State of Enterprise AI (3 November 2026)", "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf"}
+  ],
   "notes": [
     "Run rate is a recent month or four weeks scaled to a year, not revenue already booked. Booked calendar-year revenue for the two labs is about $4.1B (2024), about $18B (2025) and about $91B (2026, part forecast), which gives the same growth factors.",
     "The two labs account differently: Anthropic books sales through cloud platforms gross, OpenAI books only its share. This affects levels and the combined total more than each lab's growth.",

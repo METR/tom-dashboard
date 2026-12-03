@@ -53,6 +53,11 @@
       ]
     }
   ],
+  "quotes": [
+    {"text": "Following the introduction of the first reasoning models (OpenAI’s o1-mini and o1-preview) in September 2024, the Epoch Capabilities Index (ECI) frontier has advanced linearly by 14 points per year, compared with 6 points per year for non-reasoning models.", "source": "Epoch AI, The ECI frontier has advanced by 14 points per year (1 September 2026)", "url": "https://epoch.ai/data-insights/eci-frontier-trend"},
+    {"text": "The Epoch Capabilities Index (ECI) combines scores from many different AI benchmarks into a single “general capability” scale, allowing comparisons between models even over timespans long enough for single benchmarks to reach saturation.", "source": "Epoch AI, Epoch Capabilities Index", "url": "https://epoch.ai/eci"},
+    {"text": "The scale of ECI scores is arbitrary. To put values in a convenient range, we have scaled the raw scores so that Claude 3.5 Sonnet = 130 and GPT-5 = 150.", "source": "Epoch AI, Epoch Capabilities Index", "url": "https://epoch.ai/eci"}
+  ],
   "notes": [
     "Scores are from Epoch's score file as downloaded on 2 December 2026. Epoch refits the index, so values shift between versions: GPT-4 is 121.6 here and was 126.2 on Epoch's September 2026 trend page.",
     "The trend is an ordinary least-squares fit through the record-high models from September 2024 onward. Fitting from March 2023 gives 15.8 points a year; the last twelve months added about 20.",

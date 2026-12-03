@@ -10,6 +10,11 @@
     { "name": "Compute", "legendText": "Compute: training, research, internal usage", "color": "orange", "values": [1.77, 2.63, 5.08, 7.88, 13.13, 29.72] },
     { "name": "Non-compute", "legendText": "Non-compute: pay, stock, data, overhead", "color": "aqua", "values": [0.51, 1.07, 1.90, 3.10, 6.35, 8.27] }
   ],
+  "quotes": [
+    {"text": "Compute and infrastructure expenses primarily consist of costs attributable to operating our technology infrastructure, which supports the full range of workloads for our models, including research, model development, serving customers, and internal usage of Claude.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "MD&A, Components of Results of Operations"},
+    {"text": "We deploy this committed compute as a single, shared resource across all workloads, and thus plan, incur, and assess it on a total basis rather than by individual workload.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "MD&A, Components of Results of Operations"},
+    {"text": "Sales and marketing expenses primarily consist of channel partner costs, marketing and advertising, personnel-related costs, compute and infrastructure costs associated with providing free access to the Company's intelligence service, and allocated overhead costs.", "source": "Anthropic, Form S-1/A (amendment 2)", "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm", "where": "Note 8, footnote 3"}
+  ],
   "notes": [
     "R&D compute is derived as total compute and infrastructure expense minus cost of revenue. It is an upper bound because cost of revenue is not all compute and because free-tier compute is booked in sales and marketing. For H1 2026 the range is about $5.9B to $6.6B for the half.",
     "The filing does not split R&D compute between training runs, research experiments and internal use of Claude; it describes compute as a single shared resource.",

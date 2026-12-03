@@ -14,6 +14,13 @@
     { "name": "Technical staff", "value": 3.10, "color": "gray", "note": "Imas and Garicano, about 630 to about 1,960" },
     { "name": "AECI pace", "value": 1.91, "color": "gray", "note": "Imas and Garicano's calculation from METR's AECI trend, +15 to +29 points a year" }
   ],
+  "quotes": [
+    {"text": "Because the periods in the capability trend (February 2024 to early October 2025, and early October 2025 to late September 2026) differ in length, we express expenditure at an annual rate. It increases from approximately $3.55 billion to $22.00 billion, or 6.19 times.", "source": "Imas and Garicano", "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"},
+    {"text": "To compare the rate of increase in labor we use employee-years. The number of technical employees increases from about 630 to 1,960.", "source": "Imas and Garicano", "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"},
+    {"text": "Hence AI capabilities improved 1.91 times faster after October 2025, but R&D spending grew 6.19 times and the technical workforce 3.10 times. So measured capability gains per dollar fell by approximately 69%, and measured gains per technical employee-year decreased by 38%. These figures are accounting; nothing causal can be inferred.", "source": "Imas and Garicano", "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"},
+    {"text": "We are confident that the acceleration was not due to an acceleration in the scaling of training compute.", "source": "METR, Independent assessment of AI R&D acceleration at Anthropic", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"},
+    {"text": "We guess that a majority (perhaps ≈80%) of the current (October 2026) acceleration is due to AI.", "source": "METR, Independent assessment of AI R&D acceleration at Anthropic", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"}
+  ],
   "notes": [
     "The windows differ in length (about 20 months and 12 months), so a ratio of average spending levels mostly reflects how far apart the windows are at the prevailing growth rate.",
     "Compute and non-compute grew by about the same factor, so the composition of R&D does not explain the ratio.",
