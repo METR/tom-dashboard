@@ -19,7 +19,7 @@ Opening `index.html` straight from disk will not work, because browsers block `f
 |---|---|
 | `index.html`, `assets/style.css`, `assets/app.js` | Page shell, styles, renderer |
 | `assets/vendor/chart.umd.js` | Chart.js 4.4.9 (MIT) |
-| `data/dashboard.json` | Title, tabs, the growth-rate table, and which charts go on which tab |
+| `data/dashboard.json` | Title, tabs, and which charts go on which tab |
 | `data/charts/<id>.json` | One chart: its series, axes, caveats and sources |
 | `scripts/check.py` | Checks that every chart file is well formed |
 
@@ -39,11 +39,13 @@ Add an entry to `tabs` in `data/dashboard.json`:
 { "id": "compute", "title": "Compute", "columns": 2, "panels": ["chart-a", "chart-b"] }
 ```
 
-Optional keys: `ledger` (rows for a rate table, as on Overview) and `"kind": "sources"`.
+Optional key: `"kind": "sources"`.
 
 ## Chart file formats
 
 Every chart has `title`, `subtitle`, `kind`, `alt` (a one-sentence description for screen readers), `notes` (caveats), `sources` (`label`, optional `url`) and, where possible, `quotes`: verbatim passages from the sources, as `{ "text": "...", "source": "label", "url": "...", "where": "optional section" }`. Copy quotes exactly; never paraphrase inside one.
+
+Optional `rate` (for example `"+16.5 pts/yr"`) is shown in brackets after the title; the first note should say how it was calculated and over what window.
 
 Only the title, legend and chart are visible by default. The subtitle, quotes, data table, caveats and sources sit in the collapsed "Data and sources" section below the chart. Keep titles plainly descriptive (what is measured, for whom), not interpretive.
 

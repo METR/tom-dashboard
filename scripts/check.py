@@ -104,14 +104,9 @@ def main():
         if tab.get("id") in seen_tabs:
             bad("dashboard.json", f"duplicate tab id {tab.get('id')!r}")
         seen_tabs.add(tab.get("id"))
-        on_tab = set()
         for entry in tab.get("panels", []):
             chart_id = entry if isinstance(entry, str) else entry.get("chart")
             used.add(chart_id)
-            on_tab.add(chart_id)
-        for row in tab.get("ledger", []):
-            if row.get("chart") and row["chart"] not in on_tab:
-                bad("dashboard.json", f"ledger row '{row.get('measure')}' links to a chart that is not on tab '{tab.get('id')}'")
 
     for chart_id in sorted(used):
         path = ROOT / "data" / "charts" / f"{chart_id}.json"

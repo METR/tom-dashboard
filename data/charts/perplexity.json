@@ -1,5 +1,6 @@
 {
   "title": "Pretraining loss on OpenAI's code evaluation set",
+  "rate": "−0.16/yr",
   "subtitle": "Base-model log-perplexity on a fixed snapshot of OpenAI's internal codebase. Lower is better. Microsoft's models were evaluated on the same set, with the same tokenizer, with OpenAI's permission.",
   "kind": "time",
   "alt": "Base-model log-perplexity falling from 0.986 for GPT-3.5 in 2022 to 0.761 for GPT-6.2 Astra in November 2026 and 0.732 for an unreleased OpenAI model, with most of the decline in 2026. Microsoft's MAI-1 Base scores 0.878 and its unreleased MAI-2 Base 0.819.",
@@ -59,6 +60,7 @@
     { "text": "OpenAI recently published the base-model log-perplexity of 13 models it has trained since GPT-3.5, measured on a fixed held-out dataset sourced from its own codebase. It shows an acceleration in pretraining loss: since early 2026, loss on this dataset has been falling several times faster than from 2022 through 2025 (roughly 4 to 10 times, depending on how the trend is fit).", "source": "METR, Interpreting a recent acceleration in pretraining loss (24 November 2026)", "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/" }
   ],
   "notes": [
+    "Growth rate in the title: -0.16/yr over Feb 2026 to Nov 2026. Log-perplexity. About -0.02/yr from 2022 to 2025.",
     "OpenAI values are from the data behind OpenAI's chart, which places each model by month of release or evaluation; points are plotted mid-month. Where OpenAI's chart groups models (\"GPT-4o / o1\"), they share a base model.",
     "MAI-2 Base's value is stated in Suleyman's post; MAI-1 Base's value is printed on the chart attached to it. Both dates are read off that chart's horizontal position, so they are accurate to about a month. Microsoft has not published these numbers elsewhere, and no one outside OpenAI and Microsoft can rerun the evaluation.",
     "Log-perplexity is per token, so it is comparable only between models with the same tokenizer on the same text. Microsoft says MAI uses OpenAI's tokenizer; its own October 2026 report used bits per byte on different datasets, which are not comparable with this chart.",

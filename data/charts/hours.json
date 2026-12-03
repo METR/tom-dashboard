@@ -1,5 +1,6 @@
 {
   "title": "Hours spent on generative AI apps and websites",
+  "rate": "2.1x/yr",
   "subtitle": "Billion hours per year, annualized, log scale. Sensor Tower estimates.",
   "kind": "time",
   "alt": "Annualized hours spent in generative AI mobile apps rising from about 5 billion in 2023 to about 72 billion in the first half of 2026 on a log scale, with website hours at about 65 and 92 billion in the first quarters of 2025 and 2026.",
@@ -36,6 +37,7 @@
     {"text": "Web Engagement Scales: Gen AI websites generated 67B+ visits and ~23B hours in Q1 2026, up 28% and 41% YoY respectively.", "source": "Sensor Tower, State of AI 2026 press release", "url": "https://sensortower.com/press/sensor-tower-state-of-ai-2026-report-global-time-spent-on-generative-ai-apps-projected-to-more-than-double-year-over-year"}
   ],
   "notes": [
+    "Growth rate in the title: 2.1x/yr over H1 2025 to H1 2026. Sensor Tower hours. 3.6x between 2024 and 2025.",
     "These are consumer app and website hours. No estimate here covers API or agent use, so this is not total usage.",
     "Sensor Tower restated its history when it changed its app taxonomy: 2024 was first reported as 7.7B hours and later implied to be about 13B. The 2023 and 2024 points use the later vintage.",
     "The website figure comes through an aggregator citing Sensor Tower's June 2026 report.",

@@ -1,5 +1,6 @@
 {
   "title": "Epoch Capabilities Index of record-setting models",
+  "rate": "+16.5 pts/yr",
   "subtitle": "Epoch Capabilities Index: each model that set a new record at release.",
   "kind": "time",
   "alt": "Frontier Epoch Capabilities Index from 121.6 for GPT-4 in March 2023 to 173.2 for Claude Fable 5.2 in November 2026, rising about 16.5 points a year since September 2024.",
@@ -59,6 +60,7 @@
     {"text": "The scale of ECI scores is arbitrary. To put values in a convenient range, we have scaled the raw scores so that Claude 3.5 Sonnet = 130 and GPT-5 = 150.", "source": "Epoch AI, Epoch Capabilities Index", "url": "https://epoch.ai/eci"}
   ],
   "notes": [
+    "Growth rate in the title: +16.5 points/yr over Sep 2024 to Nov 2026. Least-squares fit through record-high models. Epoch's own published fits are 14 to 15.",
     "Scores are from Epoch's score file as downloaded on 2 December 2026. Epoch refits the index, so values shift between versions: GPT-4 is 121.6 here and was 126.2 on Epoch's September 2026 trend page.",
     "The trend is an ordinary least-squares fit through the record-high models from September 2024 onward. Fitting from March 2023 gives 15.8 points a year; the last twelve months added about 20.",
     "Epoch's own published slopes are lower: 14 points a year for the reasoning frontier (September 2026 page) and about 15 after an April 2024 breakpoint (December 2025 analysis)."

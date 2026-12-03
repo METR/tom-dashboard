@@ -1,5 +1,6 @@
 {
   "title": "ChatGPT weekly active users",
+  "rate": "1.5x/yr",
   "subtitle": "Company-reported milestones, billions, log scale.",
   "kind": "time",
   "alt": "ChatGPT weekly active users rising from 100 million in November 2023 to 1.2 billion in October 2026 on a log scale.",
@@ -31,6 +32,7 @@
     {"text": "GPT‑6 brings our latest advances in intelligence to the more than 1.2 billion people who use ChatGPT every week.", "source": "OpenAI, GPT-6 and Intelligent UI for everyone (7 October 2026)", "url": "https://openai.com/index/gpt-6-for-everyone/"}
   ],
   "notes": [
+    "Growth rate in the title: 1.5x/yr over Oct 2025 to Oct 2026. Company-reported milestones. About 2.7x from Dec 2024 to Oct 2025.",
     "Each point is a threshold OpenAI announced (\"more than 800 million\"), not a measurement at that date, so growth between points is approximate.",
     "The 400M, 500M, 800M, 900M, 1B and 1.2B points were checked against OpenAI's own posts; the 100M, 200M, 300M and 700M points were not re-checked for this version.",
     "Users are not hours: time per user also changed over this period."

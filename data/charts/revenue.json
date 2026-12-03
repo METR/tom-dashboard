@@ -1,5 +1,6 @@
 {
   "title": "Annualized revenue of OpenAI and Anthropic",
+  "rate": "4.6x/yr",
   "subtitle": "Annualized run rate, $B, log scale.",
   "kind": "time",
   "alt": "OpenAI plus Anthropic annualized revenue rising from 2.1 billion dollars in January 2024 to about 137 billion in October 2026 on a log scale, about 4.6 times a year, with each lab and Menlo's enterprise spending estimates shown separately.",
@@ -82,6 +83,7 @@
     {"text": "Enterprise AI deployment spend scaled to $177B by September 2026, up from $33B last year.", "source": "Menlo Ventures, 2026: The State of Enterprise AI (3 November 2026)", "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf"}
   ],
   "notes": [
+    "Growth rate in the title: 4.6x/yr over Jan 2024 to Oct 2026. Log-linear fit to OpenAI + Anthropic run rate. By year: 3.1x in 2024, 4.6x in 2025.",
     "Run rate is a recent month or four weeks scaled to a year, not revenue already booked. Booked calendar-year revenue for the two labs is about $4.1B (2024), about $18B (2025) and about $91B (2026, part forecast), which gives the same growth factors.",
     "The two labs account differently: Anthropic books sales through cloud platforms gross, OpenAI books only its share. This affects levels and the combined total more than each lab's growth.",
     "Lab-only revenue overstates growth of the whole market because the labs gained share. Google's model revenue is not included.",

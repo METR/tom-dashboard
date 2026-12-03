@@ -1,5 +1,6 @@
 {
   "title": "Self-reported productivity uplift of Anthropic staff",
+  "rate": "3.9x/yr",
   "subtitle": "Average self-reported speedup from the latest model, in staff surveys and Slack polls. Log scale.",
   "kind": "time",
   "alt": "Anthropic staff self-reported productivity uplift rising from about 1.2 times for Claude 3.7 Sonnet in February 2025 to about 12 times for an internal model in late September 2026, on a log scale, with METR's exponential fit of 3.9 times a year and its superexponential fit.",
@@ -156,6 +157,7 @@
     {"text": "Note that individual uplift/speedup estimates do not correspond to acceleration rates.", "source": "METR, Independent assessment of AI R&D acceleration at Anthropic", "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"}
   ],
   "notes": [
+    "Growth rate in the title: 3.9x/yr over Feb 2025 to Sep 2026. METR's exponential fit to staff survey and poll averages, about 1.2x to about 12x.",
     "All points are read off METR's published figures by pixel position, so values are accurate to roughly 2% and dates to about a week. METR's text states only about 1.2x for Claude 3.7 Sonnet and about 12x for the most capable internal model in October 2026.",
     "The method changes along the series: two targeted surveys asking about hours saved, two asking about percentage increase, then broad Slack polls. The gray diamond is METR's adjustment of one targeted-survey answer to the broad-poll scale.",
     "METR calls this very loose evidence: respondents are likely an unrepresentative subset of staff, answers reflect low-effort consideration, and self-reports can overstate real productivity gains. Uplift levels do not translate directly into rates of research acceleration.",

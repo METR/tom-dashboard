@@ -1,5 +1,6 @@
 {
   "title": "Anthropic R&D expense and cost of revenue, annualized",
+  "rate": "5.4x/yr",
   "subtitle": "Each reported period scaled to a yearly rate, $B, log scale.",
   "kind": "time",
   "alt": "Anthropic annualized R&D expense rising from about 0.4 billion dollars in 2023 to 38 billion in the third quarter of 2026 on a log scale, with Imas and Garicano's two window averages of 3.55 and 22 billion and cost of revenue for comparison.",
@@ -64,6 +65,7 @@
     {"text": "The numbers are $3.594 billion in January–September 2025 and $19.240 billion in January–September 2026. That is a 5.35-fold increase.", "source": "Imas and Garicano, Are we approaching an intelligence explosion?", "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"}
   ],
   "notes": [
+    "Growth rate in the title: 5.4x/yr over Jan-Sep 2025 to Jan-Sep 2026. S-1/A operating expenses by function.",
     "Imas and Garicano's inputs ($3.594B for January to September 2025, $19.240B for January to September 2026) match the R&D line in the amended S-1. Rebuilding their two windows from the quarterly figures gives a ratio of about 6.3x against their 6.19x.",
     "R&D grew 5.4x in 2024, 2.8x in 2025 and 5.35x in the first nine months of 2026. Steady 4x-a-year growth alone would give 5.4x between their two windows, so the ratio is not evidence that inputs stepped up around October 2025.",
     "The filing defines R&D as mainly compute for model development, research and internal usage workloads, plus personnel, software and overhead. Internal use of Claude is therefore inside the line, so it cannot separate money from AI as a cause.",

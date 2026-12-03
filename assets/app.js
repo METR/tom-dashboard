@@ -1,7 +1,7 @@
 /* Dashboard renderer.
  *
- * Everything on the page is driven by data/dashboard.json (tabs, the rate
- * ledger, which charts go where) and one JSON file per chart in data/charts/.
+ * Everything on the page is driven by data/dashboard.json (tabs and which
+ * charts go where) and one JSON file per chart in data/charts/.
  * To add a chart: write data/charts/<id>.json, then list <id> in a tab.
  * See README.md for the chart file format.
  */
@@ -382,6 +382,9 @@
     return ul;
   }
 
+  /* Chart title with its recent growth rate, e.g. "Frontier ECI (+16.5 pts/yr)". */
+  function titleOf(spec) { return spec.rate ? spec.title + ' (' + spec.rate + ')' : spec.title; }
+
   /* Verbatim passages from the sources, each with its citation. */
   function quotesList(items) {
     var ul = h('ul', { class: 'quotes' });
@@ -461,28 +464,10 @@
     if (base.sources && base.sources.length) { more.appendChild(h('h3', { text: 'Sources' })); more.appendChild(sourcesList(base.sources)); }
 
     var section = h('section', { class: 'panel', id: 'chart-' + base.id },
-      h('h2', { text: base.title }),
+      h('h2', { text: titleOf(base) }),
       options, legendSlot, wrap, more);
     draw();
     return section;
-  }
-
-  function ledger(rows) {
-    var table = h('table', { class: 'ledger' }, h('caption', { text: 'How fast each measure is moving' }));
-    table.appendChild(h('thead', null, h('tr', null,
-      h('th', { scope: 'col', text: 'Measure' }), h('th', { scope: 'col', text: 'Rate' }),
-      h('th', { scope: 'col', text: 'Window' }))));
-    var body = h('tbody');
-    rows.forEach(function (r) {
-      body.appendChild(h('tr', null,
-        h('th', { scope: 'row' }, r.chart ? h('a', { href: '#chart-' + r.chart, 'data-jump': r.chart, text: r.measure }) : r.measure),
-        h('td', { class: 'rate', text: r.rate }), h('td', { text: r.window })));
-    });
-    table.appendChild(body);
-    var basis = h('ul');
-    rows.forEach(function (r) { if (r.basis) basis.appendChild(h('li', null, h('strong', { text: r.measure + '. ' }), r.basis)); });
-    return h('div', { class: 'ledger-wrap' }, table,
-      h('details', { class: 'more' }, h('summary', { text: 'How each rate was calculated' }), basis));
   }
 
   function sourcesTab() {
@@ -494,7 +479,7 @@
         var spec = state.charts[id];
         if (!spec || seen[id]) return;
         seen[id] = true;
-        var item = h('li', null, h('h2', { text: spec.title }));
+        var item = h('li', null, h('h2', { text: titleOf(spec) }));
         if (spec.quotes && spec.quotes.length) { item.appendChild(h('h3', { text: 'What the sources say' })); item.appendChild(quotesList(spec.quotes)); }
         if (spec.sources && spec.sources.length) { item.appendChild(h('h3', { text: 'Sources' })); item.appendChild(sourcesList(spec.sources)); }
         if (spec.notes && spec.notes.length) { item.appendChild(h('h3', { text: 'Caveats' })); item.appendChild(notesList(spec.notes)); }
@@ -515,7 +500,6 @@
     Chart.defaults.font.size = 11;
     Chart.defaults.color = c.text2;
 
-    if (tab.ledger) main.appendChild(ledger(tab.ledger));
     if (tab.kind === 'sources') {
       main.appendChild(sourcesTab());
     } else {
