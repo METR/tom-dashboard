@@ -38,7 +38,8 @@
           "t": "2025-10-07",
           "y": 3.55
         }
-      ]
+      ],
+      "group": "ig"
     },
     {
       "name": "Imas & Garicano window 2 average",
@@ -55,7 +56,8 @@
           "t": "2026-09-25",
           "y": 22.0
         }
-      ]
+      ],
+      "group": "ig"
     },
     {
       "name": "Cost of revenue",
@@ -207,6 +209,12 @@
     {
       "label": "Imas and Garicano, Are we approaching an intelligence explosion?",
       "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"
+    }
+  ],
+  "toggles": [
+    {
+      "id": "ig",
+      "label": "Show Imas & Garicano window averages"
     }
   ]
 }

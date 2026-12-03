@@ -13,13 +13,7 @@
         "revenue",
         "ai-topline",
         "valuations",
-        {
-          "chart": "rd-run-rate",
-          "omit": [
-            "Imas & Garicano window 1 average",
-            "Imas & Garicano window 2 average"
-          ]
-        },
+        "rd-run-rate",
         "ramp",
         "google-tokens"
       ],
@@ -91,18 +85,28 @@
         "ai-topline",
         "capex",
         "valuations",
-        "ant-pnl",
         {
           "chart": "revenue",
           "x": {
             "min": 2023,
             "max": 2027.2
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "title": "Anthropic",
+      "columns": 3,
+      "panels": [
+        "ant-pnl",
+        "ant-cashflow",
         "rd-run-rate",
         "rd-composition",
         "personnel",
-        "ig-growth"
+        "ig-growth",
+        "aeci",
+        "uplift"
       ]
     },
     {

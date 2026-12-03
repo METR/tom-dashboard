@@ -1,0 +1,81 @@
+{
+  "title": "Anthropic cash flows",
+  "subtitle": "Net cash from operating, investing and financing activities, $B, for each period the filing reports.",
+  "kind": "bars",
+  "alt": "Anthropic net cash flows by period. Operating: minus 1.6 billion dollars in 2023, minus 5.7 in 2024, minus 2.6 in 2025, and plus 6.6 in the first nine months of 2026. Investing: near zero until minus 3.1 in 2025 and minus 36.5 in the first nine months of 2026. Financing: 2.3, 7.2, 20.0 and then 110.7 billion.",
+  "categories": [
+    "2023",
+    "2024",
+    "2025",
+    "9M 2025",
+    "9M 2026"
+  ],
+  "y": {
+    "prefix": "$",
+    "suffix": "B"
+  },
+  "series": [
+    {
+      "name": "Operating",
+      "color": "blue",
+      "values": [
+        -1.627,
+        -5.692,
+        -2.637,
+        -2.024,
+        6.569
+      ]
+    },
+    {
+      "name": "Investing",
+      "color": "orange",
+      "values": [
+        -0.002,
+        -0.022,
+        -3.077,
+        -2.007,
+        -36.546
+      ]
+    },
+    {
+      "name": "Financing",
+      "color": "aqua",
+      "values": [
+        2.32,
+        7.248,
+        19.96,
+        18.508,
+        110.735
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "point": "Operations began generating cash in 2026 after burning it every year before.",
+      "text": "Net cash provided by operating activities was $6.6 billion for the nine months ended September 30, 2026",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Liquidity and capital resources"
+    },
+    {
+      "point": "Most of the investing outflow is money raised being parked in short-term securities, not spending on equipment.",
+      "text": "which primarily reflects the increased purchases of short-term investments, including commercial paper, U.S. Treasury and agency securities and corporate debt securities, in addition to prepayments for leased assets and equipment, and higher capital expenditures related to servers, networking, and infrastructure equipment",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Liquidity and capital resources"
+    }
+  ],
+  "notes": [
+    "The filing reports cash flows only for full years and for the first nine months of 2025 and 2026, so there is no quarterly series. The two nine-month bars are not comparable in length with the full-year bars.",
+    "Investing, nine months to September 2026 (−$36.5B): purchases of short-term investments −$40.3B, sales and maturities +$6.9B, prepayments for leased assets and equipment −$2.0B, purchases of property and equipment −$0.9B. Anthropic rents most of its compute, so that cost shows up in operating cash flow and in future commitments, not here.",
+    "Financing, nine months to September 2026 (+$110.7B): almost all from issuing preferred stock ($110.4B). Earlier years also include convertible notes ($6.1B in 2024, $3.5B in 2025).",
+    "Operating cash flow was positive in 2026 while the income statement showed an operating loss, mainly because stock-based compensation and other non-cash items are added back and because customers and suppliers are paid on different timing.",
+    "These figures predate the November 2026 public offering."
+  ],
+  "sources": [
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2): consolidated statements of cash flows",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    }
+  ]
+}
