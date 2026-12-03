@@ -1,73 +1,1634 @@
 {
-  "title": "Frontier ECI",
-  "rate": "+16.5 pts/yr",
-  "subtitle": "Epoch Capabilities Index: each model that set a new record at release.",
+  "title": "ECI, all models",
+  "rate": "+16.4 pts/yr",
+  "subtitle": "Epoch Capabilities Index for every model in Epoch's file, coloured by developer. The step line joins models that set a new record at release. The scale is fixed by two anchor models: Claude 3.5 Sonnet = 130 and GPT-5 = 150.",
   "kind": "time",
-  "alt": "Frontier Epoch Capabilities Index from 121.6 for GPT-4 in March 2023 to 173.2 for Claude Fable 5.2 in November 2026, rising about 16.5 points a year since September 2024.",
-  "x": { "min": 2022.5, "max": 2027.1 },
-  "y": { "min": 120, "max": 180, "step": 20, "decimals": 1 },
+  "alt": "Epoch Capabilities Index for 264 models from 2023 to 2026, coloured by lab. The record high rose from 101.9 to 172.9 (Claude Fable 5.2), about 16.4 points a year since September 2024.",
+  "x": {
+    "min": 2023,
+    "max": 2027.2
+  },
+  "y": {
+    "min": 100,
+    "max": 180,
+    "step": 20,
+    "decimals": 1
+  },
   "series": [
     {
-      "name": "Trend: +16.5 points/yr since Sep 2024",
+      "name": "Trend: +16.4 points/yr since Sep 2024",
       "role": "trend",
       "points": [
-        { "t": "2024-09-12", "y": 135.58 },
-        { "t": "2026-12-02", "y": 172.21 }
+        {
+          "t": "2024-09-12",
+          "y": 135.6
+        },
+        {
+          "t": "2026-11-09",
+          "y": 170.95
+        }
       ]
     },
     {
-      "name": "Frontier ECI",
-      "legendText": "Record-high ECI at release",
+      "name": "Record high",
+      "legendText": "Record high at release",
       "role": "primary",
-      "color": "blue",
+      "color": "ink",
       "line": "step",
+      "marker": "none",
       "width": 1.5,
+      "tooltip": false,
       "labels": [
-        { "i": 0, "text": "GPT-4", "align": "left", "dx": -4, "dy": -11 },
-        { "i": 7, "text": "o1" },
-        { "i": 11, "text": "GPT-5" },
-        { "i": 21, "text": "Fable 5.2" }
+        {
+          "i": 1,
+          "text": "GPT-4",
+          "align": "left",
+          "dx": -4,
+          "dy": -11
+        },
+        {
+          "i": 8,
+          "text": "o1"
+        },
+        {
+          "i": 22,
+          "text": "Fable 5.2"
+        }
       ],
       "points": [
-        { "t": "2023-03-14", "y": 121.59, "label": "GPT-4" },
-        { "t": "2024-01-25", "y": 124.74, "label": "GPT-4 Turbo" },
-        { "t": "2024-02-29", "y": 125.58, "label": "Claude 3 Opus" },
-        { "t": "2024-04-09", "y": 125.83, "label": "GPT-4 Turbo (Apr 2024)" },
-        { "t": "2024-05-13", "y": 128.14, "label": "GPT-4o" },
-        { "t": "2024-06-20", "y": 130.00, "label": "Claude 3.5 Sonnet" },
-        { "t": "2024-09-12", "y": 135.27, "label": "o1-mini" },
-        { "t": "2024-12-17", "y": 141.18, "label": "o1" },
-        { "t": "2025-03-31", "y": 143.97, "label": "Gemini 2.5 Pro" },
-        { "t": "2025-04-16", "y": 147.06, "label": "o3" },
-        { "t": "2025-06-10", "y": 147.46, "label": "o3-pro" },
-        { "t": "2025-08-07", "y": 150.00, "label": "GPT-5" },
-        { "t": "2025-10-07", "y": 151.29, "label": "GPT-5 Pro" },
-        { "t": "2025-11-18", "y": 153.03, "label": "Gemini 3 Pro" },
-        { "t": "2025-12-11", "y": 157.36, "label": "GPT-5.2 Pro" },
-        { "t": "2026-03-05", "y": 160.30, "label": "GPT-5.4 Pro" },
-        { "t": "2026-04-23", "y": 162.78, "label": "GPT-5.5 Pro" },
-        { "t": "2026-06-09", "y": 164.12, "label": "Claude Fable 5" },
-        { "t": "2026-07-24", "y": 164.63, "label": "Claude Opus 5" },
-        { "t": "2026-09-01", "y": 166.94, "label": "Claude Fable 5.1" },
-        { "t": "2026-09-03", "y": 169.09, "label": "GPT-6 Astra" },
-        { "t": "2026-11-09", "y": 173.16, "label": "Claude Fable 5.2" }
+        {
+          "t": "2023-02-24",
+          "y": 101.9,
+          "label": "LLaMA-65B"
+        },
+        {
+          "t": "2023-03-14",
+          "y": 121.63,
+          "label": "GPT-4 (Mar 2023)"
+        },
+        {
+          "t": "2024-01-25",
+          "y": 124.8,
+          "label": "GPT-4 Turbo (Nov 2023)"
+        },
+        {
+          "t": "2024-02-29",
+          "y": 125.6,
+          "label": "Claude 3 Opus"
+        },
+        {
+          "t": "2024-04-09",
+          "y": 125.91,
+          "label": "GPT-4 Turbo (Apr 2024)"
+        },
+        {
+          "t": "2024-05-13",
+          "y": 128.11,
+          "label": "GPT-4o (May 2024)"
+        },
+        {
+          "t": "2024-06-20",
+          "y": 130.0,
+          "label": "Claude 3.5 Sonnet"
+        },
+        {
+          "t": "2024-09-12",
+          "y": 135.27,
+          "label": "o1-mini"
+        },
+        {
+          "t": "2024-12-17",
+          "y": 141.17,
+          "label": "o1"
+        },
+        {
+          "t": "2025-03-31",
+          "y": 143.95,
+          "label": "Gemini 2.5 Pro (Mar 2025)"
+        },
+        {
+          "t": "2025-04-16",
+          "y": 147.03,
+          "label": "o3"
+        },
+        {
+          "t": "2025-06-10",
+          "y": 147.43,
+          "label": "o3-pro"
+        },
+        {
+          "t": "2025-08-07",
+          "y": 150.0,
+          "label": "GPT-5"
+        },
+        {
+          "t": "2025-10-07",
+          "y": 151.33,
+          "label": "GPT-5 Pro"
+        },
+        {
+          "t": "2025-11-18",
+          "y": 152.99,
+          "label": "Gemini 3 Pro"
+        },
+        {
+          "t": "2025-12-11",
+          "y": 157.33,
+          "label": "GPT-5.2 Pro"
+        },
+        {
+          "t": "2026-03-05",
+          "y": 160.19,
+          "label": "GPT-5.4 Pro"
+        },
+        {
+          "t": "2026-04-23",
+          "y": 162.69,
+          "label": "GPT-5.5 Pro"
+        },
+        {
+          "t": "2026-06-09",
+          "y": 163.93,
+          "label": "Claude Fable 5"
+        },
+        {
+          "t": "2026-07-24",
+          "y": 164.41,
+          "label": "Claude Opus 5"
+        },
+        {
+          "t": "2026-09-01",
+          "y": 166.71,
+          "label": "Claude Fable 5.1"
+        },
+        {
+          "t": "2026-09-03",
+          "y": 168.87,
+          "label": "GPT-6 Astra"
+        },
+        {
+          "t": "2026-11-09",
+          "y": 172.87,
+          "label": "Claude Fable 5.2"
+        }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "color": "blue",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.6,
+      "points": [
+        {
+          "t": "2023-03-14",
+          "y": 121.63,
+          "label": "GPT-4 (Mar 2023)"
+        },
+        {
+          "t": "2023-06-13",
+          "y": 119.92,
+          "label": "GPT-4 (Jun 2023)"
+        },
+        {
+          "t": "2023-06-13",
+          "y": 106.19,
+          "label": "GPT-3.5 Turbo (Jun 2023)"
+        },
+        {
+          "t": "2023-11-06",
+          "y": 112.73,
+          "label": "GPT-3.5 Turbo (Nov 2023)"
+        },
+        {
+          "t": "2024-01-25",
+          "y": 124.8,
+          "label": "GPT-4 Turbo (Nov 2023)"
+        },
+        {
+          "t": "2024-01-25",
+          "y": 112.97,
+          "label": "GPT-3.5 Turbo (Jan 2024)"
+        },
+        {
+          "t": "2024-04-09",
+          "y": 125.91,
+          "label": "GPT-4 Turbo (Apr 2024)"
+        },
+        {
+          "t": "2024-05-13",
+          "y": 128.11,
+          "label": "GPT-4o (May 2024)"
+        },
+        {
+          "t": "2024-07-18",
+          "y": 123.89,
+          "label": "GPT-4o mini"
+        },
+        {
+          "t": "2024-08-06",
+          "y": 127.18,
+          "label": "GPT-4o (Aug 2024)"
+        },
+        {
+          "t": "2024-09-12",
+          "y": 135.27,
+          "label": "o1-mini"
+        },
+        {
+          "t": "2024-09-12",
+          "y": 133.55,
+          "label": "o1-preview"
+        },
+        {
+          "t": "2024-11-20",
+          "y": 128.75,
+          "label": "GPT-4o (Nov 2024)"
+        },
+        {
+          "t": "2024-12-17",
+          "y": 141.17,
+          "label": "o1"
+        },
+        {
+          "t": "2025-01-31",
+          "y": 140.69,
+          "label": "o3-mini"
+        },
+        {
+          "t": "2025-02-27",
+          "y": 136.4,
+          "label": "GPT-4.5"
+        },
+        {
+          "t": "2025-04-14",
+          "y": 136.11,
+          "label": "GPT-4.1"
+        },
+        {
+          "t": "2025-04-14",
+          "y": 134.26,
+          "label": "GPT-4.1 mini"
+        },
+        {
+          "t": "2025-04-14",
+          "y": 126.85,
+          "label": "GPT-4.1 nano"
+        },
+        {
+          "t": "2025-04-16",
+          "y": 147.03,
+          "label": "o3"
+        },
+        {
+          "t": "2025-04-16",
+          "y": 145.24,
+          "label": "o4-mini"
+        },
+        {
+          "t": "2025-06-10",
+          "y": 147.43,
+          "label": "o3-pro"
+        },
+        {
+          "t": "2025-08-05",
+          "y": 140.26,
+          "label": "gpt-oss-120b"
+        },
+        {
+          "t": "2025-08-05",
+          "y": 134.97,
+          "label": "gpt-oss-20b"
+        },
+        {
+          "t": "2025-08-07",
+          "y": 150.0,
+          "label": "GPT-5"
+        },
+        {
+          "t": "2025-08-07",
+          "y": 146.04,
+          "label": "GPT-5 mini"
+        },
+        {
+          "t": "2025-08-07",
+          "y": 139.17,
+          "label": "GPT-5 nano"
+        },
+        {
+          "t": "2025-10-07",
+          "y": 151.33,
+          "label": "GPT-5 Pro"
+        },
+        {
+          "t": "2025-11-13",
+          "y": 150.91,
+          "label": "GPT-5.1"
+        },
+        {
+          "t": "2025-12-11",
+          "y": 157.33,
+          "label": "GPT-5.2 Pro"
+        },
+        {
+          "t": "2025-12-11",
+          "y": 154.46,
+          "label": "GPT-5.2"
+        },
+        {
+          "t": "2026-03-05",
+          "y": 160.19,
+          "label": "GPT-5.4 Pro"
+        },
+        {
+          "t": "2026-03-05",
+          "y": 157.77,
+          "label": "GPT-5.4"
+        },
+        {
+          "t": "2026-03-17",
+          "y": 149.36,
+          "label": "GPT-5.4 Mini"
+        },
+        {
+          "t": "2026-03-17",
+          "y": 146.39,
+          "label": "GPT-5.4 Nano"
+        },
+        {
+          "t": "2026-04-23",
+          "y": 162.69,
+          "label": "GPT-5.5 Pro"
+        },
+        {
+          "t": "2026-04-23",
+          "y": 160.05,
+          "label": "GPT-5.5"
+        },
+        {
+          "t": "2026-07-09",
+          "y": 162.79,
+          "label": "GPT-5.6 Sol"
+        },
+        {
+          "t": "2026-07-09",
+          "y": 160.62,
+          "label": "GPT-5.6 Terra"
+        },
+        {
+          "t": "2026-07-09",
+          "y": 156.68,
+          "label": "GPT-5.6 Luna"
+        },
+        {
+          "t": "2026-09-03",
+          "y": 168.87,
+          "label": "GPT-6 Astra"
+        },
+        {
+          "t": "2026-09-22",
+          "y": 163.54,
+          "label": "GPT-6 Sol"
+        },
+        {
+          "t": "2026-09-22",
+          "y": 156.36,
+          "label": "GPT-6 Luna"
+        },
+        {
+          "t": "2026-09-29",
+          "y": 168.29,
+          "label": "GPT-6.1 Sol"
+        },
+        {
+          "t": "2026-10-26",
+          "y": 167.13,
+          "label": "GPT-6.1 Terra"
+        },
+        {
+          "t": "2026-11-17",
+          "y": 171.38,
+          "label": "GPT-6.2 Astra"
+        },
+        {
+          "t": "2026-11-17",
+          "y": 168.08,
+          "label": "GPT-6.2 Sol"
+        }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "color": "orange",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.6,
+      "points": [
+        {
+          "t": "2023-07-11",
+          "y": 117.32,
+          "label": "Claude 2"
+        },
+        {
+          "t": "2023-08-09",
+          "y": 114.22,
+          "label": "Claude Instant"
+        },
+        {
+          "t": "2024-02-29",
+          "y": 125.6,
+          "label": "Claude 3 Opus"
+        },
+        {
+          "t": "2024-02-29",
+          "y": 119.73,
+          "label": "Claude 3 Sonnet"
+        },
+        {
+          "t": "2024-03-07",
+          "y": 117.86,
+          "label": "Claude 3 Haiku"
+        },
+        {
+          "t": "2024-06-20",
+          "y": 130.0,
+          "label": "Claude 3.5 Sonnet"
+        },
+        {
+          "t": "2024-10-22",
+          "y": 133.28,
+          "label": "Claude 3.5 Sonnet (October 2024)"
+        },
+        {
+          "t": "2024-10-22",
+          "y": 124.79,
+          "label": "Claude 3.5 Haiku"
+        },
+        {
+          "t": "2025-02-24",
+          "y": 140.99,
+          "label": "Claude 3.7 Sonnet"
+        },
+        {
+          "t": "2025-05-22",
+          "y": 142.76,
+          "label": "Claude Opus 4"
+        },
+        {
+          "t": "2025-05-22",
+          "y": 141.82,
+          "label": "Claude Sonnet 4"
+        },
+        {
+          "t": "2025-08-05",
+          "y": 144.7,
+          "label": "Claude Opus 4.1"
+        },
+        {
+          "t": "2025-09-29",
+          "y": 147.53,
+          "label": "Claude Sonnet 4.5"
+        },
+        {
+          "t": "2025-10-15",
+          "y": 142.68,
+          "label": "Claude Haiku 4.5"
+        },
+        {
+          "t": "2025-11-24",
+          "y": 151.7,
+          "label": "Claude Opus 4.5"
+        },
+        {
+          "t": "2026-02-05",
+          "y": 156.21,
+          "label": "Claude Opus 4.6"
+        },
+        {
+          "t": "2026-02-17",
+          "y": 152.74,
+          "label": "Claude Sonnet 4.6"
+        },
+        {
+          "t": "2026-04-16",
+          "y": 157.34,
+          "label": "Claude Opus 4.7"
+        },
+        {
+          "t": "2026-05-28",
+          "y": 159.71,
+          "label": "Claude Opus 4.8"
+        },
+        {
+          "t": "2026-06-09",
+          "y": 163.93,
+          "label": "Claude Fable 5"
+        },
+        {
+          "t": "2026-06-30",
+          "y": 156.75,
+          "label": "Claude Sonnet 5"
+        },
+        {
+          "t": "2026-07-24",
+          "y": 164.41,
+          "label": "Claude Opus 5"
+        },
+        {
+          "t": "2026-09-01",
+          "y": 166.71,
+          "label": "Claude Fable 5.1"
+        },
+        {
+          "t": "2026-09-22",
+          "y": 168.27,
+          "label": "Claude Opus 5.5"
+        },
+        {
+          "t": "2026-09-28",
+          "y": 166.15,
+          "label": "Claude Sonnet 5.5"
+        },
+        {
+          "t": "2026-10-07",
+          "y": 160.08,
+          "label": "Claude Haiku 5.5"
+        },
+        {
+          "t": "2026-11-09",
+          "y": 172.87,
+          "label": "Claude Fable 5.2"
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "color": "aqua",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.6,
+      "points": [
+        {
+          "t": "2024-02-21",
+          "y": 103.5,
+          "label": "Gemma 7B"
+        },
+        {
+          "t": "2024-02-21",
+          "y": 76.6,
+          "label": "Gemma 2B"
+        },
+        {
+          "t": "2024-05-14",
+          "y": 125.46,
+          "label": "Gemini 1.5 Pro (May 2024)"
+        },
+        {
+          "t": "2024-05-23",
+          "y": 120.69,
+          "label": "Gemini 1.5 Flash (May 2024)"
+        },
+        {
+          "t": "2024-06-24",
+          "y": 118.73,
+          "label": "Gemma 2 27B"
+        },
+        {
+          "t": "2024-06-24",
+          "y": 112.51,
+          "label": "Gemma 2 9B"
+        },
+        {
+          "t": "2024-09-24",
+          "y": 130.48,
+          "label": "Gemini 1.5 Pro (Sept 2024)"
+        },
+        {
+          "t": "2024-09-24",
+          "y": 127.04,
+          "label": "Gemini 1.5 Flash (Sep 2024)"
+        },
+        {
+          "t": "2025-01-21",
+          "y": 133.68,
+          "label": "Gemini 2.0 Flash Thinking (Jan 2025)"
+        },
+        {
+          "t": "2025-02-05",
+          "y": 135.41,
+          "label": "Gemini 2.0 Pro"
+        },
+        {
+          "t": "2025-02-05",
+          "y": 134.02,
+          "label": "Gemini 2.0 Flash (Feb 2025)"
+        },
+        {
+          "t": "2025-03-12",
+          "y": 127.61,
+          "label": "Gemma 3 27B"
+        },
+        {
+          "t": "2025-03-31",
+          "y": 143.95,
+          "label": "Gemini 2.5 Pro (Mar 2025)"
+        },
+        {
+          "t": "2025-04-17",
+          "y": 140.7,
+          "label": "Gemini 2.5 Flash (Apr 2025)"
+        },
+        {
+          "t": "2025-05-06",
+          "y": 140.6,
+          "label": "Gemini 2.5 Pro (May 2025)"
+        },
+        {
+          "t": "2025-05-20",
+          "y": 141.51,
+          "label": "Gemini 2.5 Flash (May 2025)"
+        },
+        {
+          "t": "2025-06-05",
+          "y": 144.86,
+          "label": "Gemini 2.5 Pro (Jun 2025)"
+        },
+        {
+          "t": "2025-06-17",
+          "y": 140.78,
+          "label": "Gemini 2.5 Flash (Jun 2025)"
+        },
+        {
+          "t": "2025-06-17",
+          "y": 133.02,
+          "label": "Gemini 2.5 Flash-Lite (Jun 2025)"
+        },
+        {
+          "t": "2025-09-25",
+          "y": 141.89,
+          "label": "Gemini 2.5 Flash (Sep 2025)"
+        },
+        {
+          "t": "2025-11-18",
+          "y": 152.99,
+          "label": "Gemini 3 Pro"
+        },
+        {
+          "t": "2025-12-17",
+          "y": 152.31,
+          "label": "Gemini 3 Flash"
+        },
+        {
+          "t": "2026-02-19",
+          "y": 156.11,
+          "label": "Gemini 3.1 Pro"
+        },
+        {
+          "t": "2026-03-03",
+          "y": 145.01,
+          "label": "Gemini 3.1 Flash-Lite"
+        },
+        {
+          "t": "2026-04-02",
+          "y": 144.09,
+          "label": "Gemma 4 31B IT"
+        },
+        {
+          "t": "2026-04-02",
+          "y": 141.57,
+          "label": "Gemma 4 26B A4B"
+        },
+        {
+          "t": "2026-05-19",
+          "y": 155.32,
+          "label": "Gemini 3.5 Flash"
+        },
+        {
+          "t": "2026-07-21",
+          "y": 155.14,
+          "label": "Gemini 3.6 Flash"
+        },
+        {
+          "t": "2026-07-21",
+          "y": 145.58,
+          "label": "Gemini 3.5 Flash-Lite"
+        },
+        {
+          "t": "2026-08-13",
+          "y": 158.21,
+          "label": "Gemini 3.7 Flash"
+        },
+        {
+          "t": "2026-09-02",
+          "y": 158.6,
+          "label": "Gemini 3.8 Flash"
+        },
+        {
+          "t": "2026-10-13",
+          "y": 166.28,
+          "label": "Gemini 4 Argon"
+        },
+        {
+          "t": "2026-11-10",
+          "y": 168.89,
+          "label": "Gemini 4 Carbon"
+        },
+        {
+          "t": "2026-11-12",
+          "y": 166.29,
+          "label": "Gemini 4 Hydrogen"
+        },
+        {
+          "t": "2026-11-18",
+          "y": 171.58,
+          "label": "Gemini 4 Neon"
+        }
+      ]
+    },
+    {
+      "name": "xAI",
+      "color": "magenta",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.6,
+      "points": [
+        {
+          "t": "2024-12-12",
+          "y": 129.74,
+          "label": "Grok-2 (Dec 2024)"
+        },
+        {
+          "t": "2025-04-09",
+          "y": 137.52,
+          "label": "Grok 3"
+        },
+        {
+          "t": "2025-06-24",
+          "y": 139.89,
+          "label": "Grok-3 mini"
+        },
+        {
+          "t": "2025-07-09",
+          "y": 146.89,
+          "label": "Grok 4"
+        },
+        {
+          "t": "2025-09-19",
+          "y": 144.28,
+          "label": "Grok 4 Fast"
+        },
+        {
+          "t": "2026-02-17",
+          "y": 152.2,
+          "label": "Grok 4.20"
+        },
+        {
+          "t": "2026-04-17",
+          "y": 149.93,
+          "label": "Grok 4.3 Beta"
+        },
+        {
+          "t": "2026-07-08",
+          "y": 154.88,
+          "label": "Grok 4.5"
+        },
+        {
+          "t": "2026-08-12",
+          "y": 157.63,
+          "label": "Grok 4.6"
+        },
+        {
+          "t": "2026-09-21",
+          "y": 156.21,
+          "label": "Grok 4.7"
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "color": "violet",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.6,
+      "points": [
+        {
+          "t": "2023-02-24",
+          "y": 101.9,
+          "label": "LLaMA-65B"
+        },
+        {
+          "t": "2023-02-24",
+          "y": 97.02,
+          "label": "LLaMA-33B"
+        },
+        {
+          "t": "2023-02-24",
+          "y": 86.03,
+          "label": "LLaMA-13B"
+        },
+        {
+          "t": "2023-02-24",
+          "y": 78.15,
+          "label": "LLaMA-7B"
+        },
+        {
+          "t": "2023-07-18",
+          "y": 105.95,
+          "label": "Llama 2-70B"
+        },
+        {
+          "t": "2023-07-18",
+          "y": 96.92,
+          "label": "Llama 2-13B"
+        },
+        {
+          "t": "2023-07-18",
+          "y": 94.48,
+          "label": "Llama 2-34B"
+        },
+        {
+          "t": "2023-07-18",
+          "y": 83.93,
+          "label": "Llama 2-7B"
+        },
+        {
+          "t": "2024-04-18",
+          "y": 121.4,
+          "label": "Llama 3-70B"
+        },
+        {
+          "t": "2024-04-18",
+          "y": 109.27,
+          "label": "Llama 3-8B"
+        },
+        {
+          "t": "2024-07-23",
+          "y": 127.92,
+          "label": "Llama 3.1-405B"
+        },
+        {
+          "t": "2024-07-23",
+          "y": 124.72,
+          "label": "Llama 3.1-70B"
+        },
+        {
+          "t": "2024-07-23",
+          "y": 110.97,
+          "label": "Llama 3.1-8B"
+        },
+        {
+          "t": "2024-09-24",
+          "y": 122.95,
+          "label": "Llama 3.2 90B"
+        },
+        {
+          "t": "2024-12-06",
+          "y": 126.2,
+          "label": "Llama 3.3 70B"
+        },
+        {
+          "t": "2025-04-05",
+          "y": 127.71,
+          "label": "Llama 4 Scout"
+        },
+        {
+          "t": "2025-04-06",
+          "y": 132.2,
+          "label": "Llama 4 Maverick"
+        },
+        {
+          "t": "2026-04-08",
+          "y": 153.05,
+          "label": "Muse Spark"
+        },
+        {
+          "t": "2026-07-09",
+          "y": 154.8,
+          "label": "Muse Spark 1.1"
+        },
+        {
+          "t": "2026-08-05",
+          "y": 154.84,
+          "label": "Muse Spark 1.2"
+        },
+        {
+          "t": "2026-09-02",
+          "y": 158.05,
+          "label": "Muse Spark 1.3"
+        },
+        {
+          "t": "2026-10-12",
+          "y": 161.66,
+          "label": "Muse Wonder"
+        },
+        {
+          "t": "2026-10-15",
+          "y": 155.42,
+          "label": "Muse Spark Open"
+        },
+        {
+          "t": "2026-11-09",
+          "y": 158.14,
+          "label": "Muse Ember"
+        }
+      ]
+    },
+    {
+      "name": "Chinese labs",
+      "color": "yellow",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.6,
+      "points": [
+        {
+          "t": "2023-09-06",
+          "y": 92.38,
+          "label": "Baichuan2-13B"
+        },
+        {
+          "t": "2023-09-20",
+          "y": 84.29,
+          "label": "Baichuan 2-7B"
+        },
+        {
+          "t": "2023-09-24",
+          "y": 102.18,
+          "label": "Qwen-14B"
+        },
+        {
+          "t": "2023-09-28",
+          "y": 89.69,
+          "label": "Qwen-7B"
+        },
+        {
+          "t": "2023-11-02",
+          "y": 77.26,
+          "label": "DeepSeek Coder 33B"
+        },
+        {
+          "t": "2023-11-02",
+          "y": 68.56,
+          "label": "DeepSeek Coder 6.7B"
+        },
+        {
+          "t": "2023-11-22",
+          "y": 94.81,
+          "label": "Yi 6B"
+        },
+        {
+          "t": "2024-05-07",
+          "y": 120.8,
+          "label": "DeepSeek-V2 (MoE-236B, May 2024)"
+        },
+        {
+          "t": "2024-06-07",
+          "y": 122.41,
+          "label": "Qwen2-72B"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 118.73,
+          "label": "Qwen2.5-Coder-32B"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 107.74,
+          "label": "Qwen2.5-Coder (7B)"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 89.73,
+          "label": "Qwen2.5-Coder (1.5B)"
+        },
+        {
+          "t": "2024-09-19",
+          "y": 127.22,
+          "label": "Qwen2.5-72B"
+        },
+        {
+          "t": "2024-12-26",
+          "y": 131.64,
+          "label": "DeepSeek-V3"
+        },
+        {
+          "t": "2025-01-20",
+          "y": 138.57,
+          "label": "DeepSeek-R1"
+        },
+        {
+          "t": "2025-01-25",
+          "y": 131.16,
+          "label": "Qwen2.5-Max"
+        },
+        {
+          "t": "2025-03-05",
+          "y": 136.52,
+          "label": "QwQ-32B"
+        },
+        {
+          "t": "2025-03-24",
+          "y": 135.27,
+          "label": "DeepSeek-V3 (Mar 2025)"
+        },
+        {
+          "t": "2025-04-28",
+          "y": 138.38,
+          "label": "Qwen3-235B-A22B"
+        },
+        {
+          "t": "2025-04-28",
+          "y": 132.2,
+          "label": "Qwen3-8B"
+        },
+        {
+          "t": "2025-04-29",
+          "y": 136.87,
+          "label": "Qwen3-32B"
+        },
+        {
+          "t": "2025-04-29",
+          "y": 136.13,
+          "label": "Qwen3-14B"
+        },
+        {
+          "t": "2025-04-29",
+          "y": 134.26,
+          "label": "Qwen3-30B-A3B"
+        },
+        {
+          "t": "2025-05-28",
+          "y": 140.68,
+          "label": "DeepSeek-R1 (May 2025)"
+        },
+        {
+          "t": "2025-07-12",
+          "y": 141.2,
+          "label": "Kimi K2 (Jul 2025)"
+        },
+        {
+          "t": "2025-07-25",
+          "y": 143.27,
+          "label": "Qwen3-235B-A22B-Thinking (Jul 2025)"
+        },
+        {
+          "t": "2025-07-25",
+          "y": 137.96,
+          "label": "Qwen3-235B-A22B-Instruct (Jul 2025)"
+        },
+        {
+          "t": "2025-07-29",
+          "y": 134.89,
+          "label": "Qwen3-30B-A3B-Instruct (Jul 2025)"
+        },
+        {
+          "t": "2025-07-30",
+          "y": 138.37,
+          "label": "Qwen3-30B-A3B-Thinking (Jul 2025)"
+        },
+        {
+          "t": "2025-08-21",
+          "y": 140.83,
+          "label": "DeepSeek-V3.1"
+        },
+        {
+          "t": "2025-09-24",
+          "y": 142.47,
+          "label": "Qwen3-Max"
+        },
+        {
+          "t": "2025-09-29",
+          "y": 144.4,
+          "label": "DeepSeek-V3.2-Exp"
+        },
+        {
+          "t": "2025-11-06",
+          "y": 145.44,
+          "label": "Kimi K2 Thinking"
+        },
+        {
+          "t": "2025-12-01",
+          "y": 146.21,
+          "label": "DeepSeek-V3.2"
+        },
+        {
+          "t": "2025-12-18",
+          "y": 145.54,
+          "label": "Doubao Seed 1.8"
+        },
+        {
+          "t": "2025-12-22",
+          "y": 143.37,
+          "label": "GLM-4.7"
+        },
+        {
+          "t": "2026-01-27",
+          "y": 148.77,
+          "label": "Kimi K2.5"
+        },
+        {
+          "t": "2026-02-11",
+          "y": 146.45,
+          "label": "GLM-5"
+        },
+        {
+          "t": "2026-02-13",
+          "y": 147.88,
+          "label": "Qwen3.5 397B-A17B"
+        },
+        {
+          "t": "2026-02-16",
+          "y": 147.24,
+          "label": "Qwen 3.5 Plus (hosted 397B-A17B)"
+        },
+        {
+          "t": "2026-02-24",
+          "y": 143.99,
+          "label": "Qwen3.5-35B-A3B"
+        },
+        {
+          "t": "2026-02-24",
+          "y": 139.52,
+          "label": "Qwen3.5-9B"
+        },
+        {
+          "t": "2026-02-25",
+          "y": 143.87,
+          "label": "Qwen 3.5 Flash (hosted 35B-A3B)"
+        },
+        {
+          "t": "2026-03-31",
+          "y": 148.9,
+          "label": "Qwen 3.6 Plus"
+        },
+        {
+          "t": "2026-04-07",
+          "y": 150.63,
+          "label": "GLM-5.1"
+        },
+        {
+          "t": "2026-04-14",
+          "y": 144.11,
+          "label": "Qwen 3.6 35B-A3B"
+        },
+        {
+          "t": "2026-04-20",
+          "y": 151.72,
+          "label": "Kimi K2.6"
+        },
+        {
+          "t": "2026-04-20",
+          "y": 149.79,
+          "label": "Qwen 3.6 Max (Preview)"
+        },
+        {
+          "t": "2026-04-22",
+          "y": 146.77,
+          "label": "Qwen3.6 27B"
+        },
+        {
+          "t": "2026-04-24",
+          "y": 150.15,
+          "label": "DeepSeek-V4-Pro"
+        },
+        {
+          "t": "2026-04-24",
+          "y": 146.87,
+          "label": "DeepSeek-V4-Flash"
+        },
+        {
+          "t": "2026-04-27",
+          "y": 143.79,
+          "label": "Qwen 3.6 Flash"
+        },
+        {
+          "t": "2026-05-19",
+          "y": 154.39,
+          "label": "Qwen3.7-Max"
+        },
+        {
+          "t": "2026-06-01",
+          "y": 147.81,
+          "label": "MiniMax-M3"
+        },
+        {
+          "t": "2026-06-02",
+          "y": 147.9,
+          "label": "Qwen3.7-Plus"
+        },
+        {
+          "t": "2026-06-12",
+          "y": 151.11,
+          "label": "Kimi K2.7 Code"
+        },
+        {
+          "t": "2026-06-16",
+          "y": 153.02,
+          "label": "GLM-5.2"
+        },
+        {
+          "t": "2026-07-16",
+          "y": 158.37,
+          "label": "Kimi K3"
+        },
+        {
+          "t": "2026-07-31",
+          "y": 154.34,
+          "label": "DeepSeek V4 Flash 0731"
+        },
+        {
+          "t": "2026-08-02",
+          "y": 157.45,
+          "label": "Qwen 3.8 Max"
+        },
+        {
+          "t": "2026-08-13",
+          "y": 155.85,
+          "label": "DeepSeek V4 Pro 0813"
+        },
+        {
+          "t": "2026-08-14",
+          "y": 156.87,
+          "label": "GLM-5.3"
+        },
+        {
+          "t": "2026-08-14",
+          "y": 152.56,
+          "label": "Qwen 3.8 27B"
+        },
+        {
+          "t": "2026-08-20",
+          "y": 153.58,
+          "label": "GLM-5.3-Flash"
+        },
+        {
+          "t": "2026-09-01",
+          "y": 155.84,
+          "label": "Qwen3.8 Max (0902)"
+        },
+        {
+          "t": "2026-09-09",
+          "y": 156.86,
+          "label": "DeepSeek V4.1 Flash"
+        },
+        {
+          "t": "2026-10-17",
+          "y": 159.23,
+          "label": "DeepSeek V4.1 Flash 1017"
+        },
+        {
+          "t": "2026-10-23",
+          "y": 160.92,
+          "label": "Kimi K3.1 Pro"
+        },
+        {
+          "t": "2026-11-16",
+          "y": 159.8,
+          "label": "Qwen4-Max"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "color": "gray",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.6,
+      "points": [
+        {
+          "t": "2023-03-20",
+          "y": 50.44,
+          "label": "Cerebras-GPT-13B"
+        },
+        {
+          "t": "2023-04-11",
+          "y": 56.94,
+          "label": "Dolly 2.0-12b"
+        },
+        {
+          "t": "2023-04-12",
+          "y": 76.92,
+          "label": "vicuna-13b-v1.1"
+        },
+        {
+          "t": "2023-04-24",
+          "y": 74.1,
+          "label": "Falcon-7B"
+        },
+        {
+          "t": "2023-05-04",
+          "y": 58.95,
+          "label": "RedPajama-INCITE-7B-Base"
+        },
+        {
+          "t": "2023-05-05",
+          "y": 74.44,
+          "label": "MPT-7B"
+        },
+        {
+          "t": "2023-05-17",
+          "y": 113.99,
+          "label": "PaLM 2-L"
+        },
+        {
+          "t": "2023-05-17",
+          "y": 98.5,
+          "label": "PaLM 2-M"
+        },
+        {
+          "t": "2023-05-17",
+          "y": 94.55,
+          "label": "PaLM 2-S"
+        },
+        {
+          "t": "2023-05-25",
+          "y": 91.31,
+          "label": "Falcon-40B"
+        },
+        {
+          "t": "2023-06-07",
+          "y": 65.38,
+          "label": "open_llama_7b"
+        },
+        {
+          "t": "2023-06-22",
+          "y": 86.0,
+          "label": "MPT-30B"
+        },
+        {
+          "t": "2023-06-24",
+          "y": 74.63,
+          "label": "chatglm2-6b"
+        },
+        {
+          "t": "2023-06-27",
+          "y": 71.36,
+          "label": "XGen-7B"
+        },
+        {
+          "t": "2023-07-05",
+          "y": 85.34,
+          "label": "internlm-7b"
+        },
+        {
+          "t": "2023-07-20",
+          "y": 109.7,
+          "label": "Stable Beluga 2"
+        },
+        {
+          "t": "2023-09-06",
+          "y": 107.25,
+          "label": "Falcon-180B"
+        },
+        {
+          "t": "2023-09-11",
+          "y": 69.41,
+          "label": "Phi-1.5"
+        },
+        {
+          "t": "2023-09-18",
+          "y": 99.42,
+          "label": "internlm-20b"
+        },
+        {
+          "t": "2023-09-27",
+          "y": 103.11,
+          "label": "Mistral 7B v0.1"
+        },
+        {
+          "t": "2023-11-30",
+          "y": 60.86,
+          "label": "Qwen-1_8B"
+        },
+        {
+          "t": "2023-12-11",
+          "y": 113.35,
+          "label": "Mixtral 8x7B"
+        },
+        {
+          "t": "2023-12-12",
+          "y": 96.66,
+          "label": "Phi-2"
+        },
+        {
+          "t": "2024-02-20",
+          "y": 96.56,
+          "label": "StarCoder 2 15B"
+        },
+        {
+          "t": "2024-02-20",
+          "y": 73.45,
+          "label": "StarCoder 2 7B"
+        },
+        {
+          "t": "2024-02-22",
+          "y": 67.56,
+          "label": "StarCoder 2 3B"
+        },
+        {
+          "t": "2024-02-26",
+          "y": 120.01,
+          "label": "Mistral Large"
+        },
+        {
+          "t": "2024-02-26",
+          "y": 99.63,
+          "label": "Nemotron-4 15B"
+        },
+        {
+          "t": "2024-03-01",
+          "y": 102.48,
+          "label": "Yi-9B"
+        },
+        {
+          "t": "2024-04-15",
+          "y": 75.91,
+          "label": "CodeQwen1.5-7B"
+        },
+        {
+          "t": "2024-04-17",
+          "y": 118.79,
+          "label": "Mixtral 8x22B"
+        },
+        {
+          "t": "2024-04-23",
+          "y": 116.38,
+          "label": "phi-3-small 7.4B"
+        },
+        {
+          "t": "2024-04-23",
+          "y": 114.26,
+          "label": "phi-3-medium 14B"
+        },
+        {
+          "t": "2024-04-23",
+          "y": 110.75,
+          "label": "phi-3-mini 3.8B"
+        },
+        {
+          "t": "2024-05-09",
+          "y": 99.73,
+          "label": "Falcon 2 11B"
+        },
+        {
+          "t": "2024-06-13",
+          "y": 99.88,
+          "label": "DeepSeek-Coder-V2-Lite-Base"
+        },
+        {
+          "t": "2024-07-18",
+          "y": 114.01,
+          "label": "Mistral NeMo"
+        },
+        {
+          "t": "2024-07-24",
+          "y": 126.48,
+          "label": "Mistral Large 2 (Jul 2024)"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 113.89,
+          "label": "Qwen2.5-Coder-14B"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 97.37,
+          "label": "Qwen2.5-Coder-3B"
+        },
+        {
+          "t": "2024-09-18",
+          "y": 69.11,
+          "label": "Qwen2.5-Coder-0.5B"
+        },
+        {
+          "t": "2024-11-29",
+          "y": 84.1,
+          "label": "INTELLECT-1"
+        },
+        {
+          "t": "2024-12-12",
+          "y": 129.29,
+          "label": "Phi-4"
+        },
+        {
+          "t": "2025-05-07",
+          "y": 132.83,
+          "label": "Mistral Medium 3"
+        },
+        {
+          "t": "2026-04-28",
+          "y": 141.58,
+          "label": "Mistral Medium 3.5"
+        },
+        {
+          "t": "2026-06-04",
+          "y": 146.97,
+          "label": "Nemotron 3 Ultra"
+        },
+        {
+          "t": "2026-07-15",
+          "y": 150.72,
+          "label": "Inkling-Small"
+        },
+        {
+          "t": "2026-07-15",
+          "y": 148.35,
+          "label": "Inkling"
+        },
+        {
+          "t": "2026-10-05",
+          "y": 150.8,
+          "label": "Beam 1.0"
+        },
+        {
+          "t": "2026-10-06",
+          "y": 152.72,
+          "label": "Mistral Large 4 Preview"
+        },
+        {
+          "t": "2026-10-29",
+          "y": 154.48,
+          "label": "Mistral Large 4"
+        },
+        {
+          "t": "2026-11-20",
+          "y": 151.67,
+          "label": "Inkling 2 Mini"
+        }
+      ]
+    },
+    {
+      "name": "Scale anchors",
+      "legendText": "Scale anchors: Claude 3.5 Sonnet = 130, GPT-5 = 150",
+      "color": "ink",
+      "line": "none",
+      "marker": "diamond",
+      "size": 5,
+      "outline": true,
+      "labels": [
+        {
+          "i": 0,
+          "text": "3.5 Sonnet = 130",
+          "align": "left",
+          "dx": 7,
+          "dy": 11
+        },
+        {
+          "i": 1,
+          "text": "GPT-5 = 150",
+          "align": "left",
+          "dx": 7,
+          "dy": 11
+        }
+      ],
+      "points": [
+        {
+          "t": "2024-06-20",
+          "y": 130.0,
+          "label": "Claude 3.5 Sonnet (anchor)"
+        },
+        {
+          "t": "2025-08-07",
+          "y": 150.0,
+          "label": "GPT-5 (anchor)"
+        }
       ]
     }
   ],
   "quotes": [
-    {"text": "Following the introduction of the first reasoning models (OpenAI’s o1-mini and o1-preview) in September 2024, the Epoch Capabilities Index (ECI) frontier has advanced linearly by 14 points per year, compared with 6 points per year for non-reasoning models.", "source": "Epoch AI, The ECI frontier has advanced by 14 points per year (1 September 2026)", "url": "https://epoch.ai/data-insights/eci-frontier-trend"},
-    {"text": "The Epoch Capabilities Index (ECI) combines scores from many different AI benchmarks into a single “general capability” scale, allowing comparisons between models even over timespans long enough for single benchmarks to reach saturation.", "source": "Epoch AI, Epoch Capabilities Index", "url": "https://epoch.ai/eci"},
-    {"text": "The scale of ECI scores is arbitrary. To put values in a convenient range, we have scaled the raw scores so that Claude 3.5 Sonnet = 130 and GPT-5 = 150.", "source": "Epoch AI, Epoch Capabilities Index", "url": "https://epoch.ai/eci"}
+    {
+      "text": "Following the introduction of the first reasoning models (OpenAI’s o1-mini and o1-preview) in September 2024, the Epoch Capabilities Index (ECI) frontier has advanced linearly by 14 points per year, compared with 6 points per year for non-reasoning models.",
+      "source": "Epoch AI, The ECI frontier has advanced by 14 points per year (1 September 2026)",
+      "url": "https://epoch.ai/data-insights/eci-frontier-trend"
+    },
+    {
+      "text": "The Epoch Capabilities Index (ECI) combines scores from many different AI benchmarks into a single “general capability” scale, allowing comparisons between models even over timespans long enough for single benchmarks to reach saturation.",
+      "source": "Epoch AI, Epoch Capabilities Index",
+      "url": "https://epoch.ai/eci"
+    },
+    {
+      "text": "The scale of ECI scores is arbitrary. To put values in a convenient range, we have scaled the raw scores so that Claude 3.5 Sonnet = 130 and GPT-5 = 150.",
+      "source": "Epoch AI, Epoch Capabilities Index",
+      "url": "https://epoch.ai/eci"
+    }
   ],
   "notes": [
-    "Growth rate in the title: +16.5 points/yr over Sep 2024 to Nov 2026. Least-squares fit through record-high models. Epoch's own published fits are 14 to 15.",
-    "Scores are from Epoch's score file as downloaded on 2 December 2026. Epoch refits the index, so values shift between versions: GPT-4 is 121.6 here and was 126.2 on Epoch's September 2026 trend page.",
-    "The trend is an ordinary least-squares fit through the record-high models from September 2024 onward. Fitting from March 2023 gives 15.8 points a year; the last twelve months added about 20.",
-    "Epoch's own published slopes are lower: 14 points a year for the reasoning frontier (September 2026 page) and about 15 after an April 2024 breakpoint (December 2025 analysis)."
+    "Growth rate in the title: +16.4 points/yr, an ordinary least-squares fit through the 16 record-setting models from September 2024 to 2026-11. Epoch's own published slopes are lower: 14 points a year for the reasoning frontier (September 2026) and about 15 after an April 2024 breakpoint (December 2025).",
+    "Scores are from Epoch's score file as downloaded on 3 December 2026. Epoch refits the index as models are added, so values shift slightly between downloads.",
+    "Dots are every model in Epoch's file, coloured by developer; \"Chinese labs\" groups Alibaba, DeepSeek, Moonshot, Zhipu, MiniMax, ByteDance, Baichuan and 01.AI. Models are dated by release.",
+    "42 models score below 100, mostly 2023–24 open-weight models; they fall below the bottom of the axis but are in the data table."
   ],
   "sources": [
-    { "label": "Epoch AI, ECI scores (CSV)", "url": "https://epoch.ai/data/eci_scores.csv" },
-    { "label": "Epoch AI, ECI frontier trend", "url": "https://epoch.ai/data-insights/eci-frontier-trend" },
-    { "label": "Epoch AI, AI capabilities progress has sped up", "url": "https://epoch.ai/data-insights/ai-capabilities-progress-has-sped-up/" }
+    {
+      "label": "Epoch AI, ECI scores (CSV)",
+      "url": "https://epoch.ai/data/eci_scores.csv"
+    },
+    {
+      "label": "Epoch AI, ECI frontier trend",
+      "url": "https://epoch.ai/data-insights/eci-frontier-trend"
+    },
+    {
+      "label": "Epoch AI, AI capabilities progress has sped up",
+      "url": "https://epoch.ai/data-insights/ai-capabilities-progress-has-sped-up/"
+    }
   ]
 }

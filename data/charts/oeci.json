@@ -1,9 +1,9 @@
 {
   "title": "OpenAI's ECI (OECI)",
   "rate": "+16.4 pts/yr",
-  "subtitle": "OpenAI's version of Epoch's index, using public and OpenAI-internal benchmarks, calibrated linearly to archived Epoch ECI scores. Models are dated by public release.",
+  "subtitle": "OpenAI's version of Epoch's index, using public and OpenAI-internal benchmarks, calibrated linearly to archived Epoch ECI scores (not pinned to anchors). 20 OpenAI models and 28 from other labs, dated by public release.",
   "kind": "time",
-  "alt": "OpenAI's capability index for its record-setting models rising from 151.2 for GPT-5 in August 2025 to 170.3 for GPT-6.2 Astra in November 2026.",
+  "alt": "OpenAI's capability index for 48 models from August 2025 to November 2026, coloured by lab. OpenAI's record-setting models rise from 151.2 for GPT-5 to 170.3 for GPT-6.2 Astra; Claude Fable 5.2 scores 169.7.",
   "x": {
     "min": 2024,
     "max": 2027.2
@@ -16,8 +16,7 @@
   },
   "series": [
     {
-      "name": "OECI, record-setting OpenAI releases",
-      "legend": false,
+      "name": "OpenAI record high",
       "role": "primary",
       "color": "blue",
       "labels": [
@@ -86,6 +85,302 @@
           "y": 170.3,
           "label": "GPT-6.2 Astra"
         }
+      ],
+      "legendText": "OpenAI frontier (OpenAI's trend set)"
+    },
+    {
+      "name": "OpenAI, all models",
+      "color": "blue",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.8,
+      "points": [
+        {
+          "t": "2025-08-07",
+          "y": 151.2,
+          "label": "GPT-5"
+        },
+        {
+          "t": "2025-08-07",
+          "y": 146.8,
+          "label": "GPT-5 Mini"
+        },
+        {
+          "t": "2025-08-07",
+          "y": 140.0,
+          "label": "GPT-5 nano"
+        },
+        {
+          "t": "2025-11-13",
+          "y": 152.1,
+          "label": "GPT-5.1"
+        },
+        {
+          "t": "2025-12-11",
+          "y": 154.2,
+          "label": "GPT-5.2"
+        },
+        {
+          "t": "2026-02-05",
+          "y": 156.4,
+          "label": "GPT-5.3 Codex"
+        },
+        {
+          "t": "2026-03-05",
+          "y": 156.7,
+          "label": "GPT-5.4"
+        },
+        {
+          "t": "2026-03-17",
+          "y": 150.5,
+          "label": "GPT-5.4 Mini"
+        },
+        {
+          "t": "2026-03-17",
+          "y": 146.8,
+          "label": "GPT-5.4 Nano"
+        },
+        {
+          "t": "2026-04-23",
+          "y": 159.8,
+          "label": "GPT-5.5"
+        },
+        {
+          "t": "2026-05-05",
+          "y": 155.3,
+          "label": "GPT-5.5 Instant"
+        },
+        {
+          "t": "2026-07-09",
+          "y": 156.9,
+          "label": "GPT-5.6 Luna"
+        },
+        {
+          "t": "2026-07-09",
+          "y": 162.1,
+          "label": "GPT-5.6 Sol"
+        },
+        {
+          "t": "2026-07-09",
+          "y": 159.1,
+          "label": "GPT-5.6 Terra"
+        },
+        {
+          "t": "2026-09-03",
+          "y": 168.9,
+          "label": "GPT-6 Astra"
+        },
+        {
+          "t": "2026-09-22",
+          "y": 155.7,
+          "label": "GPT-6 Luna"
+        },
+        {
+          "t": "2026-09-22",
+          "y": 161.7,
+          "label": "GPT-6 Sol"
+        },
+        {
+          "t": "2026-09-29",
+          "y": 165.7,
+          "label": "GPT-6.1 Sol"
+        },
+        {
+          "t": "2026-11-17",
+          "y": 170.3,
+          "label": "GPT-6.2 Astra"
+        },
+        {
+          "t": "2026-11-17",
+          "y": 169.1,
+          "label": "GPT-6.2 Sol"
+        }
+      ],
+      "legendText": "OpenAI, other models"
+    },
+    {
+      "name": "Anthropic",
+      "color": "orange",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.8,
+      "points": [
+        {
+          "t": "2026-02-05",
+          "y": 153.2,
+          "label": "Claude Opus 4.6"
+        },
+        {
+          "t": "2026-02-17",
+          "y": 147.0,
+          "label": "Claude Sonnet 4.6"
+        },
+        {
+          "t": "2026-04-16",
+          "y": 154.5,
+          "label": "Claude Opus 4.7"
+        },
+        {
+          "t": "2026-05-28",
+          "y": 157.3,
+          "label": "Claude Opus 4.8"
+        },
+        {
+          "t": "2026-06-09",
+          "y": 160.2,
+          "label": "Claude Fable 5"
+        },
+        {
+          "t": "2026-06-30",
+          "y": 153.6,
+          "label": "Claude Sonnet 5"
+        },
+        {
+          "t": "2026-07-24",
+          "y": 160.3,
+          "label": "Claude Opus 5"
+        },
+        {
+          "t": "2026-09-01",
+          "y": 162.5,
+          "label": "Claude Fable 5.1"
+        },
+        {
+          "t": "2026-09-22",
+          "y": 165.2,
+          "label": "Claude Opus 5.5"
+        },
+        {
+          "t": "2026-09-28",
+          "y": 162.4,
+          "label": "Claude Sonnet 5.5"
+        },
+        {
+          "t": "2026-10-07",
+          "y": 156.8,
+          "label": "Claude Haiku 5.5"
+        },
+        {
+          "t": "2026-11-09",
+          "y": 169.7,
+          "label": "Claude Fable 5.2"
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "color": "aqua",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.8,
+      "points": [
+        {
+          "t": "2025-12-17",
+          "y": 155.3,
+          "label": "Gemini 3 Flash"
+        },
+        {
+          "t": "2026-02-19",
+          "y": 156.8,
+          "label": "Gemini 3.1 Pro"
+        },
+        {
+          "t": "2026-05-19",
+          "y": 154.3,
+          "label": "Gemini 3.5 Flash"
+        },
+        {
+          "t": "2026-07-21",
+          "y": 144.7,
+          "label": "Gemini 3.5 Flash-Lite"
+        },
+        {
+          "t": "2026-07-21",
+          "y": 153.7,
+          "label": "Gemini 3.6 Flash"
+        },
+        {
+          "t": "2026-08-13",
+          "y": 155.8,
+          "label": "Gemini 3.7 Flash"
+        },
+        {
+          "t": "2026-09-02",
+          "y": 155.2,
+          "label": "Gemini 3.8 Flash"
+        },
+        {
+          "t": "2026-10-13",
+          "y": 163.2,
+          "label": "Gemini 4 Argon"
+        }
+      ]
+    },
+    {
+      "name": "xAI",
+      "color": "magenta",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.8,
+      "points": [
+        {
+          "t": "2026-07-08",
+          "y": 153.0,
+          "label": "Grok 4.5"
+        },
+        {
+          "t": "2026-08-12",
+          "y": 155.1,
+          "label": "Grok 4.6"
+        },
+        {
+          "t": "2026-09-21",
+          "y": 152.8,
+          "label": "Grok 4.7"
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "color": "violet",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.8,
+      "points": [
+        {
+          "t": "2026-09-02",
+          "y": 155.7,
+          "label": "Muse Spark 1.3"
+        },
+        {
+          "t": "2026-10-12",
+          "y": 159.7,
+          "label": "Muse Wonder"
+        }
+      ]
+    },
+    {
+      "name": "Chinese labs",
+      "color": "yellow",
+      "line": "none",
+      "marker": "circle",
+      "size": 2.8,
+      "points": [
+        {
+          "t": "2026-08-02",
+          "y": 156.1,
+          "label": "Qwen 3.8 Max"
+        },
+        {
+          "t": "2026-08-14",
+          "y": 153.9,
+          "label": "GLM-5.3"
+        },
+        {
+          "t": "2026-09-01",
+          "y": 154.0,
+          "label": "Qwen3.8 Max (0902)"
+        }
       ]
     }
   ],
@@ -108,7 +403,7 @@
   ],
   "notes": [
     "Growth rate in the title: OpenAI's own trend through its nine record-setting releases since August 2025. OpenAI's GPT-6.2 system card, on an earlier fit, gives 15.6 points a year through GPT-6 Astra.",
-    "Values are exact, from the data embedded in OpenAI's page. The page also scores 28 models from other labs; they are not plotted here.",
+    "Values are exact, from the data embedded in OpenAI's page, which lists other labs' models only as \"Other providers\"; they are assigned to labs here by model name.",
     "OECI is not pinned to Epoch's two anchors: GPT-5 is 151.2 rather than 150. OpenAI's system card uses a different fit, with values 0.2 to 0.5 points apart.",
     "Epoch commented on the benchmark selection but did not review the full method."
   ],

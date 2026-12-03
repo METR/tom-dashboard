@@ -115,7 +115,12 @@
           ctx.fillStyle = c.text2;
           ctx.textAlign = l.align || 'right';
           ctx.textBaseline = 'middle';
-          ctx.fillText(l.text, pt.x + (l.dx === undefined ? -7 : l.dx), pt.y + (l.dy === undefined ? -9 : l.dy));
+          var lx = pt.x + (l.dx === undefined ? -7 : l.dx), ly = pt.y + (l.dy === undefined ? -9 : l.dy);
+          ctx.strokeStyle = c.surface;
+          ctx.lineWidth = 3;
+          ctx.lineJoin = 'round';
+          ctx.strokeText(l.text, lx, ly);
+          ctx.fillText(l.text, lx, ly);
           ctx.restore();
         });
       });
@@ -317,8 +322,9 @@
         box.appendChild(h('span', null, swatch, s.legendText || s.name));
       });
       if (spec.hollowMeans) {
+        var lead = spec.series.filter(function (s) { return s.role === 'primary'; })[0];
         box.appendChild(h('span', null,
-          h('i', { style: 'width:9px;height:9px;border-radius:50%;border:2px solid ' + c.blue }), spec.hollowMeans));
+          h('i', { style: 'width:9px;height:9px;border-radius:50%;border:2px solid ' + (lead ? c[lead.color] || c.blue : c.blue) }), spec.hollowMeans));
       }
     } else if (spec.kind === 'bars') {
       spec.series.forEach(function (s) {
@@ -382,6 +388,22 @@
     return ul;
   }
 
+  /* On a tab with linkCharts (Overview), each title links to the first other
+   * tab that shows the same chart, scrolled to that chart. */
+  function heading(spec, tab) {
+    var target = null;
+    if (tab && tab.linkCharts) {
+      state.config.tabs.some(function (t) {
+        if (t.id === tab.id) return false;
+        var has = (t.panels || []).some(function (e) { return (typeof e === 'string' ? e : e.chart) === spec.id; });
+        if (has) target = t;
+        return has;
+      });
+    }
+    if (!target) return h('h2', { text: titleOf(spec) });
+    return h('h2', null, h('a', { class: 'title-link', href: '#' + target.id + '/' + spec.id, title: 'Open on the ' + target.title + ' tab' }, titleOf(spec), h('span', { class: 'arrow', 'aria-hidden': 'true', text: ' \u2192' })));
+  }
+
   /* Chart title with its recent growth rate, e.g. "Frontier ECI (+16.5 pts/yr)". */
   function titleOf(spec) { return spec.rate ? spec.title + ' (' + spec.rate + ')' : spec.title; }
 
@@ -410,7 +432,8 @@
       var spec = Object.assign({}, base);
       spec.x = Object.assign({}, base.x, ref.x);
       spec.y = Object.assign({}, base.y, ref.y);
-      if (base.series) spec.series = base.series.filter(function (s) { return !s.group || shown[s.group]; });
+      var omit = ref.omit || [];
+      if (base.series) spec.series = base.series.filter(function (s) { return (!s.group || shown[s.group]) && omit.indexOf(s.name) < 0; });
       toggles.forEach(function (t) {
         if (!shown[t.id]) return;
         if (t.x) Object.assign(spec.x, t.x);
@@ -465,7 +488,7 @@
     if (base.sources && base.sources.length) { more.appendChild(h('h3', { text: 'Sources' })); more.appendChild(sourcesList(base.sources)); }
 
     var section = h('section', { class: 'panel', id: 'chart-' + base.id },
-      h('h2', { text: titleOf(base) }),
+      heading(base, tab),
       options, legendSlot, wrap, more);
     draw();
     return section;
@@ -515,7 +538,7 @@
   }
 
   function tabFromHash() {
-    var id = location.hash.replace(/^#/, '');
+    var id = location.hash.replace(/^#/, '').split('/')[0];
     var known = state.config.tabs.some(function (t) { return t.id === id; });
     return known ? id : state.config.tabs[0].id;
   }
@@ -536,6 +559,14 @@
       next.focus();
       next.click();
     });
+  }
+
+  /* "#capabilities/eci" opens the tab and scrolls to that chart. */
+  function scrollToChart() {
+    var chart = location.hash.replace(/^#/, '').split('/')[1];
+    var node = chart && document.getElementById('chart-' + chart);
+    if (node) node.scrollIntoView({ block: 'start' });
+    else window.scrollTo(0, 0);
   }
 
   function getJSON(path) {
@@ -568,11 +599,13 @@
       return Promise.race([fontsReady, new Promise(function (res) { setTimeout(res, 1500); })]);
     }).then(function () {
       render();
+      scrollToChart();
       window.addEventListener('hashchange', function () {
         var hash = location.hash.replace(/^#/, '');
         if (hash.indexOf('chart-') === 0) return;
         state.tab = tabFromHash();
         render();
+        scrollToChart();
       });
     }).catch(function (err) {
       console.error(err);

@@ -13,10 +13,17 @@
         "revenue",
         "wau",
         "hours",
-        "rd-run-rate"
+        {
+          "chart": "rd-run-rate",
+          "omit": [
+            "Imas & Garicano window 1 average",
+            "Imas & Garicano window 2 average"
+          ]
+        }
       ],
       "compact": true,
-      "height": 160
+      "height": 160,
+      "linkCharts": true
     },
     {
       "id": "capabilities",
@@ -25,15 +32,7 @@
       "panels": [
         {
           "chart": "eci",
-          "height": 280,
-          "x": {
-            "min": 2024,
-            "max": 2027.2
-          },
-          "y": {
-            "min": 120,
-            "max": 180
-          }
+          "height": 280
         },
         {
           "chart": "aeci",

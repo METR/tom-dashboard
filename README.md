@@ -22,11 +22,12 @@ Opening `index.html` straight from disk will not work, because browsers block `f
 | `data/dashboard.json` | Title, tabs, and which charts go on which tab |
 | `data/charts/<id>.json` | One chart: its series, axes, caveats and sources |
 | `scripts/check.py` | Checks that every chart file is well formed |
+| `scripts/build_eci.py` | Rebuilds the ECI chart from Epoch's score file (see the script for usage) |
 
 ## Add a chart
 
 1. Write `data/charts/<id>.json` (formats below).
-2. Add `"<id>"` to a tab's `panels` list in `data/dashboard.json`. To override the height or time range on one tab, use an object: `{ "chart": "<id>", "height": 300, "x": { "min": 2023, "max": 2027 } }`.
+2. Add `"<id>"` to a tab's `panels` list in `data/dashboard.json`. To override the height or axes on one tab, use an object: `{ "chart": "<id>", "height": 300, "x": { "min": 2023, "max": 2027 } }`. Add `"omit": ["series name"]` to leave series out on that tab.
 3. Run `python3 scripts/check.py`.
 
 The Sources tab is generated from each chart's `quotes`, `sources` and `notes`, so it needs no separate edit.
@@ -39,7 +40,7 @@ Add an entry to `tabs` in `data/dashboard.json`:
 { "id": "compute", "title": "Compute", "columns": 2, "panels": ["chart-a", "chart-b"] }
 ```
 
-Optional keys: `"compact": true` and `"height"` (default chart height) for a dense grid like Overview's, and `"kind": "sources"`.
+Optional keys: `"linkCharts": true` (each chart title links to the first other tab showing that chart; links look like `#capabilities/eci`), `"compact": true` and `"height"` (default chart height) for a dense grid like Overview's, and `"kind": "sources"`.
 
 ## Chart file formats
 
@@ -102,3 +103,7 @@ Only the title, legend and chart are visible by default. The subtitle, quotes, d
 - Never plot two measures against two y-axes; give each measure its own panel on the shared time axis.
 - Anything interpolated, back-calculated or read off someone else's chart gets `est: true` and a `note` saying how it was derived.
 - Each chart's `notes` should state the weak points of the series, not only its source.
+
+## Lab colours
+
+On the Capabilities tab every chart uses the same colour per developer: OpenAI blue, Anthropic orange, Google aqua, xAI magenta, Meta violet, Chinese labs yellow, others gray. Keep to these when adding capability charts.

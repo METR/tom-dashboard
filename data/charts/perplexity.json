@@ -38,7 +38,7 @@
     },
     {
       "name": "Microsoft",
-      "color": "orange",
+      "color": "green",
       "line": "dashed",
       "marker": "rect",
       "size": 4.5,
