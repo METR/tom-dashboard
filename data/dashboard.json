@@ -104,6 +104,7 @@
         "rd-run-rate",
         "rd-composition",
         "personnel",
+        "compute-multiplier",
         "aeci",
         "uplift"
       ]

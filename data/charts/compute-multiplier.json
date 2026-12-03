@@ -1,0 +1,123 @@
+{
+  "title": "Anthropic pre-training compute multiplier (no scale published)",
+  "subtitle": "A redrawing of the slide \"Pre-training compute multiplier over time (code)\" from Anthropic's IPO roadshow video. The vertical axis is logarithmic but carries no numbers, so heights are in units of the slide's gridlines.",
+  "kind": "time",
+  "alt": "Line through three dots and an arrowhead rising on an unlabelled log axis from July 2024 to about August 2026. Each segment is steeper than the last.",
+  "x": {
+    "min": 2024,
+    "max": 2027
+  },
+  "y": {
+    "min": 0,
+    "max": 5,
+    "step": 1,
+    "decimals": 0,
+    "title": "Log scale, no values",
+    "hideTicks": true
+  },
+  "series": [
+    {
+      "name": "Compute multiplier, position on the slide's grid",
+      "role": "primary",
+      "color": "orange",
+      "size": 4,
+      "points": [
+        {
+          "t": "2024-07-01",
+          "y": 0.06,
+          "period": "Jul 2024",
+          "est": true,
+          "note": "Read off the slide by us, in gridline units. Anthropic gives no values and says the placement is illustrative."
+        },
+        {
+          "t": "2025-03-25",
+          "y": 0.54,
+          "period": "about Mar 2025",
+          "est": true,
+          "note": "Read off the slide by us, in gridline units. Anthropic gives no values and says the placement is illustrative."
+        },
+        {
+          "t": "2026-03-07",
+          "y": 2.64,
+          "period": "about Mar 2026",
+          "est": true,
+          "note": "Read off the slide by us, in gridline units. Anthropic gives no values and says the placement is illustrative."
+        }
+      ]
+    },
+    {
+      "name": "Arrowhead on the slide (not a dot)",
+      "color": "orange",
+      "line": "dashed",
+      "marker": "triangle",
+      "size": 5,
+      "points": [
+        {
+          "t": "2026-03-07",
+          "y": 2.64,
+          "est": true,
+          "note": "Read off the slide by us, in gridline units. Anthropic gives no values and says the placement is illustrative."
+        },
+        {
+          "t": "2026-08-10",
+          "y": 4.59,
+          "period": "about Aug 2026",
+          "est": true,
+          "note": "The slide ends this segment in an arrowhead, not a dot. Anthropic does not say what it represents."
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "point": "A compute multiplier is an algorithmic improvement expressed as the extra compute it is worth.",
+      "text": "A 4x compute multiplier means you can use 25 units of compute to train the exact same model.",
+      "source": "Tom Brown, Anthropic IPO roadshow video (transcribed by Simon Willison)",
+      "url": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/"
+    },
+    {
+      "point": "The filing defines the term but gives no figures for it.",
+      "text": "\"compute multipliers\" refer to algorithmic and methodological improvements in training and inference that increase the effective output of a given amount of compute.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Glossary"
+    },
+    {
+      "point": "Anthropic says the rate of discovery is accelerating and links that to Claude helping with research.",
+      "text": "A direct expression of this dynamic is our accelerating pace of producing compute multipliers.",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    {
+      "point": "The slide itself says the points are approximate.",
+      "text": "The placement of the data points on the graph is based on internal approximations and is solely for illustrative purposes.",
+      "source": "Anthropic IPO roadshow video, footnote on the slide",
+      "url": "https://ipo.anthropic.com/us/#roadshow-video"
+    }
+  ],
+  "notes": [
+    "The slide has no numbers on its vertical axis, so the size of the multiplier is unknown. If each gridline were 10x, the rise from the first dot to the arrowhead would be about 30,000x; if each were 1.1x it would be about 1.5x. Both figures are from a LessWrong reader's analysis, which guesses 10x per gridline but calls that very uncertain.",
+    "What the slide does show without a scale is the shape: the slope roughly triples from the first segment to the second and doubles again in the third (our measurement from the image: about 0.05, 0.18 and 0.38 gridlines a month). On a log axis a rising slope means faster-than-exponential growth.",
+    "Dates are read from the horizontal axis, which is labelled \"Completion month\" and marked only at July 2024, April 2025, January 2026 and October 2026. The slide does not name the models.",
+    "The title says \"(code)\" and \"pre-training\": the measure covers pre-training only, apparently on code. Changing the mix of training data toward code would raise it without any general gain.",
+    "This is a marketing slide shown to prospective investors, not an audited figure."
+  ],
+  "sources": [
+    {
+      "label": "Anthropic, IPO roadshow video (slide \"Pre-training compute multiplier over time (code)\")",
+      "url": "https://ipo.anthropic.com/us/#roadshow-video"
+    },
+    {
+      "label": "Simon Willison, notes and transcript excerpts from the roadshow video",
+      "url": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/"
+    },
+    {
+      "label": "LessWrong, Trying to understand that compute multiplier graph (copy of the slide; scale estimates)",
+      "url": "https://www.lesswrong.com/posts/WKt2mqJrsFuMiszed/trying-to-understand-that-compute-multiplier-graph"
+    },
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    }
+  ]
+}

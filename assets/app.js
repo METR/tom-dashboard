@@ -286,7 +286,12 @@
             },
             ticks: { maxRotation: 0, autoSkip: false, callback: function (v) { return String(v); } }
           },
-          y: valueScale(spec.y, c, { fixedWidth: 50 })
+          y: (function () {
+            var ys = valueScale(spec.y, c, spec.y && spec.y.hideTicks ? null : { fixedWidth: 50 });
+            if (spec.y && spec.y.title) ys.title = { display: true, text: spec.y.title, color: c.text2, font: { size: 11 } };
+            if (spec.y && spec.y.hideTicks) ys.ticks = Object.assign({}, ys.ticks, { display: false });
+            return ys;
+          })()
         }
       },
       plugins: [bands, refLines, directLabels]
