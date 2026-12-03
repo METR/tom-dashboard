@@ -11,8 +11,6 @@
         "perplexity",
         "uplift",
         "revenue",
-        "wau",
-        "hours",
         {
           "chart": "rd-run-rate",
           "omit": [

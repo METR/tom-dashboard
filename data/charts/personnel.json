@@ -71,21 +71,17 @@
   ],
   "notes": [
     "Stock-based compensation is rounded to $0.1B in the filing ($1.2B for 2025, $2.2B for H1 2026, $3.3B for the first nine months of 2026), so the H2 2025 and Q3 2026 values, which are differences, are rough.",
-    "These are company-wide figures. Stock-based compensation by function may be in the filing's notes, which were not read.",
+    "Total personnel expense is from the filing's quarterly table (company-wide; the filing does not split it by function). Cash pay is the total less stock-based compensation.",
     "Stock compensation rises with the company's valuation, so it overstates growth in real labour input."
   ],
   "sources": [
     {
-      "label": "Anthropic, Form S-1 (26 October 2026)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
-    },
-    {
-      "label": "Anthropic, Form S-1/A (amendment 2)",
+      "label": "Anthropic, Form S-1/A (amendment 2): quarterly statements of operations and stock-compensation footnotes",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
     },
     {
-      "label": "Kadoa, quarterly costs from the S-1/A",
-      "url": "https://www.kadoa.com/companies/ipos/anthropic"
+      "label": "Anthropic, Form S-1 (26 October 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
     }
   ]
 }

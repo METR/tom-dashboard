@@ -1602,7 +1602,7 @@
     "Growth rate in the title: +16.4 points/yr, an ordinary least-squares fit through the 16 record-setting models from September 2024 to 2026-11. Epoch's own published slopes are lower: 14 points a year for the reasoning frontier (September 2026) and about 15 after an April 2024 breakpoint (December 2025).",
     "Scores are from Epoch's score file as downloaded on 3 December 2026. Epoch refits the index as models are added, so values shift slightly between downloads.",
     "Dots are every model in Epoch's file, coloured by developer; \"Chinese labs\" groups Alibaba, DeepSeek, Moonshot, Zhipu, MiniMax, ByteDance, Baichuan and 01.AI. Models are dated by release.",
-    "42 models score below 100, mostly 2023–24 open-weight models; they fall below the bottom of the axis but are in the data table."
+    "42 models score below 100, mostly 2023–24 open-weight models; they fall below the bottom of the axis but are in Epoch's file, linked above."
   ],
   "sources": [
     {

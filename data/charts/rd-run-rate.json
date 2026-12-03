@@ -197,20 +197,16 @@
   ],
   "sources": [
     {
-      "label": "Anthropic, Form S-1/A (amendment 2)",
+      "label": "Anthropic, Form S-1/A (amendment 2): Note 8, operating expenses by function (years and nine months)",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    {
+      "label": "Anthropic, Form S-1 (26 October 2026): Note 8 (six-month columns)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
     },
     {
       "label": "Imas and Garicano, Are we approaching an intelligence explosion?",
       "url": "https://aleximas.substack.com/p/are-we-approaching-an-intelligence"
-    },
-    {
-      "label": "FourWeekMBA, R&D against cost of revenue from the S-1/A",
-      "url": "https://fourweekmba.com/ai-anthropics-rd-is-4x-its-cost-of-serving-claude-up-from-2x/"
-    },
-    {
-      "label": "FourWeekMBA, half-year R&D figures from the S-1",
-      "url": "https://fourweekmba.com/ai-anthropics-rd-rose-5-3x-as-metrs-progress-rate-rose-1-9x/"
     }
   ]
 }

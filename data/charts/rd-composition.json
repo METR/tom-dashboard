@@ -68,21 +68,21 @@
     }
   ],
   "notes": [
-    "R&D compute is derived as total compute and infrastructure expense minus cost of revenue. It is an upper bound because cost of revenue is not all compute and because free-tier compute is booked in sales and marketing. For H1 2026 the range is about $5.9B to $6.6B for the half.",
+    "This split is our estimate, not a figure in the filing. R&D compute is derived as total compute and infrastructure expense minus cost of revenue. It is an upper bound because cost of revenue is not all compute and because free-tier compute is booked in sales and marketing. For H1 2026 the range is about $5.9B to $6.6B for the half.",
     "The filing does not split R&D compute between training runs, research experiments and internal use of Claude; it describes compute as a single shared resource.",
     "Non-compute is the remainder: personnel including stock-based compensation, purchased data, software and allocated overhead."
   ],
   "sources": [
     {
+      "label": "Anthropic, Form S-1/A (amendment 2): quarterly compute and infrastructure expense; Note 8 for R&D and cost of revenue",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    {
       "label": "Anthropic, Form S-1 (26 October 2026)",
       "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
     },
     {
-      "label": "Kadoa, quarterly costs from the S-1/A",
-      "url": "https://www.kadoa.com/companies/ipos/anthropic"
-    },
-    {
-      "label": "Tom's Hardware, serving against other compute",
+      "label": "Tom's Hardware, a similar estimate of serving against other compute (secondary)",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ipo-filing-shows-most-of-its-compute-goes-to-r-and-d-not-serving-customers-company-details-massive-usd800-billion-in-tpu-and-gpu-contracts"
     }
   ]

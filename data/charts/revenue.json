@@ -225,7 +225,7 @@
     "The two labs account differently: Anthropic books sales through cloud platforms gross, OpenAI books only its share. This affects levels and the combined total more than each lab's growth.",
     "Lab-only revenue overstates growth of the whole market because the labs gained share. Google's model revenue is not included.",
     "Menlo's figures come from a survey of about 400 US enterprise buyers, mix calendar-year totals with a September 2026 run rate, and have been restated: the 2025 report gave $11.5B for 2024. Calendar-year totals are plotted mid-year.",
-    "Mid-2025 and mid-2026 OpenAI points and the 2025 Anthropic points come from press reports of company statements rather than filings."
+    "Only Anthropic's October 2026 figure comes from a filing. The other points are run rates the companies gave to the press or that Epoch compiled from press reports; none is audited. Two points are our own estimates and are marked as such."
   ],
   "sources": [
     {
@@ -237,11 +237,16 @@
       "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
     },
     {
-      "label": "OpenAI run rate near $50B (Bloomberg figures, via Crypto Briefing)",
+      "label": "Anthropic, Form S-1/A (amendment 2): $81B run rate at 31 October 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    {
+      "label": "Crypto Briefing, reporting Bloomberg's figures for OpenAI's run rate (secondary)",
       "url": "https://cryptobriefing.com/openai-revenue-run-rate-nears-50-billion/"
     },
     {
-      "label": "Menlo Ventures, State of Generative AI in the Enterprise (2026 edition)"
+      "label": "Menlo Ventures, 2026: The State of Enterprise AI (3 November 2026)",
+      "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf"
     }
   ]
 }

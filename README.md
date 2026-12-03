@@ -48,7 +48,7 @@ Every chart has `title`, `subtitle`, `kind`, `alt` (a one-sentence description f
 
 Optional `rate` (for example `"+16.5 pts/yr"`) is shown in brackets after the title; the first note should say how it was calculated and over what window.
 
-Only the title, legend and chart are visible by default. The subtitle, quotes, data table, caveats and sources sit in the collapsed "Data and sources" section below the chart. Keep titles plainly descriptive (what is measured, for whom), not interpretive.
+Only the title, legend and chart are visible by default. The collapsed "Data and sources" section below the chart shows, in order: source links, the subtitle, key points with quotes, a table of only the points marked `est` or carrying a `note`, and caveats. Every data point should trace to a public source linked there; prefer the primary source and label secondary ones "(secondary)". Keep titles plainly descriptive (what is measured, for whom), not interpretive.
 
 ### `"kind": "time"`
 

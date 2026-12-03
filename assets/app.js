@@ -372,43 +372,38 @@
     return box;
   }
 
+  /* The chart already shows the values (hover for exact numbers), so the
+   * table lists only points that are estimated, derived or need explaining. */
   function dataTable(spec) {
-    var table = h('table', { class: 'data' });
-    var head = h('tr');
-    var body = h('tbody');
+    var rows = [];
     if (spec.kind === 'time') {
-      ['Series', 'When', 'Value', 'Detail'].forEach(function (t, i) {
-        head.appendChild(h('th', { scope: 'col', class: i === 2 ? 'num' : '', text: t }));
-      });
       spec.series.forEach(function (s) {
         if (s.role === 'trend') return;
         s.points.forEach(function (p) {
-          var detail = [p.label, p.est ? 'estimate' : null, p.note].filter(Boolean).join('; ');
-          body.appendChild(h('tr', null,
-            h('td', { text: s.name }), h('td', { text: p.period || p.t }),
-            h('td', { class: 'num', text: formatValue(p.y, spec.y) }), h('td', { text: detail })));
+          if (!p.est && !p.note) return;
+          rows.push([s.name + (p.label ? ': ' + p.label : ''), p.period || p.t, formatValue(p.y, spec.y),
+            [p.est ? 'Estimate' : null, p.note].filter(Boolean).join('. ')]);
         });
       });
-    } else if (spec.kind === 'bars') {
-      head.appendChild(h('th', { scope: 'col', text: 'Period' }));
-      spec.series.forEach(function (s) { head.appendChild(h('th', { scope: 'col', class: 'num', text: s.name })); });
-      spec.categories.forEach(function (cat, i) {
-        var row = h('tr', null, h('td', { text: cat }));
-        spec.series.forEach(function (s) { row.appendChild(h('td', { class: 'num', text: formatValue(s.values[i], spec.y) })); });
-        body.appendChild(row);
-      });
-    } else {
-      ['Item', 'Value', 'Detail'].forEach(function (t, i) {
-        head.appendChild(h('th', { scope: 'col', class: i === 1 ? 'num' : '', text: t }));
-      });
-      spec.bars.forEach(function (b) {
-        body.appendChild(h('tr', null, h('td', { text: b.name }),
-          h('td', { class: 'num', text: formatValue(b.value, spec.x) }), h('td', { text: b.note || '' })));
-      });
+    } else if (spec.kind === 'hbars') {
+      spec.bars.forEach(function (b) { if (b.note) rows.push([b.name, '', formatValue(b.value, spec.x), b.note]); });
     }
+    if (!rows.length) return document.createDocumentFragment();
+    var table = h('table', { class: 'data' });
+    var head = h('tr');
+    ['Point', 'When', 'Value', 'How it was obtained'].forEach(function (t, i) {
+      head.appendChild(h('th', { scope: 'col', class: i === 2 ? 'num' : '', text: t }));
+    });
+    var body = h('tbody');
+    rows.forEach(function (r) {
+      body.appendChild(h('tr', null, h('td', { text: r[0] }), h('td', { text: r[1] }), h('td', { class: 'num', text: r[2] }), h('td', { text: r[3] })));
+    });
     table.appendChild(h('thead', null, head));
     table.appendChild(body);
-    return h('div', { class: 'table-scroll' }, table);
+    var box = document.createDocumentFragment();
+    box.appendChild(h('h3', { text: 'Estimated and derived points' }));
+    box.appendChild(h('div', { class: 'table-scroll' }, table));
+    return box;
   }
 
   function notesList(items) {
@@ -523,13 +518,14 @@
       });
     }
 
+    /* Sources come first, then our key points with quotes, then only the
+     * points a reader cannot check from the chart alone, then caveats. */
     var more = h('details', { class: 'more' }, h('summary', { text: 'Data and sources' }));
+    if (base.sources && base.sources.length) { more.appendChild(h('h3', { text: 'Sources' })); more.appendChild(sourcesList(base.sources)); }
     if (base.subtitle) more.appendChild(h('p', { class: 'about', text: base.subtitle }));
     if (base.quotes && base.quotes.length) { more.appendChild(h('h3', { text: 'Key points' })); more.appendChild(quotesList(base.quotes)); }
-    more.appendChild(h('h3', { text: 'Data' }));
     more.appendChild(tableSlot);
     if (base.notes && base.notes.length) { more.appendChild(h('h3', { text: 'Caveats' })); more.appendChild(notesList(base.notes)); }
-    if (base.sources && base.sources.length) { more.appendChild(h('h3', { text: 'Sources' })); more.appendChild(sourcesList(base.sources)); }
 
     var section = h('section', { class: 'panel', id: 'chart-' + base.id },
       heading(base, tab),

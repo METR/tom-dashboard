@@ -29,50 +29,49 @@
       "points": [
         {
           "t": "2023-11-06",
-          "y": 0.1
+          "y": 0.1,
+          "note": "Reported from OpenAI's DevDay keynote (6 Nov 2023); not checked against a primary source",
+          "est": true
         },
         {
           "t": "2024-08-29",
           "y": 0.2,
-          "note": "Date and value from memory, not re-checked"
+          "note": "Press report of an OpenAI statement; not checked against a primary source",
+          "est": true
         },
         {
           "t": "2024-12-04",
           "y": 0.3,
-          "note": "Date and value from memory, not re-checked"
+          "note": "Press report of a statement by Sam Altman; not checked against a primary source",
+          "est": true
         },
         {
           "t": "2025-02-20",
-          "y": 0.4,
-          "note": "Date and value from memory, not re-checked"
+          "y": 0.4
         },
         {
           "t": "2025-03-31",
-          "y": 0.5,
-          "note": "Date and value from memory, not re-checked"
+          "y": 0.5
         },
         {
-          "t": "2025-08-04",
+          "t": "2025-09-15",
           "y": 0.7,
-          "note": "Date and value from memory, not re-checked"
+          "note": "OpenAI post of 15 Sep 2025 cites 700 million; press reported the milestone in early August"
         },
         {
           "t": "2025-10-06",
-          "y": 0.8,
-          "note": "Date and value from memory, not re-checked"
+          "y": 0.8
         },
         {
-          "t": "2026-02-25",
-          "y": 0.9,
-          "note": "More than 900M; day of month approximate"
+          "t": "2026-02-27",
+          "y": 0.9
         },
         {
-          "t": "2026-08-15",
-          "y": 1.0,
-          "note": "More than 1B; day of month approximate"
+          "t": "2026-08-31",
+          "y": 1.0
         },
         {
-          "t": "2026-10-07",
+          "t": "2026-09-29",
           "y": 1.2
         }
       ]
@@ -107,13 +106,37 @@
   "notes": [
     "Growth rate in the title: 1.5x/yr over Oct 2025 to Oct 2026. Company-reported milestones. About 2.7x from Dec 2024 to Oct 2025.",
     "Each point is a threshold OpenAI announced (\"more than 800 million\"), not a measurement at that date, so growth between points is approximate.",
-    "The 400M, 500M, 800M, 900M, 1B and 1.2B points were checked against OpenAI's own posts; the 100M, 200M, 300M and 700M points were not re-checked for this version.",
+    "The 100M, 200M and 300M milestones are from press reports of OpenAI statements and were not checked against a primary source; they are marked as estimates. Every later point is from an OpenAI post or an OpenAI executive's post, linked above.",
     "Users are not hours: time per user also changed over this period."
   ],
   "sources": [
     {
-      "label": "Tools8020, ChatGPT statistics citing OpenAI announcements",
-      "url": "https://tools8020.com/blog/chatgpt-statistics/"
+      "label": "Brad Lightcap (OpenAI) on X, 400M (20 Feb 2025)",
+      "url": "https://x.com/bradlightcap/status/1892579908179882057"
+    },
+    {
+      "label": "OpenAI, New funding to build towards AGI, 500M (31 Mar 2025)",
+      "url": "https://openai.com/index/march-funding-updates/"
+    },
+    {
+      "label": "OpenAI, How people are using ChatGPT, 700M (15 Sep 2025)",
+      "url": "https://openai.com/index/how-people-are-using-chatgpt/"
+    },
+    {
+      "label": "OpenAI, Introducing apps in ChatGPT, 800M (6 Oct 2025)",
+      "url": "https://openai.com/index/introducing-apps-in-chatgpt/"
+    },
+    {
+      "label": "OpenAI, Scaling AI for everyone, 900M (27 Feb 2026)",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "label": "OpenAI, A milestone in expanding access to AI, 1B (31 Aug 2026)",
+      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/"
+    },
+    {
+      "label": "OpenAI, DevDay 2026 recap, 1.2B (29 Sep 2026)",
+      "url": "https://openai.com/index/devday-2026-recap/"
     }
   ]
 }
