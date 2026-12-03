@@ -1,0 +1,271 @@
+{
+  "title": "Anthropic revenue and operating costs",
+  "rate": "revenue 12x/yr",
+  "subtitle": "Per quarter, $B, log scale, from the quarterly statement of operations in Anthropic's S-1/A.",
+  "kind": "time",
+  "alt": "Anthropic quarterly revenue rising from 0.4 billion dollars in the first quarter of 2025 to 17.0 billion in the third quarter of 2026, against total operating expenses rising from 1.3 to 17.5 billion, with compute and infrastructure, personnel, sales and marketing, and other costs shown separately.",
+  "x": {
+    "min": 2025,
+    "max": 2027
+  },
+  "y": {
+    "scale": "log",
+    "min": 0.02,
+    "max": 30,
+    "ticks": [
+      0.1,
+      1,
+      10
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1
+  },
+  "series": [
+    {
+      "name": "Revenue",
+      "points": [
+        {
+          "t": "2025-03-31",
+          "y": 0.376
+        },
+        {
+          "t": "2025-06-30",
+          "y": 0.787
+        },
+        {
+          "t": "2025-09-30",
+          "y": 1.382
+        },
+        {
+          "t": "2025-12-31",
+          "y": 2.04
+        },
+        {
+          "t": "2026-03-31",
+          "y": 4.731
+        },
+        {
+          "t": "2026-06-30",
+          "y": 11.555
+        },
+        {
+          "t": "2026-09-30",
+          "y": 16.956
+        }
+      ],
+      "role": "primary",
+      "color": "blue"
+    },
+    {
+      "name": "Total operating expenses",
+      "points": [
+        {
+          "t": "2025-03-31",
+          "y": 1.311
+        },
+        {
+          "t": "2025-06-30",
+          "y": 1.987
+        },
+        {
+          "t": "2025-09-30",
+          "y": 4.471,
+          "note": "Includes the $1,500 million Bartz settlement"
+        },
+        {
+          "t": "2025-12-31",
+          "y": 4.876
+        },
+        {
+          "t": "2026-03-31",
+          "y": 6.398
+        },
+        {
+          "t": "2026-06-30",
+          "y": 10.581
+        },
+        {
+          "t": "2026-09-30",
+          "y": 17.523
+        }
+      ],
+      "color": "ink",
+      "line": "dashed",
+      "marker": "rect"
+    },
+    {
+      "name": "Compute and infrastructure",
+      "points": [
+        {
+          "t": "2025-03-31",
+          "y": 0.944
+        },
+        {
+          "t": "2025-06-30",
+          "y": 1.39
+        },
+        {
+          "t": "2025-09-30",
+          "y": 2.047
+        },
+        {
+          "t": "2025-12-31",
+          "y": 2.945
+        },
+        {
+          "t": "2026-03-31",
+          "y": 3.387
+        },
+        {
+          "t": "2026-06-30",
+          "y": 5.558
+        },
+        {
+          "t": "2026-09-30",
+          "y": 9.863
+        }
+      ],
+      "color": "orange",
+      "marker": "none"
+    },
+    {
+      "name": "Personnel",
+      "points": [
+        {
+          "t": "2025-03-31",
+          "y": 0.218
+        },
+        {
+          "t": "2025-06-30",
+          "y": 0.32
+        },
+        {
+          "t": "2025-09-30",
+          "y": 0.489
+        },
+        {
+          "t": "2025-12-31",
+          "y": 0.812
+        },
+        {
+          "t": "2026-03-31",
+          "y": 1.295
+        },
+        {
+          "t": "2026-06-30",
+          "y": 1.857
+        },
+        {
+          "t": "2026-09-30",
+          "y": 1.711
+        }
+      ],
+      "color": "yellow",
+      "marker": "none",
+      "legendText": "Personnel (incl. stock)"
+    },
+    {
+      "name": "Sales, marketing and partnerships",
+      "points": [
+        {
+          "t": "2025-03-31",
+          "y": 0.024
+        },
+        {
+          "t": "2025-06-30",
+          "y": 0.096
+        },
+        {
+          "t": "2025-09-30",
+          "y": 0.202
+        },
+        {
+          "t": "2025-12-31",
+          "y": 0.246
+        },
+        {
+          "t": "2026-03-31",
+          "y": 1.033
+        },
+        {
+          "t": "2026-06-30",
+          "y": 2.135
+        },
+        {
+          "t": "2026-09-30",
+          "y": 2.361
+        }
+      ],
+      "color": "magenta",
+      "marker": "none",
+      "legendText": "Sales, marketing, partnerships"
+    },
+    {
+      "name": "Other operating and administrative",
+      "points": [
+        {
+          "t": "2025-03-31",
+          "y": 0.125
+        },
+        {
+          "t": "2025-06-30",
+          "y": 0.181
+        },
+        {
+          "t": "2025-09-30",
+          "y": 0.233
+        },
+        {
+          "t": "2025-12-31",
+          "y": 0.873
+        },
+        {
+          "t": "2026-03-31",
+          "y": 0.683
+        },
+        {
+          "t": "2026-06-30",
+          "y": 1.031
+        },
+        {
+          "t": "2026-09-30",
+          "y": 3.588
+        }
+      ],
+      "color": "gray",
+      "marker": "none",
+      "legendText": "Other operating"
+    }
+  ],
+  "quotes": [
+    {
+      "point": "Revenue caught up with operating costs in 2026: a small operating profit in the second quarter, then a small loss in the third.",
+      "text": "Our operating loss was $567 million for the three months ended September 30, 2026, compared to an operating income of $974 million for the three months ended June 30, 2026",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Management's discussion and analysis"
+    },
+    {
+      "point": "Cash from operations turned positive in 2026, but is small next to investing outflows and money raised.",
+      "text": "Net cash provided by operating activities was $6.6 billion for the nine months ended September 30, 2026",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+      "where": "Liquidity and capital resources"
+    }
+  ],
+  "notes": [
+    "Growth rate in the title: revenue in the third quarter of 2026 ($16,956M) was 12.3x the third quarter of 2025 ($1,382M). Total operating expenses grew 3.9x over the same year.",
+    "This is the income statement only, by nature of expense. Compute and infrastructure covers both serving customers and training and research; the split between them is given only for annual and year-to-date periods (see the R&D charts).",
+    "Operating income by quarter, $M: −935, −1,200, −3,089, −2,836, −1,667, +974, −567. The third quarter of 2025 includes the $1,500M Bartz settlement, shown in the total only.",
+    "Below operating income the filing reports very large non-cash losses from revaluing convertible notes and similar instruments (for example −$59.6B in the second quarter of 2026), which drive the reported net loss (−$66.3B that quarter) and say little about the business. They are not plotted.",
+    "Cash flows are reported only for years and the nine-month period. Nine months to September 2026: operating +$6.6B, investing −$36.5B, financing +$110.7B. Full year 2025: operating −$2.6B, investing −$3.1B, financing +$20.0B. Full year 2024: −$5.7B, −$0.02B, +$7.2B.",
+    "Quarterly figures are unaudited. Personnel includes stock-based compensation ($1.1B of $1.7B in the third quarter of 2026)."
+  ],
+  "sources": [
+    {
+      "label": "Anthropic, Form S-1/A (amendment 2): quarterly consolidated statements of operations; cash flows",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    }
+  ]
+}

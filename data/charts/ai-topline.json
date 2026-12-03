@@ -188,7 +188,8 @@
           "t": "2026-10-31",
           "y": 430.4
         }
-      ]
+      ],
+      "legendText": "Nvidia data-center revenue (chips, networking, systems)"
     },
     {
       "name": "US data-center construction",
@@ -480,6 +481,12 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
     },
     {
+      "point": "Nvidia defines its data-center business by customer: the big clouds and internet companies, plus other AI data centers.",
+      "text": "Hyperscale will include revenue from the public clouds and the world’s largest consumer internet companies, while ACIE addresses our growth opportunity in diverse AI purpose-built data centers and AI factories across industries and countries.",
+      "source": "Nvidia, CFO commentary, first quarter fiscal 2027 (Form 8-K exhibit)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/q1fy27cfocommentary.htm"
+    },
+    {
       "text": "We continue to expect 2026 cash capital expenditures to be approximately $220 billion.",
       "source": "Amazon, third quarter 2026 results (Form 8-K exhibit)",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
@@ -503,7 +510,7 @@
     "Quarterly figures are multiplied by four. The construction series is the Census Bureau's seasonally adjusted annual rate, monthly.",
     "The series overlap and must not be added: much of the cloud companies' capex is spent on Nvidia chips and on data-center buildings, and much of the labs' revenue is in turn spent on cloud compute.",
     "Capex is total company capex, not AI only, and is cash purchases excluding finance leases. Other large spenders (Oracle, CoreWeave, xAI, the labs themselves, non-US companies) are left out, so it understates total AI investment.",
-    "Nvidia data-center revenue is by fiscal quarter (ending late January, April, July and October) and excludes other chip suppliers and Google's own TPUs.",
+    "Nvidia data-center revenue is Nvidia's sales of products built for data centers, grouped by who buys them rather than a physical check on where a chip ends up: GPUs and other accelerators, whole server and rack systems, networking gear (InfiniBand, Ethernet, NVLink) and related software. It excludes gaming and PC graphics cards, workstations, automotive and robotics, which Nvidia now reports as Edge Computing. Networking was about a fifth of it in early 2026 ($14.8B of $75.2B). A bit over half comes from the large cloud and consumer internet companies, so it overlaps with the capex line. It is by fiscal quarter (ending late January, April, July and October) and excludes other chip suppliers and Google's own TPUs.",
     "Census construction spending covers buildings only, not the servers and chips inside them. The latest months are preliminary and get revised.",
     "Lab revenue is a run rate (a recent month scaled to a year), mostly from press reports; see the revenue chart for sources. It leaves out Google, Microsoft and other sellers of AI services."
   ],

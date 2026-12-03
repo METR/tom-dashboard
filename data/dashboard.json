@@ -91,6 +91,7 @@
         "ai-topline",
         "capex",
         "valuations",
+        "ant-pnl",
         {
           "chart": "revenue",
           "x": {
