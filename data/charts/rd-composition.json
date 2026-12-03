@@ -1,5 +1,5 @@
 {
-  "title": "What Anthropic's R&D is made of",
+  "title": "Anthropic R&D expense split into compute and non-compute",
   "subtitle": "Annualized $B. Compute is an upper bound; non-compute is the remainder.",
   "kind": "bars",
   "stacked": true,

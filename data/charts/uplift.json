@@ -1,5 +1,5 @@
 {
-  "title": "Self-reported uplift (Anthropic staff)",
+  "title": "Self-reported productivity uplift of Anthropic staff",
   "subtitle": "Average self-reported speedup from the latest model, in staff surveys and Slack polls. Log scale.",
   "kind": "time",
   "alt": "Anthropic staff self-reported productivity uplift rising from about 1.2 times for Claude 3.7 Sonnet in February 2025 to about 12 times for an internal model in late September 2026, on a log scale, with METR's exponential fit of 3.9 times a year and its superexponential fit.",

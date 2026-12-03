@@ -14,16 +14,12 @@
 <body>
 <header class="masthead">
   <h1 id="site-title">AI progress dashboard</h1>
-  <p id="site-lede" class="lede"></p>
   <p id="site-updated" class="updated"></p>
 </header>
 <nav class="tabs" id="tabs" role="tablist" aria-label="Dashboard sections"></nav>
 <main id="main" tabindex="-1">
   <p class="loading">Loading charts.</p>
 </main>
-<footer class="foot">
-  <p>Every series is listed with its source and caveats under “Data and sources” on its chart, and on the Sources tab. Chart definitions live in <a href="data/dashboard.json">data/dashboard.json</a> and <code>data/charts/</code>.</p>
-</footer>
 <noscript><p class="loading">This dashboard needs JavaScript to draw its charts. The underlying numbers are in the data folder of the repository.</p></noscript>
 <script src="assets/vendor/chart.umd.js"></script>
 <script src="assets/app.js"></script>

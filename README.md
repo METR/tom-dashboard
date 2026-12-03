@@ -29,21 +29,23 @@ Opening `index.html` straight from disk will not work, because browsers block `f
 2. Add `"<id>"` to a tab's `panels` list in `data/dashboard.json`. To override the height or time range on one tab, use an object: `{ "chart": "<id>", "height": 300, "x": { "min": 2023, "max": 2027 } }`.
 3. Run `python3 scripts/check.py`.
 
-The Sources tab is generated from each chart's `sources` and `notes`, so it needs no separate edit.
+The Sources tab is generated from each chart's `quotes`, `sources` and `notes`, so it needs no separate edit.
 
 ## Add a tab
 
 Add an entry to `tabs` in `data/dashboard.json`:
 
 ```json
-{ "id": "compute", "title": "Compute", "columns": 2, "intro": "One sentence.", "panels": ["chart-a", "chart-b"] }
+{ "id": "compute", "title": "Compute", "columns": 2, "panels": ["chart-a", "chart-b"] }
 ```
 
 Optional keys: `ledger` (rows for a rate table, as on Overview) and `"kind": "sources"`.
 
 ## Chart file formats
 
-Every chart has `title`, `subtitle`, `kind`, `alt` (a one-sentence description for screen readers), `notes` (caveats) and `sources` (`label`, optional `url`).
+Every chart has `title`, `subtitle`, `kind`, `alt` (a one-sentence description for screen readers), `notes` (caveats), `sources` (`label`, optional `url`) and, where possible, `quotes`: verbatim passages from the sources, as `{ "text": "...", "source": "label", "url": "...", "where": "optional section" }`. Copy quotes exactly; never paraphrase inside one.
+
+Only the title, legend and chart are visible by default. The subtitle, quotes, data table, caveats and sources sit in the collapsed "Data and sources" section below the chart. Keep titles plainly descriptive (what is measured, for whom), not interpretive.
 
 ### `"kind": "time"`
 

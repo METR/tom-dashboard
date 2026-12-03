@@ -1,6 +1,6 @@
 {
-  "title": "Anthropic personnel cost, whole company",
-  "subtitle": "Annualized $B. Not split by function in the parts of the filing read so far.",
+  "title": "Anthropic personnel expense: cash pay and stock-based compensation",
+  "subtitle": "Whole company, annualized $B. The filing excerpts used here do not split it by function.",
   "kind": "bars",
   "stacked": true,
   "alt": "Stacked bars of Anthropic personnel expense split into cash and stock-based compensation. Stock-based compensation is 64 to 70 percent of the total from the second half of 2025.",

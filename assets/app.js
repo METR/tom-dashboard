@@ -15,22 +15,14 @@
       gray: '#878787', ink: '#555555', faint: '#b4b4b4', trend: '#a0a0a0',
       grid: '#e7e7e7', axis: '#c2c2c2', text: '#1a1a1a', text2: '#666666',
       surface: '#ffffff', tip: '#ffffff'
-    },
-    dark: {
-      blue: '#338ced', orange: '#e76624', aqua: '#00a888', yellow: '#d28e05',
-      magenta: '#e24d8b', green: '#0aac23', violet: '#9887ef', red: '#eb6263',
-      gray: '#9c9c9c', ink: '#c8c8c8', faint: '#5a5a5a', trend: '#6a6a6a',
-      grid: '#2b3038', axis: '#474c55', text: '#efefef', text2: '#9c9c9c',
-      surface: '#171b21', tip: '#22272e'
     }
   };
   var FONT = '"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif';
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  var darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
 
   var state = { config: null, charts: {}, live: [], tab: null };
 
-  function colors() { return PALETTE[darkQuery.matches ? 'dark' : 'light']; }
+  function colors() { return PALETTE.light; }
 
   function h(tag, attrs) {
     var node = document.createElement(tag);
@@ -390,6 +382,16 @@
     return ul;
   }
 
+  /* Verbatim passages from the sources, each with its citation. */
+  function quotesList(items) {
+    var ul = h('ul', { class: 'quotes' });
+    items.forEach(function (q) {
+      var cite = h('span', { class: 'cite' }, '\u2014 ', q.url ? h('a', { href: q.url, text: q.source }) : q.source, q.where ? ', ' + q.where : null);
+      ul.appendChild(h('li', null, h('blockquote', { text: '\u201c' + q.text + '\u201d' }), cite));
+    });
+    return ul;
+  }
+
   /* One chart panel. A chart may define toggles: checkboxes that show extra
    * series (those with a matching "group") and may widen the axes. */
   function panel(entry, c) {
@@ -450,13 +452,16 @@
       });
     }
 
-    var more = h('details', { class: 'more' }, h('summary', { text: 'Data and sources' }), tableSlot);
+    var more = h('details', { class: 'more' }, h('summary', { text: 'Data and sources' }));
+    if (base.subtitle) more.appendChild(h('p', { class: 'about', text: base.subtitle }));
+    if (base.quotes && base.quotes.length) { more.appendChild(h('h3', { text: 'What the sources say' })); more.appendChild(quotesList(base.quotes)); }
+    more.appendChild(h('h3', { text: 'Data' }));
+    more.appendChild(tableSlot);
     if (base.notes && base.notes.length) { more.appendChild(h('h3', { text: 'Caveats' })); more.appendChild(notesList(base.notes)); }
     if (base.sources && base.sources.length) { more.appendChild(h('h3', { text: 'Sources' })); more.appendChild(sourcesList(base.sources)); }
 
     var section = h('section', { class: 'panel', id: 'chart-' + base.id },
       h('h2', { text: base.title }),
-      h('p', { class: 'sub', text: base.subtitle || '' }),
       options, legendSlot, wrap, more);
     draw();
     return section;
@@ -466,15 +471,18 @@
     var table = h('table', { class: 'ledger' }, h('caption', { text: 'How fast each measure is moving' }));
     table.appendChild(h('thead', null, h('tr', null,
       h('th', { scope: 'col', text: 'Measure' }), h('th', { scope: 'col', text: 'Rate' }),
-      h('th', { scope: 'col', text: 'Window' }), h('th', { scope: 'col', class: 'basis', text: 'Basis' }))));
+      h('th', { scope: 'col', text: 'Window' }))));
     var body = h('tbody');
     rows.forEach(function (r) {
       body.appendChild(h('tr', null,
         h('th', { scope: 'row' }, r.chart ? h('a', { href: '#chart-' + r.chart, 'data-jump': r.chart, text: r.measure }) : r.measure),
-        h('td', { class: 'rate', text: r.rate }), h('td', { text: r.window }), h('td', { class: 'basis', text: r.basis })));
+        h('td', { class: 'rate', text: r.rate }), h('td', { text: r.window })));
     });
     table.appendChild(body);
-    return table;
+    var basis = h('ul');
+    rows.forEach(function (r) { if (r.basis) basis.appendChild(h('li', null, h('strong', { text: r.measure + '. ' }), r.basis)); });
+    return h('div', { class: 'ledger-wrap' }, table,
+      h('details', { class: 'more' }, h('summary', { text: 'How each rate was calculated' }), basis));
   }
 
   function sourcesTab() {
@@ -487,6 +495,7 @@
         if (!spec || seen[id]) return;
         seen[id] = true;
         var item = h('li', null, h('h2', { text: spec.title }));
+        if (spec.quotes && spec.quotes.length) { item.appendChild(h('h3', { text: 'What the sources say' })); item.appendChild(quotesList(spec.quotes)); }
         if (spec.sources && spec.sources.length) { item.appendChild(h('h3', { text: 'Sources' })); item.appendChild(sourcesList(spec.sources)); }
         if (spec.notes && spec.notes.length) { item.appendChild(h('h3', { text: 'Caveats' })); item.appendChild(notesList(spec.notes)); }
         list.appendChild(item);
@@ -506,7 +515,6 @@
     Chart.defaults.font.size = 11;
     Chart.defaults.color = c.text2;
 
-    if (tab.intro) main.appendChild(h('p', { class: 'tab-intro', text: tab.intro }));
     if (tab.ledger) main.appendChild(ledger(tab.ledger));
     if (tab.kind === 'sources') {
       main.appendChild(sourcesTab());
@@ -557,7 +565,6 @@
       state.config = config;
       document.getElementById('site-title').textContent = config.title;
       document.title = config.title;
-      document.getElementById('site-lede').textContent = config.lede || '';
       document.getElementById('site-updated').textContent = config.updated ? 'Data last updated ' + config.updated + '.' : '';
       var ids = {};
       config.tabs.forEach(function (t) {
@@ -582,9 +589,6 @@
         state.tab = tabFromHash();
         render();
       });
-      var onScheme = function () { render(); };
-      if (darkQuery.addEventListener) darkQuery.addEventListener('change', onScheme);
-      else if (darkQuery.addListener) darkQuery.addListener(onScheme);
     }).catch(function (err) {
       console.error(err);
       document.getElementById('main').textContent = 'The dashboard data could not be loaded (' + err.message + '). If you opened index.html straight from disk, serve the folder over HTTP instead: python3 -m http.server';

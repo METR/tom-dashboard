@@ -1,6 +1,5 @@
 {
   "title": "AI progress dashboard",
-  "lede": "Capabilities, revenue, usage and R&D spending for frontier AI, plotted on shared time axes so their growth rates can be compared. Every series lists its source and its weak points.",
   "updated": "3 December 2026",
   "tabs": [
     {
@@ -54,7 +53,7 @@
           "measure": "Anthropic R&D expense",
           "rate": "5.4x/yr",
           "window": "Jan-Sep 2025 to Jan-Sep 2026",
-          "basis": "S-1/A operating expenses by function. See the Anthropic R&D tab."
+          "basis": "S-1/A operating expenses by function. See the Finances tab."
         }
       ],
       "panels": [
@@ -67,21 +66,12 @@
       ]
     },
     {
-      "id": "capabilities-revenue",
-      "title": "Capabilities and revenue",
+      "id": "capabilities",
+      "title": "Capabilities",
       "columns": 1,
-      "intro": "The frontier capability index rises roughly linearly while revenue rises exponentially. The two charts share a time axis; revenue is on a log scale.",
       "panels": [
         {
           "chart": "eci",
-          "height": 300,
-          "x": {
-            "min": 2023,
-            "max": 2027.2
-          }
-        },
-        {
-          "chart": "revenue",
           "height": 320,
           "x": {
             "min": 2023,
@@ -91,10 +81,20 @@
       ]
     },
     {
+      "id": "pretraining-loss",
+      "title": "Pretraining loss",
+      "columns": 1,
+      "panels": [
+        {
+          "chart": "perplexity",
+          "height": 400
+        }
+      ]
+    },
+    {
       "id": "uplift",
       "title": "Productivity uplift",
       "columns": 1,
-      "intro": "Self-reported speedups from Anthropic staff, read off METR's figure, with the option to compare them against experimental and survey estimates from other studies.",
       "panels": [
         {
           "chart": "uplift",
@@ -110,22 +110,33 @@
       ]
     },
     {
-      "id": "anthropic-rd",
-      "title": "Anthropic R&D",
+      "id": "finances",
+      "title": "Finances",
       "columns": 2,
-      "intro": "R&D spending from Anthropic's IPO filings, with the two window averages Imas and Garicano use and the splits that can be derived from the filing. Quarterly values are differences of the cumulative figures the filing reports.",
       "panels": [
-        "rd-run-rate",
+        {
+          "chart": "revenue",
+          "height": 300,
+          "x": {
+            "min": 2023,
+            "max": 2027.2
+          }
+        },
+        {
+          "chart": "rd-run-rate",
+          "height": 300
+        },
         "rd-composition",
         "personnel",
-        "ig-growth"
+        {
+          "chart": "ig-growth"
+        }
       ]
     },
     {
       "id": "sources",
       "title": "Sources",
-      "kind": "sources",
-      "intro": "Sources and caveats for every chart on the dashboard."
+      "kind": "sources"
     }
   ]
 }

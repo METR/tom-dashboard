@@ -1,5 +1,5 @@
 {
-  "title": "Pretraining loss (OpenAI)",
+  "title": "Pretraining loss on OpenAI's code evaluation set",
   "subtitle": "Base-model log-perplexity on OpenAI's held-out code set. Lower is better.",
   "kind": "time",
   "alt": "OpenAI base-model log-perplexity falling from about 0.99 for GPT-3.5 in 2022 to about 0.76 for GPT-6.2 Astra in November 2026, with most of the decline in 2026.",

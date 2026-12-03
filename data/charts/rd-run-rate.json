@@ -1,5 +1,5 @@
 {
-  "title": "Anthropic R&D expense, annualized",
+  "title": "Anthropic R&D expense and cost of revenue, annualized",
   "subtitle": "Each reported period scaled to a yearly rate, $B, log scale.",
   "kind": "time",
   "alt": "Anthropic annualized R&D expense rising from about 0.4 billion dollars in 2023 to 38 billion in the third quarter of 2026 on a log scale, with Imas and Garicano's two window averages of 3.55 and 22 billion and cost of revenue for comparison.",

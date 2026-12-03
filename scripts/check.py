@@ -130,6 +130,11 @@ def main():
                 bad(where, "a source has no label")
             if src.get("url") and not src["url"].startswith("https://"):
                 bad(where, f"source url is not https: {src['url']}")
+        for q in spec.get("quotes", []):
+            if not q.get("text") or not q.get("source"):
+                bad(where, "a quote needs text and source")
+            if q.get("url") and not q["url"].startswith("https://"):
+                bad(where, f"quote url is not https: {q['url']}")
         kind = spec.get("kind")
         if kind == "time":
             check_time(where, spec)
