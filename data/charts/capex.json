@@ -1,0 +1,478 @@
+{
+  "title": "Hyperscaler capex by company",
+  "rate": "2.1x/yr",
+  "subtitle": "Cash capital expenditure per quarter, $B, from each company's cash-flow statement.",
+  "kind": "time",
+  "alt": "Quarterly capital expenditure of Amazon, Alphabet, Microsoft, Meta and Oracle from 2022 to the third quarter of 2026. The four largest together rose from 36 billion dollars a quarter in early 2022 to 202 billion in the third quarter of 2026.",
+  "x": {
+    "min": 2022,
+    "max": 2027.1
+  },
+  "y": {
+    "min": 0,
+    "max": 80,
+    "prefix": "$",
+    "suffix": "B"
+  },
+  "series": [
+    {
+      "name": "Amazon",
+      "color": "yellow",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2022-03-31",
+          "y": 15.0
+        },
+        {
+          "t": "2022-06-30",
+          "y": 15.7
+        },
+        {
+          "t": "2022-09-30",
+          "y": 16.4
+        },
+        {
+          "t": "2022-12-31",
+          "y": 16.6
+        },
+        {
+          "t": "2023-03-31",
+          "y": 14.2
+        },
+        {
+          "t": "2023-06-30",
+          "y": 11.5
+        },
+        {
+          "t": "2023-09-30",
+          "y": 12.5
+        },
+        {
+          "t": "2023-12-31",
+          "y": 14.6
+        },
+        {
+          "t": "2024-03-31",
+          "y": 14.9
+        },
+        {
+          "t": "2024-06-30",
+          "y": 17.6
+        },
+        {
+          "t": "2024-09-30",
+          "y": 22.6
+        },
+        {
+          "t": "2024-12-31",
+          "y": 27.8
+        },
+        {
+          "t": "2025-03-31",
+          "y": 25.0
+        },
+        {
+          "t": "2025-06-30",
+          "y": 32.2
+        },
+        {
+          "t": "2025-09-30",
+          "y": 35.1
+        },
+        {
+          "t": "2025-12-31",
+          "y": 39.5
+        },
+        {
+          "t": "2026-03-31",
+          "y": 44.2
+        },
+        {
+          "t": "2026-06-30",
+          "y": 54.2
+        },
+        {
+          "t": "2026-09-30",
+          "y": 77.3
+        }
+      ]
+    },
+    {
+      "name": "Alphabet",
+      "color": "aqua",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2022-03-31",
+          "y": 9.8
+        },
+        {
+          "t": "2022-06-30",
+          "y": 6.8
+        },
+        {
+          "t": "2022-09-30",
+          "y": 7.3
+        },
+        {
+          "t": "2022-12-31",
+          "y": 7.6
+        },
+        {
+          "t": "2023-03-31",
+          "y": 6.3
+        },
+        {
+          "t": "2023-06-30",
+          "y": 6.9
+        },
+        {
+          "t": "2023-09-30",
+          "y": 8.1
+        },
+        {
+          "t": "2023-12-31",
+          "y": 11.0
+        },
+        {
+          "t": "2024-03-31",
+          "y": 12.0
+        },
+        {
+          "t": "2024-06-30",
+          "y": 13.2
+        },
+        {
+          "t": "2024-09-30",
+          "y": 13.1
+        },
+        {
+          "t": "2024-12-31",
+          "y": 14.3
+        },
+        {
+          "t": "2025-03-31",
+          "y": 17.2
+        },
+        {
+          "t": "2025-06-30",
+          "y": 22.4
+        },
+        {
+          "t": "2025-09-30",
+          "y": 24.0
+        },
+        {
+          "t": "2025-12-31",
+          "y": 27.9
+        },
+        {
+          "t": "2026-03-31",
+          "y": 35.7
+        },
+        {
+          "t": "2026-06-30",
+          "y": 44.9
+        },
+        {
+          "t": "2026-09-30",
+          "y": 51.4
+        }
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "color": "green",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2022-03-31",
+          "y": 5.3
+        },
+        {
+          "t": "2022-06-30",
+          "y": 6.9
+        },
+        {
+          "t": "2022-09-30",
+          "y": 6.3
+        },
+        {
+          "t": "2022-12-31",
+          "y": 6.3
+        },
+        {
+          "t": "2023-03-31",
+          "y": 6.6
+        },
+        {
+          "t": "2023-06-30",
+          "y": 8.9
+        },
+        {
+          "t": "2023-09-30",
+          "y": 9.9
+        },
+        {
+          "t": "2023-12-31",
+          "y": 9.7
+        },
+        {
+          "t": "2024-03-31",
+          "y": 11.0
+        },
+        {
+          "t": "2024-06-30",
+          "y": 13.9
+        },
+        {
+          "t": "2024-09-30",
+          "y": 14.9
+        },
+        {
+          "t": "2024-12-31",
+          "y": 15.8
+        },
+        {
+          "t": "2025-03-31",
+          "y": 16.7
+        },
+        {
+          "t": "2025-06-30",
+          "y": 17.1
+        },
+        {
+          "t": "2025-09-30",
+          "y": 19.4
+        },
+        {
+          "t": "2025-12-31",
+          "y": 29.9
+        },
+        {
+          "t": "2026-03-31",
+          "y": 30.9
+        },
+        {
+          "t": "2026-06-30",
+          "y": 35.8
+        },
+        {
+          "t": "2026-09-30",
+          "y": 39.4
+        }
+      ]
+    },
+    {
+      "name": "Meta",
+      "color": "violet",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2022-03-31",
+          "y": 5.4
+        },
+        {
+          "t": "2022-06-30",
+          "y": 7.6
+        },
+        {
+          "t": "2022-09-30",
+          "y": 9.4
+        },
+        {
+          "t": "2022-12-31",
+          "y": 8.8
+        },
+        {
+          "t": "2023-03-31",
+          "y": 6.8
+        },
+        {
+          "t": "2023-06-30",
+          "y": 6.1
+        },
+        {
+          "t": "2023-09-30",
+          "y": 6.5
+        },
+        {
+          "t": "2023-12-31",
+          "y": 7.6
+        },
+        {
+          "t": "2024-03-31",
+          "y": 6.4
+        },
+        {
+          "t": "2024-06-30",
+          "y": 8.2
+        },
+        {
+          "t": "2024-09-30",
+          "y": 8.3
+        },
+        {
+          "t": "2024-12-31",
+          "y": 14.4
+        },
+        {
+          "t": "2025-03-31",
+          "y": 12.9
+        },
+        {
+          "t": "2025-06-30",
+          "y": 16.5
+        },
+        {
+          "t": "2025-09-30",
+          "y": 18.8
+        },
+        {
+          "t": "2025-12-31",
+          "y": 21.4
+        },
+        {
+          "t": "2026-03-31",
+          "y": 19.0
+        },
+        {
+          "t": "2026-06-30",
+          "y": 30.1
+        },
+        {
+          "t": "2026-09-30",
+          "y": 33.9
+        }
+      ]
+    },
+    {
+      "name": "Oracle",
+      "legendText": "Oracle (fiscal quarters)",
+      "color": "red",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2022-02-28",
+          "y": 1.1
+        },
+        {
+          "t": "2022-05-31",
+          "y": 1.4
+        },
+        {
+          "t": "2022-08-31",
+          "y": 1.7
+        },
+        {
+          "t": "2022-11-30",
+          "y": 2.4
+        },
+        {
+          "t": "2023-02-28",
+          "y": 2.6
+        },
+        {
+          "t": "2023-05-31",
+          "y": 1.9
+        },
+        {
+          "t": "2023-08-31",
+          "y": 1.3
+        },
+        {
+          "t": "2023-11-30",
+          "y": 1.1
+        },
+        {
+          "t": "2024-02-29",
+          "y": 1.7
+        },
+        {
+          "t": "2024-05-31",
+          "y": 2.8
+        },
+        {
+          "t": "2024-08-31",
+          "y": 2.3
+        },
+        {
+          "t": "2024-11-30",
+          "y": 4.0
+        },
+        {
+          "t": "2025-02-28",
+          "y": 5.9
+        },
+        {
+          "t": "2025-05-31",
+          "y": 9.1
+        },
+        {
+          "t": "2025-08-31",
+          "y": 8.5
+        },
+        {
+          "t": "2025-11-30",
+          "y": 12.0
+        },
+        {
+          "t": "2026-02-28",
+          "y": 18.6
+        },
+        {
+          "t": "2026-05-31",
+          "y": 16.5
+        },
+        {
+          "t": "2026-08-31",
+          "y": 28.5
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "text": "We continue to expect 2026 cash capital expenditures to be approximately $220 billion.",
+      "source": "Amazon, third quarter 2026 results (Form 8-K exhibit)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+      "point": "Amazon expects about $220B of cash capex in 2026…"
+    },
+    {
+      "text": "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $135-145 billion",
+      "source": "Meta, third quarter 2026 results (Form 8-K exhibit)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+      "point": "…and Meta $135B to $145B."
+    }
+  ],
+  "notes": [
+    "Growth rate in the title: 2.1x, the four largest companies' combined capex in the third quarter of 2026 ($201.9B) over the third quarter of 2025 ($97.3B).",
+    "This is all capital expenditure, not AI only. Amazon's figure covers the whole company, including warehouses and logistics.",
+    "Cash purchases of property and equipment only. Microsoft and Meta also acquire data-centre capacity through finance leases, which their headline capex figures include and this series does not.",
+    "About half the quarters are reported directly; the rest (every fourth quarter, and some second and third quarters) are our differences of the year-to-date figures in the filings.",
+    "Oracle's fiscal quarters end in February, May, August and November."
+  ],
+  "sources": [
+    {
+      "label": "SEC XBRL, Amazon: purchases of property and equipment",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/PaymentsToAcquireProductiveAssets.json"
+    },
+    {
+      "label": "SEC XBRL, Alphabet: purchases of property and equipment",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+    },
+    {
+      "label": "SEC XBRL, Microsoft: additions to property and equipment",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+    },
+    {
+      "label": "SEC XBRL, Meta: purchases of property and equipment",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+    },
+    {
+      "label": "SEC XBRL, Oracle: capital expenditures",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001341439/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+    }
+  ]
+}

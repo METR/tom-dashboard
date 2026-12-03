@@ -462,7 +462,7 @@
     var ref = typeof entry === 'string' ? { chart: entry } : entry;
     var base = state.charts[ref.chart];
     if (!base) return h('section', { class: 'panel' }, h('h2', { text: ref.chart }), h('p', { class: 'sub', text: 'Chart file data/charts/' + ref.chart + '.json could not be loaded.' }));
-    var height = ref.height || (tab && tab.height) || base.height || 210;
+    var height = ref.height || (tab && tab.height) || base.height || 170;
     var toggles = base.toggles || [];
     var shown = {};
     (ref.show || []).forEach(function (id) { shown[id] = true; });
@@ -479,7 +479,7 @@
         if (t.y) Object.assign(spec.y, t.y);
         if (t.hideLabels) spec.hideLabels = true;
       });
-      if (tab && tab.compact) spec.hideLabels = true;
+      if (tab && tab.hideLabels) spec.hideLabels = true;
       return spec;
     }
 
@@ -529,7 +529,7 @@
 
     var section = h('section', { class: 'panel', id: 'chart-' + base.id },
       heading(base, tab),
-      options, legendSlot, wrap, more);
+      options, wrap, legendSlot, more);
     draw();
     return section;
   }
@@ -567,7 +567,7 @@
     if (tab.kind === 'sources') {
       main.appendChild(sourcesTab());
     } else {
-      var grid = h('div', { class: 'grid' + (tab.compact ? ' compact' : ''), style: '--cols:' + (tab.columns || 2) });
+      var grid = h('div', { class: 'grid', style: '--cols:' + (tab.columns || 3) });
       main.appendChild(grid);
       (tab.panels || []).forEach(function (entry) { grid.appendChild(panel(entry, c, tab)); });
     }

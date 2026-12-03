@@ -1,0 +1,540 @@
+{
+  "title": "AI investment vs AI revenue",
+  "rate": "capex 2.1x/yr",
+  "subtitle": "Annualized, $B, log scale: capex of the four largest cloud companies, Nvidia data-center revenue, US data-center construction, and OpenAI + Anthropic revenue run rate.",
+  "kind": "time",
+  "alt": "Four annualized series on a log scale from 2022 to late 2026: combined capital expenditure of Amazon, Alphabet, Microsoft and Meta rising from 142 to 808 billion dollars; Nvidia data-center revenue from 15 to 430 billion; US data-center construction from 11 to 105 billion; and OpenAI plus Anthropic revenue run rate from 2 billion in 2024 to about 137 billion.",
+  "x": {
+    "min": 2022,
+    "max": 2027.1
+  },
+  "y": {
+    "scale": "log",
+    "min": 1,
+    "max": 1500,
+    "ticks": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "prefix": "$",
+    "suffix": "B"
+  },
+  "series": [
+    {
+      "name": "Big-4 capex",
+      "legendText": "Capex: Amazon, Alphabet, Microsoft, Meta",
+      "role": "primary",
+      "color": "blue",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2022-03-31",
+          "y": 142
+        },
+        {
+          "t": "2022-06-30",
+          "y": 148
+        },
+        {
+          "t": "2022-09-30",
+          "y": 157
+        },
+        {
+          "t": "2022-12-31",
+          "y": 157
+        },
+        {
+          "t": "2023-03-31",
+          "y": 136
+        },
+        {
+          "t": "2023-06-30",
+          "y": 134
+        },
+        {
+          "t": "2023-09-30",
+          "y": 148
+        },
+        {
+          "t": "2023-12-31",
+          "y": 172
+        },
+        {
+          "t": "2024-03-31",
+          "y": 177
+        },
+        {
+          "t": "2024-06-30",
+          "y": 211
+        },
+        {
+          "t": "2024-09-30",
+          "y": 235
+        },
+        {
+          "t": "2024-12-31",
+          "y": 289
+        },
+        {
+          "t": "2025-03-31",
+          "y": 288
+        },
+        {
+          "t": "2025-06-30",
+          "y": 353
+        },
+        {
+          "t": "2025-09-30",
+          "y": 389
+        },
+        {
+          "t": "2025-12-31",
+          "y": 475
+        },
+        {
+          "t": "2026-03-31",
+          "y": 519
+        },
+        {
+          "t": "2026-06-30",
+          "y": 660
+        },
+        {
+          "t": "2026-09-30",
+          "y": 808
+        }
+      ]
+    },
+    {
+      "name": "Nvidia data-center revenue",
+      "color": "green",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2022-04-30",
+          "y": 15.0
+        },
+        {
+          "t": "2022-07-31",
+          "y": 15.2
+        },
+        {
+          "t": "2022-10-31",
+          "y": 15.3
+        },
+        {
+          "t": "2023-01-31",
+          "y": 14.5
+        },
+        {
+          "t": "2023-04-30",
+          "y": 17.1
+        },
+        {
+          "t": "2023-07-31",
+          "y": 41.3
+        },
+        {
+          "t": "2023-10-31",
+          "y": 58.1
+        },
+        {
+          "t": "2024-01-31",
+          "y": 73.6
+        },
+        {
+          "t": "2024-04-30",
+          "y": 90.3
+        },
+        {
+          "t": "2024-07-31",
+          "y": 105.1
+        },
+        {
+          "t": "2024-10-31",
+          "y": 123.1
+        },
+        {
+          "t": "2025-01-31",
+          "y": 142.3
+        },
+        {
+          "t": "2025-04-30",
+          "y": 156.4
+        },
+        {
+          "t": "2025-07-31",
+          "y": 164.4
+        },
+        {
+          "t": "2025-10-31",
+          "y": 204.9
+        },
+        {
+          "t": "2026-01-31",
+          "y": 249.3
+        },
+        {
+          "t": "2026-04-30",
+          "y": 301.0
+        },
+        {
+          "t": "2026-07-31",
+          "y": 356.1
+        },
+        {
+          "t": "2026-10-31",
+          "y": 430.4
+        }
+      ]
+    },
+    {
+      "name": "US data-center construction",
+      "color": "gray",
+      "marker": "none",
+      "points": [
+        {
+          "t": "2022-01-15",
+          "y": 11.0
+        },
+        {
+          "t": "2022-02-15",
+          "y": 10.6
+        },
+        {
+          "t": "2022-03-15",
+          "y": 11.3
+        },
+        {
+          "t": "2022-04-15",
+          "y": 12.2
+        },
+        {
+          "t": "2022-05-15",
+          "y": 12.1
+        },
+        {
+          "t": "2022-06-15",
+          "y": 12.2
+        },
+        {
+          "t": "2022-07-15",
+          "y": 12.8
+        },
+        {
+          "t": "2022-08-15",
+          "y": 13.1
+        },
+        {
+          "t": "2022-09-15",
+          "y": 14.6
+        },
+        {
+          "t": "2022-10-15",
+          "y": 12.8
+        },
+        {
+          "t": "2022-11-15",
+          "y": 13.9
+        },
+        {
+          "t": "2022-12-15",
+          "y": 14.2
+        },
+        {
+          "t": "2023-01-15",
+          "y": 15.6
+        },
+        {
+          "t": "2023-02-15",
+          "y": 17.9
+        },
+        {
+          "t": "2023-03-15",
+          "y": 18.0
+        },
+        {
+          "t": "2023-04-15",
+          "y": 17.9
+        },
+        {
+          "t": "2023-05-15",
+          "y": 18.2
+        },
+        {
+          "t": "2023-06-15",
+          "y": 18.7
+        },
+        {
+          "t": "2023-07-15",
+          "y": 19.6
+        },
+        {
+          "t": "2023-08-15",
+          "y": 20.5
+        },
+        {
+          "t": "2023-09-15",
+          "y": 21.3
+        },
+        {
+          "t": "2023-10-15",
+          "y": 23.7
+        },
+        {
+          "t": "2023-11-15",
+          "y": 23.9
+        },
+        {
+          "t": "2023-12-15",
+          "y": 24.2
+        },
+        {
+          "t": "2024-01-15",
+          "y": 26.4
+        },
+        {
+          "t": "2024-02-15",
+          "y": 28.3
+        },
+        {
+          "t": "2024-03-15",
+          "y": 30.2
+        },
+        {
+          "t": "2024-04-15",
+          "y": 28.1
+        },
+        {
+          "t": "2024-05-15",
+          "y": 32.3
+        },
+        {
+          "t": "2024-06-15",
+          "y": 35.3
+        },
+        {
+          "t": "2024-07-15",
+          "y": 36.1
+        },
+        {
+          "t": "2024-08-15",
+          "y": 36.7
+        },
+        {
+          "t": "2024-09-15",
+          "y": 37.6
+        },
+        {
+          "t": "2024-10-15",
+          "y": 40.0
+        },
+        {
+          "t": "2024-11-15",
+          "y": 41.0
+        },
+        {
+          "t": "2024-12-15",
+          "y": 44.7
+        },
+        {
+          "t": "2025-01-15",
+          "y": 45.3
+        },
+        {
+          "t": "2025-02-15",
+          "y": 46.4
+        },
+        {
+          "t": "2025-03-15",
+          "y": 46.6
+        },
+        {
+          "t": "2025-04-15",
+          "y": 52.8
+        },
+        {
+          "t": "2025-05-15",
+          "y": 48.2
+        },
+        {
+          "t": "2025-06-15",
+          "y": 46.9
+        },
+        {
+          "t": "2025-07-15",
+          "y": 47.8
+        },
+        {
+          "t": "2025-08-15",
+          "y": 49.1
+        },
+        {
+          "t": "2025-09-15",
+          "y": 50.7
+        },
+        {
+          "t": "2025-10-15",
+          "y": 54.3
+        },
+        {
+          "t": "2025-11-15",
+          "y": 53.0
+        },
+        {
+          "t": "2025-12-15",
+          "y": 55.5
+        },
+        {
+          "t": "2026-01-15",
+          "y": 56.2
+        },
+        {
+          "t": "2026-02-15",
+          "y": 57.4
+        },
+        {
+          "t": "2026-03-15",
+          "y": 58.1
+        },
+        {
+          "t": "2026-04-15",
+          "y": 61.9
+        },
+        {
+          "t": "2026-05-15",
+          "y": 65.7
+        },
+        {
+          "t": "2026-06-15",
+          "y": 72.7
+        },
+        {
+          "t": "2026-07-15",
+          "y": 80.7
+        },
+        {
+          "t": "2026-08-15",
+          "y": 89.7
+        },
+        {
+          "t": "2026-09-15",
+          "y": 97.4
+        },
+        {
+          "t": "2026-10-15",
+          "y": 105.2,
+          "note": "Preliminary"
+        }
+      ]
+    },
+    {
+      "name": "OpenAI + Anthropic revenue run rate",
+      "legendText": "OpenAI + Anthropic revenue",
+      "color": "orange",
+      "marker": "circle",
+      "size": 2.5,
+      "points": [
+        {
+          "t": "2024-01-01",
+          "y": 2.1
+        },
+        {
+          "t": "2025-01-01",
+          "y": 6.5
+        },
+        {
+          "t": "2025-08-01",
+          "y": 18
+        },
+        {
+          "t": "2026-01-01",
+          "y": 30
+        },
+        {
+          "t": "2026-03-31",
+          "y": 55
+        },
+        {
+          "t": "2026-08-15",
+          "y": 105
+        },
+        {
+          "t": "2026-09-30",
+          "y": 121
+        },
+        {
+          "t": "2026-10-31",
+          "y": 137
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "point": "Nvidia's data-center revenue, the largest single line of AI hardware spending, more than doubled in a year to $107.6B a quarter.",
+      "text": "Data Center revenue of $107.6 billion, up 110% from a year ago",
+      "source": "Nvidia, third quarter fiscal 2027 results (Form 8-K exhibit)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
+    },
+    {
+      "text": "We continue to expect 2026 cash capital expenditures to be approximately $220 billion.",
+      "source": "Amazon, third quarter 2026 results (Form 8-K exhibit)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+      "point": "The cloud companies are guiding to still higher spending: Amazon alone expects about $220B of cash capex in 2026."
+    },
+    {
+      "point": "Revenue at the two largest labs passed a $100B annual rate in mid-2026, and one estimate puts the whole generative-AI industry at about $175B.",
+      "text": "Exponential View’s estimate of the total deduplicated revenue of the entire generative AI industry was around $175 billion annualized run rate as of June 2026",
+      "source": "Epoch AI, An update on AI’s most important number (27 August 2026)",
+      "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number"
+    },
+    {
+      "point": "Anthropic alone has committed about $900B to future compute and infrastructure.",
+      "text": "with an aggregate committed spend of approximately $900.9 billion, substantially all of which is related to compute and infrastructure",
+      "source": "Anthropic, Form S-1/A (amendment 2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    }
+  ],
+  "notes": [
+    "Growth rate in the title: 2.1x, big-4 capex in the third quarter of 2026 ($201.9B, or $808B annualized) over a year earlier ($97.3B). Over the same year Nvidia data-center revenue grew 2.1x and US data-center construction about 2x.",
+    "Quarterly figures are multiplied by four. The construction series is the Census Bureau's seasonally adjusted annual rate, monthly.",
+    "The series overlap and must not be added: much of the cloud companies' capex is spent on Nvidia chips and on data-center buildings, and much of the labs' revenue is in turn spent on cloud compute.",
+    "Capex is total company capex, not AI only, and is cash purchases excluding finance leases. Other large spenders (Oracle, CoreWeave, xAI, the labs themselves, non-US companies) are left out, so it understates total AI investment.",
+    "Nvidia data-center revenue is by fiscal quarter (ending late January, April, July and October) and excludes other chip suppliers and Google's own TPUs.",
+    "Census construction spending covers buildings only, not the servers and chips inside them. The latest months are preliminary and get revised.",
+    "Lab revenue is a run rate (a recent month scaled to a year), mostly from press reports; see the revenue chart for sources. It leaves out Google, Microsoft and other sellers of AI services."
+  ],
+  "sources": [
+    {
+      "label": "SEC XBRL, Amazon: purchases of property and equipment",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001018724/us-gaap/PaymentsToAcquireProductiveAssets.json"
+    },
+    {
+      "label": "SEC XBRL, Alphabet: purchases of property and equipment",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001652044/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+    },
+    {
+      "label": "SEC XBRL, Microsoft: additions to property and equipment",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000789019/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+    },
+    {
+      "label": "SEC XBRL, Meta: purchases of property and equipment",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001326801/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+    },
+    {
+      "label": "Nvidia, CFO commentary, third quarter fiscal 2027 (data-center revenue by quarter; one per quarter on EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm"
+    },
+    {
+      "label": "US Census Bureau, private construction spending, seasonally adjusted annual rate (\"Data center\" column)",
+      "url": "https://www.census.gov/construction/c30/xlsx/privsatime.xlsx"
+    },
+    {
+      "label": "Epoch AI, Data on AI companies (lab revenue reports with a source for each)",
+      "url": "https://epoch.ai/data/ai-companies"
+    }
+  ]
+}

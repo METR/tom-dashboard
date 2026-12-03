@@ -11,60 +11,47 @@
         "perplexity",
         "uplift",
         "revenue",
+        "ai-topline",
+        "valuations",
         {
           "chart": "rd-run-rate",
           "omit": [
             "Imas & Garicano window 1 average",
             "Imas & Garicano window 2 average"
           ]
-        }
+        },
+        "ramp",
+        "google-tokens"
       ],
-      "compact": true,
-      "height": 160,
-      "linkCharts": true
+      "linkCharts": true,
+      "hideLabels": true
     },
     {
       "id": "capabilities",
       "title": "Capabilities",
-      "columns": 2,
+      "columns": 3,
       "panels": [
-        {
-          "chart": "eci",
-          "height": 280
-        },
-        {
-          "chart": "aeci",
-          "height": 280
-        },
-        {
-          "chart": "oeci",
-          "height": 280
-        },
-        {
-          "chart": "gci",
-          "height": 280
-        }
+        "eci",
+        "aeci",
+        "oeci",
+        "gci"
       ]
     },
     {
       "id": "pretraining-loss",
       "title": "Pretraining loss",
-      "columns": 1,
+      "columns": 3,
       "panels": [
-        {
-          "chart": "perplexity",
-          "height": 400
-        }
+        "perplexity"
       ]
     },
     {
       "id": "uplift",
       "title": "Productivity uplift",
-      "columns": 1,
+      "columns": 3,
       "panels": [
         {
           "chart": "uplift",
-          "height": 400,
           "show": [
             "literature"
           ],
@@ -78,48 +65,43 @@
     {
       "id": "usage",
       "title": "Usage",
-      "columns": 2,
+      "columns": 3,
       "panels": [
         {
           "chart": "revenue",
-          "height": 300,
           "x": {
             "min": 2023,
             "max": 2027.2
           }
         },
-        {
-          "chart": "wau",
-          "height": 300
-        },
-        {
-          "chart": "hours",
-          "height": 300
-        }
+        "wau",
+        "hours",
+        "gemini-mau",
+        "google-tokens",
+        "ramp",
+        "btos",
+        "gallup"
       ]
     },
     {
       "id": "finances",
       "title": "Finances",
-      "columns": 2,
+      "columns": 3,
       "panels": [
+        "ai-topline",
+        "capex",
+        "valuations",
         {
           "chart": "revenue",
-          "height": 300,
           "x": {
             "min": 2023,
             "max": 2027.2
           }
         },
-        {
-          "chart": "rd-run-rate",
-          "height": 300
-        },
+        "rd-run-rate",
         "rd-composition",
         "personnel",
-        {
-          "chart": "ig-growth"
-        }
+        "ig-growth"
       ]
     },
     {

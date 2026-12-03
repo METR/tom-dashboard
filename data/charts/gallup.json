@@ -1,0 +1,152 @@
+{
+  "title": "US employees using AI at work (Gallup)",
+  "rate": "+9 pts/yr",
+  "subtitle": "Share of US employees who say they use AI in their role, by frequency.",
+  "kind": "time",
+  "alt": "Share of US employees using AI at work in Gallup surveys from May 2023 to August 2026: daily use rose from 4% to 16%, use a few times a week or more from 11% to 32%, and any use from 21% to 53%.",
+  "x": {
+    "min": 2023.2,
+    "max": 2027.1
+  },
+  "y": {
+    "min": 0,
+    "max": 60,
+    "suffix": "%"
+  },
+  "series": [
+    {
+      "name": "A few times a year or more",
+      "color": "gray",
+      "points": [
+        {
+          "t": "2023-05-01",
+          "y": 21
+        },
+        {
+          "t": "2024-05-01",
+          "y": 27
+        },
+        {
+          "t": "2025-05-01",
+          "y": 40
+        },
+        {
+          "t": "2025-08-01",
+          "y": 45
+        },
+        {
+          "t": "2025-11-01",
+          "y": 46
+        },
+        {
+          "t": "2026-02-01",
+          "y": 50
+        },
+        {
+          "t": "2026-05-01",
+          "y": 52
+        },
+        {
+          "t": "2026-08-01",
+          "y": 53
+        }
+      ]
+    },
+    {
+      "name": "A few times a week or more",
+      "role": "primary",
+      "color": "blue",
+      "points": [
+        {
+          "t": "2023-05-01",
+          "y": 11
+        },
+        {
+          "t": "2024-05-01",
+          "y": 12
+        },
+        {
+          "t": "2025-05-01",
+          "y": 19
+        },
+        {
+          "t": "2025-08-01",
+          "y": 23
+        },
+        {
+          "t": "2025-11-01",
+          "y": 26
+        },
+        {
+          "t": "2026-02-01",
+          "y": 28
+        },
+        {
+          "t": "2026-05-01",
+          "y": 30
+        },
+        {
+          "t": "2026-08-01",
+          "y": 32
+        }
+      ]
+    },
+    {
+      "name": "Daily",
+      "color": "orange",
+      "points": [
+        {
+          "t": "2023-05-01",
+          "y": 4
+        },
+        {
+          "t": "2024-05-01",
+          "y": 4
+        },
+        {
+          "t": "2025-05-01",
+          "y": 8
+        },
+        {
+          "t": "2025-08-01",
+          "y": 10
+        },
+        {
+          "t": "2025-11-01",
+          "y": 12
+        },
+        {
+          "t": "2026-02-01",
+          "y": 13
+        },
+        {
+          "t": "2026-05-01",
+          "y": 15
+        },
+        {
+          "t": "2026-08-01",
+          "y": 16
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "point": "About a third of US employees use AI at work at least a few times a week, and one in six use it daily.",
+      "text": "As of August 2026, 16% of U.S. employees use AI daily in their role, 32% use it a few times a week or more, and 53% use it a few times a year or more.",
+      "source": "Gallup, Indicator: Artificial Intelligence",
+      "url": "https://www.gallup.com/699797/indicator-artificial-intelligence.aspx"
+    }
+  ],
+  "notes": [
+    "Growth rate in the title: +9 points over August 2025 to August 2026 in the share using AI a few times a week or more (23% to 32%). Daily use rose 6 points over the same year.",
+    "Self-reported by employees in Gallup's workforce panel; people may not recognise AI built into other software as AI use. Gallup labels each survey with the month its fieldwork ended.",
+    "The survey was annual until 2025 and quarterly since, so the early line joins points a year apart."
+  ],
+  "sources": [
+    {
+      "label": "Gallup, Indicator: Artificial Intelligence (trend table and survey methods)",
+      "url": "https://www.gallup.com/699797/indicator-artificial-intelligence.aspx"
+    }
+  ]
+}

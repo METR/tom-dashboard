@@ -1,0 +1,108 @@
+{
+  "title": "Gemini app monthly users",
+  "rate": "1.5x/yr",
+  "subtitle": "Company-reported milestones, millions of monthly active users.",
+  "kind": "time",
+  "alt": "Gemini app monthly active users rising from 400 million in May 2025 to one billion in October 2026.",
+  "x": {
+    "min": 2025.2,
+    "max": 2027.1
+  },
+  "y": {
+    "min": 0,
+    "max": 1100,
+    "suffix": "M"
+  },
+  "series": [
+    {
+      "name": "Gemini app monthly active users",
+      "role": "primary",
+      "color": "aqua",
+      "points": [
+        {
+          "t": "2025-05-20",
+          "y": 400
+        },
+        {
+          "t": "2025-07-23",
+          "y": 450
+        },
+        {
+          "t": "2025-10-29",
+          "y": 650
+        },
+        {
+          "t": "2026-02-04",
+          "y": 750
+        },
+        {
+          "t": "2026-05-19",
+          "y": 900
+        },
+        {
+          "t": "2026-07-22",
+          "y": 950
+        },
+        {
+          "t": "2026-10-28",
+          "y": 1000,
+          "note": "Stated as \"one billion users\", without saying monthly active"
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "point": "The Gemini app had 400 million monthly users in May 2025 and more than 900 million a year later.",
+      "text": "Last year at I/O, the Gemini app had 400 million monthly active users. Today, we’ve surpassed 900 million, more than doubling in a year.",
+      "source": "Sundar Pichai, Google I/O 2026 keynote (19 May 2026)",
+      "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/"
+    },
+    {
+      "point": "Google put it at one billion users in October 2026.",
+      "text": "The Gemini app is now at one billion users and is the fastest-growing product in Google’s history.",
+      "source": "Sundar Pichai, Alphabet Q3 2026 earnings call remarks (28 October 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+    }
+  ],
+  "notes": [
+    "Growth rate in the title: 1.5x over October 2025 to October 2026 (650 million to one billion).",
+    "Each point is a threshold Google announced (\"over 650 million\"), dated at the announcement, not a measurement at that date.",
+    "Monthly users are a looser measure than the weekly users OpenAI reports for ChatGPT, so the two are not directly comparable. The count covers the Gemini app only, not AI features in Search or Workspace.",
+    "The October 2026 statement says \"users\", not \"monthly active users\"."
+  ],
+  "sources": [
+    {
+      "label": "Sundar Pichai, Alphabet Q2 2025 earnings call remarks (23 July 2025)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2025/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q3 2025 earnings call remarks (29 October 2025)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2025/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q4 2025 earnings call remarks (4 February 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q1 2026 earnings call remarks (29 April 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2026/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q2 2026 earnings call remarks (22 July 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q3 2026 earnings call remarks (28 October 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+    },
+    {
+      "label": "Sundar Pichai, Google I/O 2025 keynote (20 May 2025)",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/io-2025-keynote/"
+    },
+    {
+      "label": "Sundar Pichai, Google I/O 2026 keynote (19 May 2026)",
+      "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/"
+    }
+  ]
+}

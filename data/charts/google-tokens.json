@@ -1,0 +1,158 @@
+{
+  "title": "Google tokens processed",
+  "rate": "6.7x/yr",
+  "subtitle": "Tokens processed per month, trillions, log scale: all Google surfaces, and customer API use alone.",
+  "kind": "time",
+  "alt": "Tokens Google processes each month across all its products rising from 9.7 trillion in May 2024 to over 3,200 trillion in May 2026 on a log scale; tokens through its model APIs rising from about 300 trillion a month in October 2025 to about 1,400 trillion in October 2026.",
+  "x": {
+    "min": 2024.2,
+    "max": 2027.1
+  },
+  "y": {
+    "scale": "log",
+    "min": 5,
+    "max": 6000,
+    "ticks": [
+      10,
+      100,
+      1000
+    ],
+    "suffix": "T"
+  },
+  "series": [
+    {
+      "name": "All Google surfaces",
+      "role": "primary",
+      "color": "aqua",
+      "points": [
+        {
+          "t": "2024-05-14",
+          "y": 9.7,
+          "note": "Stated retrospectively at I/O 2025 (\"this time last year\")"
+        },
+        {
+          "t": "2025-05-20",
+          "y": 480
+        },
+        {
+          "t": "2025-07-23",
+          "y": 980
+        },
+        {
+          "t": "2025-10-29",
+          "y": 1300
+        },
+        {
+          "t": "2026-05-19",
+          "y": 3200
+        }
+      ]
+    },
+    {
+      "name": "Model APIs (customers)",
+      "legendText": "Model APIs only (converted from tokens per minute)",
+      "color": "ink",
+      "line": "dashed",
+      "marker": "rect",
+      "points": [
+        {
+          "t": "2025-10-29",
+          "y": 307,
+          "note": "7 billion tokens per minute as reported, times 43,800 minutes in an average month"
+        },
+        {
+          "t": "2026-02-04",
+          "y": 438,
+          "note": "10 billion tokens per minute as reported, times 43,800 minutes in an average month"
+        },
+        {
+          "t": "2026-04-29",
+          "y": 701,
+          "note": "16 billion tokens per minute as reported, times 43,800 minutes in an average month"
+        },
+        {
+          "t": "2026-05-19",
+          "y": 832,
+          "note": "19 billion tokens per minute as reported, times 43,800 minutes in an average month"
+        },
+        {
+          "t": "2026-07-22",
+          "y": 964,
+          "note": "22 billion tokens per minute as reported, times 43,800 minutes in an average month"
+        },
+        {
+          "t": "2026-10-28",
+          "y": 1402,
+          "note": "32 billion tokens per minute as reported, times 43,800 minutes in an average month"
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "point": "Tokens across all Google products grew about fifty-fold in the year to May 2025…",
+      "text": "This time last year, we were processing 9.7 trillion tokens a month across our products and APIs. Now, we’re processing over 480 trillion — that’s 50 times more.",
+      "source": "Sundar Pichai, Google I/O 2025 keynote (20 May 2025)",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/io-2025-keynote/"
+    },
+    {
+      "point": "…and about seven-fold in the following year, to over 3.2 quadrillion a month.",
+      "text": "Last year at I/O, that grew to roughly 480 trillion tokens. Fast forward to today, that number jumped 7x to over 3.2 quadrillion per month.",
+      "source": "Sundar Pichai, Google I/O 2026 keynote (19 May 2026)",
+      "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/"
+    },
+    {
+      "point": "Since late 2025 Google has reported a narrower measure, tokens through its model APIs, which more than quadrupled in a year.",
+      "text": "Our first-party model APIs are now processing nearly 32 billion tokens per minute — 40% more than last quarter and more than four times what we processed a year ago.",
+      "source": "Sundar Pichai, Alphabet Q3 2026 earnings call remarks (28 October 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+    },
+    {
+      "point": "Since late 2025 Google has reported a narrower measure, tokens through its model APIs, which more than quadrupled in a year.",
+      "text": "Our first-party models, like Gemini, now process 7 billion tokens per minute, via direct API use by our customers.",
+      "source": "Sundar Pichai, Alphabet Q3 2025 earnings call remarks (29 October 2025)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2025/"
+    }
+  ],
+  "notes": [
+    "Growth rate in the title: 6.7x over May 2025 to May 2026 for all surfaces (480 trillion to 3,200 trillion a month). The API-only series grew 4.6x over October 2025 to October 2026.",
+    "Google has not updated the all-surfaces figure since May 2026; from then on only the API figure is reported.",
+    "All-surfaces tokens include AI Overviews in Search, Workspace and other products where Google chooses to run a model, so they partly reflect product decisions rather than user demand. Tokens also grow when models reason for longer on the same request.",
+    "API points are reported in tokens per minute and converted here to tokens per month so the two series share an axis. They are a subset of the all-surfaces figure.",
+    "Every value is a rounded company statement (\"over\", \"nearly\", \"roughly\") made at an earnings call or keynote, dated at the statement."
+  ],
+  "sources": [
+    {
+      "label": "Sundar Pichai, Alphabet Q2 2025 earnings call remarks (23 July 2025)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2025/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q3 2025 earnings call remarks (29 October 2025)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2025/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q4 2025 earnings call remarks (4 February 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q4-2025/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q1 2026 earnings call remarks (29 April 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2026/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q2 2026 earnings call remarks (22 July 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/"
+    },
+    {
+      "label": "Sundar Pichai, Alphabet Q3 2026 earnings call remarks (28 October 2026)",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/"
+    },
+    {
+      "label": "Sundar Pichai, Google I/O 2025 keynote (20 May 2025)",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/io-2025-keynote/"
+    },
+    {
+      "label": "Sundar Pichai, Google I/O 2026 keynote (19 May 2026)",
+      "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/"
+    }
+  ]
+}

@@ -40,7 +40,7 @@ Add an entry to `tabs` in `data/dashboard.json`:
 { "id": "compute", "title": "Compute", "columns": 2, "panels": ["chart-a", "chart-b"] }
 ```
 
-Optional keys: `"linkCharts": true` (each chart title links to the first other tab showing that chart; links look like `#capabilities/eci`), `"compact": true` and `"height"` (default chart height) for a dense grid like Overview's, and `"kind": "sources"`.
+Optional keys: `"linkCharts": true` (each chart title links to the first other tab showing that chart; links look like `#capabilities/eci`), `"hideLabels": true` (drop point labels drawn on the charts, as on Overview) and `"height"` (chart height; the default is 170), and `"kind": "sources"`.
 
 ## Chart file formats
 

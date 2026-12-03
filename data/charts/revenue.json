@@ -111,9 +111,59 @@
           "y": 65
         },
         {
+          "t": "2026-09-30",
+          "y": 71,
+          "note": "Implied by the S-1/A: $81B at 31 October is \"up $10 billion from September 30, 2026\""
+        },
+        {
           "t": "2026-10-31",
           "y": 81,
           "note": "S-1/A, run-rate revenue at 31 October"
+        }
+      ]
+    },
+    {
+      "name": "Anthropic booked revenue x4",
+      "legendText": "Anthropic booked quarterly revenue ×4 (filing)",
+      "color": "orange",
+      "line": "solid",
+      "marker": "diamond",
+      "size": 3,
+      "points": [
+        {
+          "t": "2025-03-31",
+          "y": 1.5,
+          "period": "Quarter revenue $376 million"
+        },
+        {
+          "t": "2025-06-30",
+          "y": 3.1,
+          "period": "Quarter revenue $787 million"
+        },
+        {
+          "t": "2025-09-30",
+          "y": 5.5,
+          "period": "Quarter revenue $1,382 million"
+        },
+        {
+          "t": "2025-12-31",
+          "y": 8.2,
+          "period": "Quarter revenue $2,040 million"
+        },
+        {
+          "t": "2026-03-31",
+          "y": 18.9,
+          "period": "Quarter revenue $4,731 million"
+        },
+        {
+          "t": "2026-06-30",
+          "y": 46.2,
+          "period": "Quarter revenue $11,555 million"
+        },
+        {
+          "t": "2026-09-30",
+          "y": 67.8,
+          "period": "Quarter revenue $16,956 million"
         }
       ]
     },
@@ -177,6 +227,11 @@
           "y": 105
         },
         {
+          "t": "2026-09-30",
+          "y": 121,
+          "note": "OpenAI $50B (press) plus Anthropic $71B (implied by its filing)"
+        },
+        {
           "t": "2026-10-31",
           "y": 137,
           "est": true,
@@ -225,7 +280,7 @@
     "The two labs account differently: Anthropic books sales through cloud platforms gross, OpenAI books only its share. This affects levels and the combined total more than each lab's growth.",
     "Lab-only revenue overstates growth of the whole market because the labs gained share. Google's model revenue is not included.",
     "Menlo's figures come from a survey of about 400 US enterprise buyers, mix calendar-year totals with a September 2026 run rate, and have been restated: the 2025 report gave $11.5B for 2024. Calendar-year totals are plotted mid-year.",
-    "Only Anthropic's October 2026 figure comes from a filing. The other points are run rates the companies gave to the press or that Epoch compiled from press reports; none is audited. Two points are our own estimates and are marked as such."
+    "Anthropic's filing gives booked revenue for 2023 ($41M), 2024 ($386M), 2025 ($4,585M) and each quarter from the first quarter of 2025 to the third quarter of 2026 ($376M, $787M, $1,382M, $2,040M, $4,731M, $11,555M, $16,956M); these are plotted times four. The filing states run-rate revenue only once, $81B at 31 October 2026, which also implies $71B at 30 September. Booked revenue for a quarter sits below the run rate at the quarter's end because the business grew during the quarter. All other points are run rates the companies gave to the press or that Epoch compiled from press reports; none is audited. Two points are our own estimates and are marked as such."
   ],
   "sources": [
     {

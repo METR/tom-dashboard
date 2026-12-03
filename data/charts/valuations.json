@@ -1,0 +1,207 @@
+{
+  "title": "Frontier lab valuations",
+  "rate": "OpenAI 2.3x/yr",
+  "subtitle": "Post-money valuation at each funding round or share sale, $B, log scale.",
+  "kind": "time",
+  "alt": "Valuations of OpenAI, Anthropic and xAI at each funding round on a log scale. OpenAI rose from 27 billion dollars in April 2023 to 1.25 trillion in November 2026; Anthropic from 4.5 billion in May 2023 to about 1.5 trillion at its November 2026 initial public offering; xAI from 24 billion in May 2024 to 230 billion in January 2026.",
+  "x": {
+    "min": 2021,
+    "max": 2027.1
+  },
+  "y": {
+    "scale": "log",
+    "min": 0.5,
+    "max": 3000,
+    "ticks": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "prefix": "$",
+    "suffix": "B"
+  },
+  "series": [
+    {
+      "name": "OpenAI",
+      "role": "primary",
+      "color": "blue",
+      "points": [
+        {
+          "t": "2021-07-01",
+          "y": 14,
+          "est": true,
+          "note": "Employee share sale reported by the Wall Street Journal; Epoch rates it uncertain"
+        },
+        {
+          "t": "2023-04-26",
+          "y": 27,
+          "period": "Reuters"
+        },
+        {
+          "t": "2024-02-16",
+          "y": 80,
+          "period": "Share sale, New York Times"
+        },
+        {
+          "t": "2024-10-02",
+          "y": 157,
+          "period": "OpenAI announcement"
+        },
+        {
+          "t": "2025-03-31",
+          "y": 300,
+          "period": "CNBC"
+        },
+        {
+          "t": "2025-10-01",
+          "y": 500,
+          "period": "Share sale, Wall Street Journal"
+        },
+        {
+          "t": "2026-02-27",
+          "y": 840,
+          "period": "OpenAI announcement"
+        },
+        {
+          "t": "2026-03-31",
+          "y": 852,
+          "period": "OpenAI announcement"
+        },
+        {
+          "t": "2026-11-12",
+          "y": 1250,
+          "est": true,
+          "note": "CNBC report of a $15B raise; Epoch rates it likely, not confirmed by OpenAI"
+        }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "color": "orange",
+      "points": [
+        {
+          "t": "2021-05-28",
+          "y": 0.67,
+          "period": "Series A"
+        },
+        {
+          "t": "2022-04-29",
+          "y": 3.7,
+          "period": "Series B"
+        },
+        {
+          "t": "2023-05-23",
+          "y": 4.5,
+          "period": "Series C"
+        },
+        {
+          "t": "2024-01-11",
+          "y": 18.4,
+          "period": "Series D, CNBC"
+        },
+        {
+          "t": "2025-03-03",
+          "y": 61.5,
+          "period": "Series E"
+        },
+        {
+          "t": "2025-09-02",
+          "y": 183,
+          "period": "Series F"
+        },
+        {
+          "t": "2026-02-12",
+          "y": 380,
+          "period": "Series G"
+        },
+        {
+          "t": "2026-05-28",
+          "y": 965,
+          "period": "Series H"
+        },
+        {
+          "t": "2026-11-19",
+          "y": 1500,
+          "est": true,
+          "note": "Initial public offering at $83.00 a share; the $1.5 trillion valuation is Epoch's figure, which we did not check against a share count"
+        }
+      ]
+    },
+    {
+      "name": "xAI",
+      "color": "magenta",
+      "points": [
+        {
+          "t": "2024-05-27",
+          "y": 24,
+          "period": "Series B"
+        },
+        {
+          "t": "2024-11-20",
+          "y": 45,
+          "period": "Series C"
+        },
+        {
+          "t": "2025-03-28",
+          "y": 113,
+          "period": "Combined with X, CNBC"
+        },
+        {
+          "t": "2025-06-30",
+          "y": 150,
+          "period": "CNBC"
+        },
+        {
+          "t": "2026-01-06",
+          "y": 230,
+          "period": "Series E"
+        }
+      ]
+    }
+  ],
+  "hollowMeans": "Press-reported or not confirmed",
+  "quotes": [
+    {
+      "point": "Anthropic was valued at $965B in May 2026, five times its valuation eight months earlier…",
+      "text": "Anthropic has raised $65 billion in Series H funding led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital, valuing the company at $965 billion post-money.",
+      "source": "Anthropic, Series H announcement (28 May 2026)",
+      "url": "https://www.anthropic.com/news/series-h"
+    },
+    {
+      "point": "…and went public in November 2026 at $83 a share.",
+      "text": "closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share",
+      "source": "Anthropic, IPO closing announcement (November 2026)",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    }
+  ],
+  "notes": [
+    "Growth rate in the title: OpenAI 2.3x a year, from $500B (October 2025) to $1,250B (November 2026). Anthropic grew about 5.7x a year over September 2025 to its November 2026 offering.",
+    "Each point is a valuation set at a single transaction, compiled by Epoch AI with a source for each. Between rounds the value is unknown; lines only join the points.",
+    "Round types differ: primary funding rounds, sales of existing shares by employees, and one public offering. They are not strictly like for like.",
+    "xAI stops in January 2026: it was acquired by SpaceX the following month and has had no standalone valuation since.",
+    "Anthropic has traded publicly since 19 November 2026; a market-value series from share prices is not yet included."
+  ],
+  "sources": [
+    {
+      "label": "Epoch AI, Data on AI companies (funding rounds, with a source for each)",
+      "url": "https://epoch.ai/data/ai-companies"
+    },
+    {
+      "label": "Anthropic, Series F ($183B), G ($380B) and H ($965B) announcements",
+      "url": "https://www.anthropic.com/news/series-h"
+    },
+    {
+      "label": "Anthropic, IPO closing announcement",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    {
+      "label": "OpenAI, Scaling AI for everyone ($840B, 27 February 2026)",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "label": "OpenAI, Accelerating the next phase of AI ($852B, 31 March 2026)",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    }
+  ]
+}
