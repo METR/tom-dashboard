@@ -195,7 +195,10 @@
       },
       "panels": [
         "ig-aeci-time",
-        "ig-rd",
+        {
+          "chart": "ig-rd",
+          "height": 250
+        },
         "ig-labor",
         "ig-growth",
         "ig-input-growth",

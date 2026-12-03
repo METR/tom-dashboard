@@ -11,7 +11,7 @@
   "y": {
     "scale": "log",
     "min": 0.3,
-    "max": 60,
+    "max": 90,
     "ticks": [
       0.3,
       1,
@@ -35,6 +35,114 @@
     }
   ],
   "series": [
+    {
+      "name": "R&D period 1",
+      "color": "violet",
+      "marker": "none",
+      "width": 4,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2024-01-01",
+          "y": 2.27
+        },
+        {
+          "t": "2024-12-31",
+          "y": 2.27
+        }
+      ],
+      "legendText": "Bar spans the financial period the R&D figure covers"
+    },
+    {
+      "name": "R&D period 2",
+      "color": "violet",
+      "marker": "none",
+      "width": 4,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2025-01-01",
+          "y": 3.73
+        },
+        {
+          "t": "2025-06-30",
+          "y": 3.73
+        }
+      ],
+      "legend": false
+    },
+    {
+      "name": "R&D period 3",
+      "color": "violet",
+      "marker": "none",
+      "width": 4,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2025-07-01",
+          "y": 6.92
+        },
+        {
+          "t": "2025-09-30",
+          "y": 6.92
+        }
+      ],
+      "legend": false
+    },
+    {
+      "name": "R&D period 4",
+      "color": "violet",
+      "marker": "none",
+      "width": 4,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2025-10-01",
+          "y": 10.89
+        },
+        {
+          "t": "2025-12-31",
+          "y": 10.89
+        }
+      ],
+      "legend": false
+    },
+    {
+      "name": "R&D period 5",
+      "color": "violet",
+      "marker": "none",
+      "width": 4,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2026-01-01",
+          "y": 19.66
+        },
+        {
+          "t": "2026-06-30",
+          "y": 19.66
+        }
+      ],
+      "legend": false
+    },
+    {
+      "name": "R&D period 6",
+      "color": "violet",
+      "marker": "none",
+      "width": 4,
+      "tooltip": false,
+      "points": [
+        {
+          "t": "2026-07-01",
+          "y": 37.71
+        },
+        {
+          "t": "2026-09-30",
+          "y": 37.71
+        }
+      ],
+      "legend": false
+    },
     {
       "name": "R&D expense by financial period",
       "role": "primary",
@@ -73,14 +181,69 @@
         }
       ],
       "size": 3,
-      "legendText": "R&D expense by financial period, at period midpoint"
+      "legendText": "R&D expense: dot at period midpoint",
+      "width": 1
+    },
+    {
+      "name": "Window 1 average",
+      "legendText": "R&D window average: time-weighted mean of the violet bars inside each band",
+      "color": "ink",
+      "marker": "none",
+      "width": 1.5,
+      "points": [
+        {
+          "t": "2024-02-29",
+          "y": 3.554
+        },
+        {
+          "t": "2025-10-07",
+          "y": 3.554
+        }
+      ],
+      "line": "dashed",
+      "labels": [
+        {
+          "i": 0,
+          "text": "R&D avg $3.55B",
+          "align": "left",
+          "dx": 4,
+          "dy": -8
+        }
+      ]
+    },
+    {
+      "name": "Window 2 average",
+      "legend": false,
+      "color": "ink",
+      "marker": "none",
+      "width": 1.5,
+      "points": [
+        {
+          "t": "2025-10-08",
+          "y": 21.997
+        },
+        {
+          "t": "2026-09-25",
+          "y": 21.997
+        }
+      ],
+      "line": "dashed",
+      "labels": [
+        {
+          "i": 0,
+          "text": "R&D avg $22.0B",
+          "align": "left",
+          "dx": 4,
+          "dy": -8
+        }
+      ]
     },
     {
       "name": "Window 1 fitted growth, 2.2x/yr",
-      "legendText": "Their growth rates within each window: 2.2x/yr, then 4.1x/yr",
+      "legendText": "R&D growth within each window, as they report it: 2.2x/yr, then 4.1x/yr",
       "color": "ink",
       "marker": "none",
-      "width": 3,
+      "width": 2,
       "tooltip": false,
       "points": [
         {
@@ -102,7 +265,7 @@
       "legend": false,
       "color": "ink",
       "marker": "none",
-      "width": 3,
+      "width": 2,
       "tooltip": false,
       "points": [
         {
@@ -120,44 +283,8 @@
       ]
     },
     {
-      "name": "Window 1 average",
-      "legendText": "Window averages (flat): $3.55B, $22.0B",
-      "color": "ink",
-      "marker": "none",
-      "width": 1.5,
-      "points": [
-        {
-          "t": "2024-02-29",
-          "y": 3.554
-        },
-        {
-          "t": "2025-10-07",
-          "y": 3.554
-        }
-      ],
-      "line": "dashed"
-    },
-    {
-      "name": "Window 2 average",
-      "legend": false,
-      "color": "ink",
-      "marker": "none",
-      "width": 1.5,
-      "points": [
-        {
-          "t": "2025-10-08",
-          "y": 21.997
-        },
-        {
-          "t": "2026-09-25",
-          "y": 21.997
-        }
-      ],
-      "line": "dashed"
-    },
-    {
       "name": "Company-wide compute and infrastructure, quarterly ×4",
-      "legendText": "Company-wide compute, quarterly ×4",
+      "legendText": "Company-wide compute, quarterly ×4 (not windowed)",
       "color": "blue",
       "size": 2.4,
       "points": [
@@ -189,11 +316,12 @@
           "t": "2026-08-15",
           "y": 39.45
         }
-      ]
+      ],
+      "width": 1.25
     },
     {
       "name": "Company-wide personnel, quarterly ×4",
-      "legendText": "Company-wide personnel, quarterly ×4",
+      "legendText": "Company-wide personnel, quarterly ×4 (not windowed)",
       "color": "blue",
       "line": "dashed",
       "points": [
@@ -226,7 +354,8 @@
           "y": 6.84
         }
       ],
-      "size": 2.4
+      "size": 2.4,
+      "width": 1.25
     }
   ],
   "quotes": [
@@ -245,7 +374,8 @@
   ],
   "notes": [
     "R&D by period is the table in the authors' online appendix A ($ million): 2023 422; 2024 2,275; January–June 2025 1,850; July–September 2025 1,744; October–December 2025 2,744; January–June 2026 9,741; July–September 2026 9,499. The quarters are their differences of cumulative figures in Note 8. Each is divided by its length to give an annual rate.",
-    "The filing does not split R&D by quarter within 2024 or within each first half, so the periods are of unequal length: a year, two half-years and three quarters. Each dot is the period's average annual rate, placed at the middle of the period, and the connecting lines are only a guide. All dots, including the blue quarterly ones, sit at period midpoints.",
+    "The filing does not split R&D by quarter within 2024 or within each first half, so the periods are of unequal length: a year, two half-years and three quarters. Each violet bar spans one period at that period's average annual rate, with a dot at its midpoint; the thin connecting line is only a guide.",
+    "Only the violet R&D series is windowed. A window average is the mean of the violet bars weighted by the days of each that fall inside the shaded band. Window 1 (29 February 2024 to 7 October 2025) takes the last ten months of the 2024 bar, both 2025 bars up to September, and the first week of the October–December 2025 bar. Window 2 (8 October 2025 to 25 September 2026) takes the rest of that bar and both 2026 bars. The blue series are not part of either average.",
     "The sloped lines use the growth rates the authors report for R&D spending, 2.2x a year before October 2025 and 4.1x after. They do not publish the fitted lines, so the level of each is ours: set so that the line averages to their window figure. On that basis spending runs from about $1.8B to $6.3B a year across window 1 and from $10.3B to $40.2B across window 2.",
     "A window average hides the growth inside it: under steady growth the second window would average far above the first even with no change in trend. The quarterly rate rose about 5.4x from July–September 2025 to July–September 2026.",
     "Blue lines are from the filing's quarterly statement of operations and cover the whole company, including compute used to serve customers. Imas and Garicano use them only to build a compute proxy; they are shown for the quarterly detail R&D lacks."
