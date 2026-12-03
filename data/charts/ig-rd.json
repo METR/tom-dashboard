@@ -39,40 +39,41 @@
       "name": "R&D expense by financial period",
       "role": "primary",
       "color": "violet",
-      "line": "step",
-      "marker": "none",
+      "marker": "circle",
       "points": [
         {
-          "t": "2024-12-31",
+          "t": "2024-07-01",
           "y": 2.27,
           "period": "2024 ($2,275 million)"
         },
         {
-          "t": "2025-06-30",
+          "t": "2025-04-01",
           "y": 3.73,
           "period": "Jan–Jun 2025 ($1,850 million)"
         },
         {
-          "t": "2025-09-30",
+          "t": "2025-08-15",
           "y": 6.92,
           "period": "Jul–Sep 2025 ($1,744 million)"
         },
         {
-          "t": "2025-12-31",
+          "t": "2025-11-15",
           "y": 10.89,
           "period": "Oct–Dec 2025 ($2,744 million)"
         },
         {
-          "t": "2026-06-30",
+          "t": "2026-04-01",
           "y": 19.66,
           "period": "Jan–Jun 2026 ($9,741 million)"
         },
         {
-          "t": "2026-09-30",
+          "t": "2026-08-15",
           "y": 37.71,
           "period": "Jul–Sep 2026 ($9,499 million)"
         }
-      ]
+      ],
+      "size": 3,
+      "legendText": "R&D expense by financial period, at period midpoint"
     },
     {
       "name": "Window 1 fitted growth, 2.2x/yr",
@@ -161,31 +162,31 @@
       "size": 2.4,
       "points": [
         {
-          "t": "2025-03-31",
+          "t": "2025-02-15",
           "y": 3.78
         },
         {
-          "t": "2025-06-30",
+          "t": "2025-05-15",
           "y": 5.56
         },
         {
-          "t": "2025-09-30",
+          "t": "2025-08-15",
           "y": 8.19
         },
         {
-          "t": "2025-12-31",
+          "t": "2025-11-15",
           "y": 11.78
         },
         {
-          "t": "2026-03-31",
+          "t": "2026-02-15",
           "y": 13.55
         },
         {
-          "t": "2026-06-30",
+          "t": "2026-05-15",
           "y": 22.23
         },
         {
-          "t": "2026-09-30",
+          "t": "2026-08-15",
           "y": 39.45
         }
       ]
@@ -195,37 +196,37 @@
       "legendText": "Company-wide personnel, quarterly ×4",
       "color": "blue",
       "line": "dashed",
-      "marker": "none",
       "points": [
         {
-          "t": "2025-03-31",
+          "t": "2025-02-15",
           "y": 0.87
         },
         {
-          "t": "2025-06-30",
+          "t": "2025-05-15",
           "y": 1.28
         },
         {
-          "t": "2025-09-30",
+          "t": "2025-08-15",
           "y": 1.96
         },
         {
-          "t": "2025-12-31",
+          "t": "2025-11-15",
           "y": 3.25
         },
         {
-          "t": "2026-03-31",
+          "t": "2026-02-15",
           "y": 5.18
         },
         {
-          "t": "2026-06-30",
+          "t": "2026-05-15",
           "y": 7.43
         },
         {
-          "t": "2026-09-30",
+          "t": "2026-08-15",
           "y": 6.84
         }
-      ]
+      ],
+      "size": 2.4
     }
   ],
   "quotes": [
@@ -244,7 +245,7 @@
   ],
   "notes": [
     "R&D by period is the table in the authors' online appendix A ($ million): 2023 422; 2024 2,275; January–June 2025 1,850; July–September 2025 1,744; October–December 2025 2,744; January–June 2026 9,741; July–September 2026 9,499. The quarters are their differences of cumulative figures in Note 8. Each is divided by its length to give an annual rate.",
-    "The filing does not split R&D by quarter within 2024 or within each first half, so the steps are as fine as the data allow. Spending is assumed uniform within each period, which makes the window averages depend on where the window edges fall.",
+    "The filing does not split R&D by quarter within 2024 or within each first half, so the periods are of unequal length: a year, two half-years and three quarters. Each dot is the period's average annual rate, placed at the middle of the period, and the connecting lines are only a guide. All dots, including the blue quarterly ones, sit at period midpoints.",
     "The sloped lines use the growth rates the authors report for R&D spending, 2.2x a year before October 2025 and 4.1x after. They do not publish the fitted lines, so the level of each is ours: set so that the line averages to their window figure. On that basis spending runs from about $1.8B to $6.3B a year across window 1 and from $10.3B to $40.2B across window 2.",
     "A window average hides the growth inside it: under steady growth the second window would average far above the first even with no change in trend. The quarterly rate rose about 5.4x from July–September 2025 to July–September 2026.",
     "Blue lines are from the filing's quarterly statement of operations and cover the whole company, including compute used to serve customers. Imas and Garicano use them only to build a compute proxy; they are shown for the quarterly detail R&D lacks."
