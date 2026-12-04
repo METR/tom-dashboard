@@ -911,10 +911,17 @@
   ],
   "notes": [
     "Original, unpublished problems from undergraduate to early-research level, written by mathematicians for Epoch. This is the second problem set, released June 2026.",
+    "Epoch's data file lists 95% as the highest score reachable on this set (the dashed line), so the top of the axis cannot be reached. The file gives the number without an explanation.",
     "Each dot is one model at its release date, using its best-scoring run where Epoch evaluated several reasoning settings. The step line joins the models that set a new record when released. 99 models are shown.",
     "Intervals are 95% Wilson intervals built from Epoch's published standard error, by converting it to an effective number of questions (typically about 284 here). Where the standard error is zero because the score is 0% or 100%, the benchmark's typical number is used. Whiskers are drawn on record-setting models only; every dot's interval is in its tooltip.",
     "The log-odds option plots ln(p / (1 − p)) with the axis still labelled in per cent. It stretches the regions near 0% and 100%, where equal steps in percentage points are harder to gain. Scores are clamped to 0.5%–99.5% so that 0% and 100% can be drawn.",
     "Scores are from Epoch's benchmark data as downloaded on 3 December 2026."
+  ],
+  "refLines": [
+    {
+      "y": 95.0,
+      "label": "Highest reachable score, per Epoch: 95%"
+    }
   ],
   "sources": [
     {

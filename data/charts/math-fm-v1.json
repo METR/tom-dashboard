@@ -1,6 +1,6 @@
 {
   "title": "FrontierMath Tiers 1–3 (original set)",
-  "rate": "record 52.4%, +28 pts in year to May 2026",
+  "rate": "retired June 2026 at 52.4% of a possible 57%",
   "subtitle": "The first FrontierMath problem set (February 2025), now superseded by v2. Epoch puts the highest reachable score at 57%.",
   "kind": "time",
   "alt": "FrontierMath Tiers 1–3 (original set) scores by model release date, coloured by lab. The record rises to 52.4% (GPT-5.5 Pro (high), 2026-04-23).",
@@ -701,10 +701,26 @@
   ],
   "notes": [
     "The first FrontierMath problem set (February 2025), now superseded by v2. Epoch puts the highest reachable score at 57%.",
+    "Epoch replaced this problem set on 12 June 2026 and has not scored later models on it, so the chart stops there. The shaded region marks the period after retirement. See the v2 chart for current models.",
+    "Epoch's data file lists 57% as the highest score reachable on this set (the dashed line), so the top of the axis cannot be reached. The file gives the number without an explanation.",
     "Each dot is one model at its release date, using its best-scoring run where Epoch evaluated several reasoning settings. The step line joins the models that set a new record when released. 71 models are shown.",
     "Intervals are 95% Wilson intervals built from Epoch's published standard error, by converting it to an effective number of questions (typically about 289 here). Where the standard error is zero because the score is 0% or 100%, the benchmark's typical number is used. Whiskers are drawn on record-setting models only; every dot's interval is in its tooltip.",
     "The log-odds option plots ln(p / (1 − p)) with the axis still labelled in per cent. It stretches the regions near 0% and 100%, where equal steps in percentage points are harder to gain. Scores are clamped to 0.5%–99.5% so that 0% and 100% can be drawn.",
     "Scores are from Epoch's benchmark data as downloaded on 3 December 2026."
+  ],
+  "refLines": [
+    {
+      "y": 57.0,
+      "label": "Highest reachable score, per Epoch: 57%"
+    }
+  ],
+  "bands": [
+    {
+      "from": "2026-06-12",
+      "to": "2027-01-01",
+      "label": "Retired",
+      "color": "gray"
+    }
   ],
   "sources": [
     {

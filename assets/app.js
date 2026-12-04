@@ -309,7 +309,7 @@
         interaction: { mode: 'nearest', intersect: false },
         plugins: {
           legend: { display: false },
-          refLines: spec.refLines || [],
+          refLines: (spec.refLines || []).map(function (l) { return { y: ty(l.y), label: l.label }; }),
           bands: spec.bands || [],
           tooltip: Object.assign(tooltipBase(c), {
             filter: function (item) { return !item.dataset.noTooltip; },

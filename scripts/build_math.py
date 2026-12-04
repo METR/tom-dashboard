@@ -95,8 +95,13 @@ def wilson(p, n):
     return round(100 * max(0.0, centre - half), 1), round(100 * min(1.0, centre + half), 1)
 
 
-def build(spec, folder, names, downloaded):
+def build(spec, folder, names, downloaded, meta_by_file):
     cid, fname, col, secol, title, in_eci, x0, about, page = spec
+    info = meta_by_file.get(fname, {})
+    ceiling = float(info.get("score_ceiling") or 1)
+    retired = None
+    if info.get("superseded_by"):
+        retired = meta_by_file["__by_name__"][info["superseded_by"]]["release_date"]
     rows = []
     for r in csv.DictReader(open(folder / fname, encoding="utf-8")):
         if not r.get("Release date") or not r.get(col):
@@ -161,6 +166,13 @@ def build(spec, folder, names, downloaded):
     if before:
         rate += ", %+.0f pts in year to %s" % (top["y"] - before[-1]["y"], datetime.date.fromisoformat(last).strftime("%b %Y"))
     x1 = int(last[:4]) + 1
+    extra = {}
+    if ceiling < 1:
+        extra["refLines"] = [{"y": round(100 * ceiling, 1), "label": "Highest reachable score, per Epoch: %g%%" % (100 * ceiling)}]
+    if retired:
+        when = datetime.date.fromisoformat(retired).strftime("%B %Y")
+        extra["bands"] = [{"from": retired, "to": "%d-01-01" % x1, "label": "Retired", "color": "gray"}]
+        rate = "retired %s at %s%% of a possible %g%%" % (when, format(top["y"], "g"), 100 * ceiling)
     notes = [
         about,
         "Each dot is one model at its release date, using its best-scoring run where Epoch evaluated several reasoning settings. The step line joins the models that set a new record when released. %d models are shown." % len(rows),
@@ -170,6 +182,10 @@ def build(spec, folder, names, downloaded):
     else:
         notes.append("Epoch's file has no standard errors for this benchmark, so no intervals are shown.")
     notes.append("The log-odds option plots ln(p / (1 − p)) with the axis still labelled in per cent. It stretches the regions near 0% and 100%, where equal steps in percentage points are harder to gain. Scores are clamped to 0.5%–99.5% so that 0% and 100% can be drawn.")
+    if ceiling < 1:
+        notes.insert(1, "Epoch's data file lists %g%% as the highest score reachable on this set (the dashed line), so the top of the axis cannot be reached. The file gives the number without an explanation." % (100 * ceiling))
+    if retired:
+        notes.insert(1, "Epoch replaced this problem set on %s and has not scored later models on it, so the chart stops there. The shaded region marks the period after retirement. See the v2 chart for current models." % datetime.date.fromisoformat(retired).strftime("%-d %B %Y"))
     notes.append("Scores are from Epoch's benchmark data as downloaded on %s." % downloaded)
     chart = {
         "title": title,
@@ -183,6 +199,7 @@ def build(spec, folder, names, downloaded):
         "legendNote": ("Part of the Epoch Capabilities Index" if in_eci else "Not part of the Epoch Capabilities Index"),
         "series": series,
         "notes": notes,
+        **extra,
         "sources": [{"label": "Epoch AI, Benchmarking Hub data (%s in the zip file)" % fname, "url": ZIP},
                     {"label": "Epoch AI, Capabilities & benchmarking", "url": HUB},
                     {"label": "Benchmark page", "url": page}],
@@ -194,8 +211,11 @@ def build(spec, folder, names, downloaded):
 def main(folder, downloaded):
     folder = pathlib.Path(folder)
     names = {r["model_version"]: r for r in csv.DictReader(open(folder / "model_metadata.csv", encoding="utf-8"))}
+    rows = list(csv.DictReader(open(folder / "benchmark_metadata.csv", encoding="utf-8")))
+    meta_by_file = {r["source_file"]: r for r in rows if r["source_file"]}
+    meta_by_file["__by_name__"] = {r["benchmark"]: r for r in rows}
     for spec in BENCHMARKS:
-        build(spec, folder, names, downloaded)
+        build(spec, folder, names, downloaded, meta_by_file)
 
 
 if __name__ == "__main__":
